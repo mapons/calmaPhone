@@ -6,6 +6,8 @@ on:
     paths:
       - "website/**"
       - ".github/workflows/pages.yml"
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -24,14 +26,76 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout main branch
         uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Pull signed APKs, version.json, and OTA manifest from latest GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          TAG="$(gh release list --limit 1 --exclude-drafts --exclude-pre-releases --json tagName -q '.[0].tagName' || true)"
+          if [[ -z "$TAG" ]]; then
+            echo "No published GitHub Release yet; deploying website template."
+            exit 0
+          fi
+          echo "Syncing release assets from $TAG into website/updates/..."
+          mkdir -p website/updates
+          gh release download "$TAG" \
+            --dir website/updates \
+            --pattern 'calmaphone-*.apk' \
+            --pattern 'version.json' \
+            --pattern 'provisioning.json' \
+            --pattern 'latest.manifest' \
+            --pattern 'SHA256SUMS.txt' \
+            --clobber || true
+
+          # If an earlier release shipped version.json without provisioning.json, synthesize provisioning.json
+          # so QR OOBE and legacy clients stay 100% in sync.
+          if [[ -f website/updates/version.json ]]; then
+            python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          ver_path = Path("website/updates/version.json")
+          prov_path = Path("website/updates/provisioning.json")
+          ver = json.loads(ver_path.read_text(encoding="utf-8"))
+          do_ed = ver.get("editions", {}).get("deviceOwner")
+          if do_ed and not str(do_ed.get("apkSha256Hex", "")).startswith("REPLACE_"):
+              prov = {
+                  "schemaVersion": 1,
+                  "product": ver.get("product", "CalmaPhone"),
+                  "flavor": "deviceOwner",
+                  "packageName": ver["packageName"],
+                  "adminReceiver": ver["adminReceiver"],
+                  "seq": ver["seq"],
+                  "versionCode": ver["versionCode"],
+                  "versionName": ver["versionName"],
+                  "apkFile": do_ed["apkFile"],
+                  "apkUrl": do_ed["apkUrl"],
+                  "apkSha256Hex": do_ed["apkSha256Hex"],
+                  "packageChecksum": do_ed.get("packageChecksum", ""),
+                  "signatureChecksum": do_ed.get("signatureChecksum", ""),
+                  "sizeBytes": do_ed.get("sizeBytes", 0),
+                  "releaseNotes": ver.get("releaseNotes", ""),
+                  "builtAtUtc": ver.get("builtAtUtc", ""),
+              }
+              prov_path.write_text(json.dumps(prov, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+              print("Synced provisioning.json from version.json")
+          PY
+          fi
+          ls -lh website/updates/
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
+
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: "website"
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
