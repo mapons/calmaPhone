@@ -63,7 +63,7 @@ Thumbs.db
 *.png
 !app/src/main/res/**/*.png
 !artwork/**/*.png
-!geminiTestInPhone/**/*.png
+!website/**/*.png
 __pycache__/
 
 # Provisioning server local credentials
