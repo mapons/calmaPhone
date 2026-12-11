@@ -1,0 +1,20 @@
+build:
+  maxIssues: 0
+  excludeCorrectable: false
+
+exceptions:
+  active: true
+  SwallowedException:
+    active: true
+    ignoredExceptionTypes:
+      - 'InterruptedException'
+      - 'NumberFormatException'
+      - 'ParseException'
+      - 'MalformedURLException'
+  TooGenericExceptionCaught:
+    active: true
+    exceptionNames:
+      - 'Exception'
+      - 'Throwable'
+      - 'RuntimeException'
+    allowedExceptionNameRegex: '^(_|(ignore|expected).*)'

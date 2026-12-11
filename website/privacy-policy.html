@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidad — CalmaPhone</title>
+  <meta name="description" content="Política de privacidad de CalmaPhone (org.calmaphone.app). Software libre GPL-3.0, 100 % local en el dispositivo y sin servidores de rastreo.">
+  <link rel="icon" type="image/png" href="assets/icon-512.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    .doc { max-width: 860px; margin: 36px auto 64px; padding: 0 20px; }
+    .doc h1 { margin-top: 0; font-size: clamp(1.7rem, 3vw, 2.3rem); }
+    .doc h2 { margin-top: 32px; font-size: 1.3rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    .doc table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.94rem; }
+    .doc th, .doc td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
+    .doc th { background: var(--surface-alt); font-weight: 700; }
+    .lang-jump { display: inline-flex; gap: 10px; margin-bottom: 18px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./">
+        <img src="assets/icon-512.png" alt="CalmaPhone">
+        <span>CalmaPhone</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./">Inicio</a>
+        <a href="provision/">Instalar (QR / USB)</a>
+        <a href="https://github.com/mapons/calmaPhone" target="_blank" rel="noopener">GitHub</a>
+        <a href="privacy-policy.html" class="active">Privacidad</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="lang-jump">
+      <a class="btn btn-secondary" href="#es">Español</a>
+      <a class="btn btn-secondary" href="#en">English</a>
+    </div>
+
+    <section id="es" class="card" style="margin-bottom:28px">
+      <h1>Política de privacidad — CalmaPhone</h1>
+      <p>
+        <strong>Aplicación:</strong> CalmaPhone (<code>org.calmaphone.app</code>) · Software libre bajo licencia
+        <a href="https://github.com/mapons/calmaPhone/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a><br>
+        <strong>Repositorio oficial:</strong> <a href="https://github.com/mapons/calmaPhone" target="_blank" rel="noopener">github.com/mapons/calmaPhone</a> ·
+        <a href="https://mapons.github.io/calmaPhone/">mapons.github.io/calmaPhone</a><br>
+        <strong>Última actualización:</strong> 2026-12-11
+      </p>
+
+      <h2>1. Qué es CalmaPhone y qué datos salen del teléfono</h2>
+      <p>CalmaPhone es un entorno telefónico simplificado y de código abierto para Android.</p>
+      <div class="callout ok">
+        <strong>Edición estándar (<code>play</code>):</strong> no recoge, no transmite ni comparte ningún dato personal.
+        <strong>No solicita el permiso <code>INTERNET</code></strong> ni <code>READ_CALL_LOG</code>, ni integra publicidad ni analítica.
+        Todos los datos permanecen exclusivamente en el dispositivo.
+      </div>
+      <p style="margin-top:12px">
+        <strong>Edición Device Owner (<code>deviceOwner</code>):</strong> instalada de forma voluntaria mediante QR o cable USB.
+        Únicamente se conecta por HTTPS para comprobar manifiestos OTA firmados con ECDSA si la persona administradora ha configurado un canal de actualizaciones.
+      </p>
+
+      <h2>2. Permisos usados exclusivamente en el dispositivo</h2>
+      <table>
+        <thead>
+          <tr><th>Datos / Permiso</th><th>Para qué se usa</th><th>Dónde se guarda</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Contactos</strong></td>
+            <td>Mostrar contactos con foto y letra grande en Calma Teléfono y Calma WA.</td>
+            <td>Solo en la agenda local del dispositivo.</td>
+          </tr>
+          <tr>
+            <td><strong>Teléfono y llamadas</strong></td>
+            <td>Realizar y recibir llamadas en pantalla completa, filtrar desconocidos (opcional) y mostrar el historial de llamadas gestionadas por la app.</td>
+            <td>En la edición estándar no se solicita <code>READ_CALL_LOG</code>: el historial se guarda solo en almacenamiento privado local.</td>
+          </tr>
+          <tr>
+            <td><strong>Cámara y fotos</strong></td>
+            <td>Hacer fotografías desde Calma Cámara y ver la galería simplificada.</td>
+            <td>Solo en la memoria interna del teléfono.</td>
+          </tr>
+          <tr>
+            <td><strong>Acceso a notificaciones</strong></td>
+            <td>Ocultar notificaciones no autorizadas y mostrar avisos de WhatsApp en Calma WA.</td>
+            <td>Procesado en memoria y descartado al instante.</td>
+          </tr>
+          <tr>
+            <td><strong>Tarjeta «Mis datos»</strong></td>
+            <td>Mostrar nombre, dirección y contactos de emergencia si la familia decide rellenarla.</td>
+            <td>Solo en las preferencias locales del dispositivo.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. Página web e instalador QR / USB</h2>
+      <p>
+        La página <code>/provision/</code> funciona íntegramente en tu navegador. La contraseña Wi-Fi del código QR y la comunicación WebUSB ADB nunca salen de tu ordenador. Esta web estática no utiliza cookies de rastreo ni analítica de terceros.
+      </p>
+
+      <h2>4. Código auditable y contacto</h2>
+      <p>
+        El código fuente completo (sin ofuscación) está disponible para auditoría pública en
+        <a href="https://github.com/mapons/calmaPhone" target="_blank" rel="noopener">github.com/mapons/calmaPhone</a>.
+        Para dudas o incidencias de privacidad, abre una incidencia en el repositorio oficial.
+      </p>
+    </section>
+
+    <section id="en" class="card">
+      <h1>Privacy Policy — CalmaPhone</h1>
+      <p>
+        <strong>Application:</strong> CalmaPhone (<code>org.calmaphone.app</code>) · Open-source software under
+        <a href="https://github.com/mapons/calmaPhone/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a><br>
+        <strong>Official repository:</strong> <a href="https://github.com/mapons/calmaPhone" target="_blank" rel="noopener">github.com/mapons/calmaPhone</a> ·
+        <a href="https://mapons.github.io/calmaPhone/">mapons.github.io/calmaPhone</a><br>
+        <strong>Last updated:</strong> 2026-12-11
+      </p>
+
+      <h2>1. What leaves the phone</h2>
+      <div class="callout ok">
+        <strong>Standard edition (<code>play</code>):</strong> does not collect, transmit or share any personal data.
+        It does <strong>not</strong> declare the <code>INTERNET</code> or <code>READ_CALL_LOG</code> permissions, and contains no ads, analytics or crash-reporting SDKs.
+      </div>
+      <p style="margin-top:12px">
+        <strong>Device Owner edition (<code>deviceOwner</code>):</strong> voluntarily provisioned via QR or USB. Uses HTTPS only to check ECDSA-signed OTA manifests when an update URL is configured.
+      </p>
+
+      <h2>2. On-device permissions</h2>
+      <ul>
+        <li><strong>Contacts &amp; Phone:</strong> read locally to display large-print contacts, handle full-screen calls, filter unknown callers, and maintain a private on-device call history.</li>
+        <li><strong>Camera &amp; Photos:</strong> stored exclusively in local device storage.</li>
+        <li><strong>Notification access:</strong> filtered in memory on device to silence distractions and display Calma WA message summaries.</li>
+        <li><strong>My Details / Emergency card:</strong> optional fields stored solely in local app preferences.</li>
+      </ul>
+
+      <h2>3. Static website &amp; QR / WebUSB installer</h2>
+      <p>
+        The <code>/provision/</code> page runs 100% locally inside your browser. Wi-Fi credentials in generated QR codes and WebUSB ADB sessions never leave your computer. This static site uses no analytics or tracking cookies.
+      </p>
+
+      <h2>4. Auditable source &amp; contact</h2>
+      <p>
+        All builds are unobfuscated and publicly auditable at
+        <a href="https://github.com/mapons/calmaPhone" target="_blank" rel="noopener">github.com/mapons/calmaPhone</a>.
+        Report privacy questions via GitHub Issues or GitHub Security Advisories on the repository.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>CalmaPhone (<code>org.calmaphone.app</code>) · GPL-3.0</span>
+      <a href="./">← mapons.github.io/calmaPhone</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,1051 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & Core Navigation -->
+    <string name="app_name">CalmaPhone</string>
+    <string name="contacts_title">Contacts</string>
+    <string name="camera_permission_needed">The camera needs permission to work.</string>
+    <string name="camera_permission_allow">Allow camera</string>
+    <string name="all_apps">All Apps</string>
+    <string name="app_drawer_empty">No additional apps available</string>
+    <string name="back_to_home">Back</string>
+    <string name="hold_to_open">Hold down to open</string>
+    <string name="cancel">Cancel</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="unknown_contact">Unknown</string>
+    <string name="from_sender">From: %1$s</string>
+
+    <!-- Status & Connectivity -->
+    <string name="battery_charging">Charging (%1$d%%)</string>
+
+    <!-- Home Screen Banners & Dialogs -->
+    <string name="battery_low_warning">LOW BATTERY (%1$d%%)</string>
+    <string name="battery_charge_prompt">PLEASE CHARGE THE PHONE</string>
+    <string name="sound_restored">Sound restored</string>
+    <string name="sound_restore_failed_title">The sound is still off</string>
+    <string name="sound_silence_unavailable_title">The phone cannot be silenced</string>
+    <string name="sound_silence_unavailable_message">This needs a setting that only your family can turn on. Ask them for help.</string>
+    <string name="sound_restore_failed">Could not restore the sound. Ask your family for help.</string>
+
+    <!-- Temporary Silence Dialog -->
+
+    <!-- Emergency SOS Dialog -->
+
+    <!-- Plural Banners (Missed Calls & Messages) -->
+    <plurals name="missed_calls_count">
+        <item quantity="one">1 MISSED CALL</item>
+        <item quantity="other">%1$d MISSED CALLS</item>
+    </plurals>
+    <plurals name="unread_messages_count">
+        <item quantity="one">1 NEW MESSAGE</item>
+        <item quantity="other">%1$d NEW MESSAGES</item>
+    </plurals>
+
+    <!-- Senior Lock Screen -->
+    <string name="lock_screen_drag_hint">Slide up or tap to unlock</string>
+    <string name="lock_screen_hold_hint">Press and hold to unlock</string>
+
+    <!-- Phone & Dialer -->
+    <string name="tab_contacts">CONTACTS</string>
+    <string name="tab_keypad">KEYPAD</string>
+    <string name="tab_history">HISTORY</string>
+    <string name="search_contacts_hint">Search contact...</string>
+    <string name="no_contacts_found">No contacts found</string>
+    <string name="no_favorite_contacts">No favorite contacts found</string>
+    <string name="add_contact_dialog_title">Add New Contact</string>
+    <string name="contact_name_label">Name</string>
+    <string name="contact_phone_label">Phone Number</string>
+    <string name="phone">Phone</string>
+    <string name="contact_save">Save Contact</string>
+    <string name="contact_saved_success">Contact saved</string>
+    <string name="contact_save_error">Error saving contact</string>
+    <string name="contacts_error_loading">Could not load contacts. Please try again.</string>
+    <string name="call_action">Call</string>
+    <string name="no_call_history">No calls recorded</string>
+    <string name="call_type_incoming">Incoming</string>
+    <string name="call_type_outgoing">Outgoing</string>
+    <string name="call_type_missed">Missed</string>
+    <string name="call_error_toast">Could not place call. Check SIM card and permissions.</string>
+    <string name="call_error_busy">The line is busy.</string>
+    <string name="call_error_rejected">The call was declined.</string>
+    <string name="call_error_restricted">Calls are restricted.</string>
+    <string name="call_error_generic">Could not place the call. Check the SIM card or the coverage.</string>
+    <string name="unknown_caller">Unknown Number</string>
+    <string name="hidden_number">Hidden Number</string>
+    <string name="dialer_hint">Enter phone number</string>
+    <string name="enter_phone_number_prompt">Please enter a phone number</string>
+    <string name="external_dial_confirm_title">Do you want to call?</string>
+    <string name="external_dial_confirm_call">CALL</string>
+    <string name="external_dial_blocked_title">This call is not allowed</string>
+    <string name="external_dial_blocked_message">This phone cannot call that number. Ask your family for help.</string>
+    <string name="select_default_dialer_instructions">Select CalmaPhone in the \'Phone\' section</string>
+
+    <!-- Active Call Screen -->
+    <string name="call_ringing">Incoming Call...</string>
+    <string name="call_dialing">Calling...</string>
+    <string name="call_ongoing">In Call</string>
+    <string name="call_error">Call Error</string>
+    <string name="call_answer">ANSWER</string>
+    <string name="call_hangup">HANG UP</string>
+    <string name="call_retry">CALL AGAIN</string>
+    <string name="call_keypad_show">KEYPAD</string>
+    <string name="call_keypad_hide">HIDE KEYPAD</string>
+    <string name="call_decline">DECLINE</string>
+    <string name="call_speaker_active">SPEAKER ON</string>
+    <string name="call_speaker_enable">TURN ON SPEAKER</string>
+    <string name="call_return_home">RETURN TO MAIN SCREEN</string>
+
+    <!-- SMS & Messaging -->
+    <string name="close_action">Close</string>
+    <string name="tts_new_message_alert">You have a new message from %1$s. It says: %2$s</string>
+
+    <!-- Camera & Gallery -->
+    <string name="camera_mode_photo">PHOTO</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="switch_camera">Switch Camera</string>
+    <string name="open_gallery">Gallery</string>
+    <string name="gallery_empty">No photos saved</string>
+    <string name="photo_captured">Photo saved</string>
+
+    <!-- Admin PIN -->
+    <string name="admin_pin_title">Administrator Access</string>
+    <string name="enter_pin_prompt">Enter 4 to 6-digit PIN to access settings</string>
+    <string name="pin_error">Incorrect PIN. Please try again.</string>
+    <string name="pin_lockout_warning">Too many attempts. Please wait %1$d seconds.</string>
+    <string name="silent_install_failed_toast">Update failed (status %1$d%2$s). The launcher was not updated.</string>
+    <string name="calmawa_record_error">Could not start audio recording</string>
+    <string name="calmawa_share_error">Could not share audio with WhatsApp</string>
+
+    <!-- Admin Settings Main Menu -->
+    <string name="admin_submenu_main">Admin settings</string>
+    <string name="admin_submenu_sound">Sound and ringtone</string>
+    <string name="admin_submenu_display">Display and layout</string>
+    <string name="admin_submenu_apps">Other apps</string>
+    <string name="admin_submenu_sensors">Sensor wake-up</string>
+    <string name="admin_submenu_security">Security and system</string>
+    <string name="admin_submenu_updates">System updates</string>
+
+    <string name="admin_menu_sound_desc">Volume, ringtones, vibration and the silence button</string>
+    <string name="admin_menu_display_desc">Columns, dark theme, auto brightness, 24-hour format</string>
+    <string name="admin_menu_apps_desc">Other installed apps the senior may open, and favourites on Home</string>
+    <string name="admin_menu_sensors_desc">Wave to wake, lift to wake, pocket protection</string>
+    <string name="admin_menu_security_desc">PIN, screen lock, kiosk mode, notification filter, exit to Android</string>
+    <string name="admin_menu_updates_desc">OTA automatic updates, APK installation</string>
+    <string name="admin_menu_phone_desc">Calls, contacts, hands-free and call filter</string>
+    <string name="admin_menu_emergency_desc">SOS button, emergency contacts, name and home address</string>
+    <string name="admin_menu_messaging_desc">Calma WA and WhatsApp video and voice calls</string>
+    <string name="admin_menu_camera_photos_desc">Simple camera and photo gallery</string>
+
+    <!-- Admin Settings Thematic Sections -->
+    <string name="admin_section_senior_phone">The senior\'s phone</string>
+    <string name="admin_section_look_and_sound">How it looks and sounds</string>
+    <string name="admin_section_protection_system">Protection and system</string>
+
+    <!-- Admin Health Status Banner -->
+    <string name="admin_health_status_title">Device health</string>
+    <string name="admin_health_status_ok">All core protections and roles are active</string>
+    <string name="admin_health_status_warnings">%d configuration warnings require attention</string>
+    <string name="admin_health_status_warning_singular">1 configuration warning requires attention</string>
+    <string name="admin_health_status_show_details">Show warnings</string>
+    <string name="admin_health_status_hide_details">Hide warnings</string>
+
+    <string name="admin_card_permissions">System permissions</string>
+    <string name="admin_card_permissions_ok">All core permissions granted</string>
+    <string name="admin_card_permissions_missing">Tap to review missing permissions</string>
+    <string name="admin_mode_enabled">Device Administrator Enabled</string>
+
+    <!-- Sound Submenu -->
+    <string name="sound_ring_volume">Ringtone Volume</string>
+    <string name="sound_voice_volume">Call Voice Volume</string>
+    <string name="sound_notif_volume">Notification Volume</string>
+    <string name="sound_ringtone_calma_only">This tone rings only while CalmaPhone is the phone app. Until then calls keep the phone\'s own ringtone.</string>
+
+    <!-- Display Submenu -->
+
+    <!-- Apps Submenu -->
+
+    <!-- Contacts Submenu -->
+
+    <!-- Call Filtering -->
+    <string name="call_filter_title">Incoming Call Filter</string>
+    <string name="call_filter_desc">Protects against spam and unknown callers by blocking before ringing</string>
+    <string name="call_filter_all">All Calls</string>
+    <string name="call_filter_all_desc">Allow any incoming phone call without restrictions</string>
+    <string name="call_filter_contacts">Contacts Only</string>
+    <string name="call_filter_contacts_desc">Only ring for phone numbers saved in contacts</string>
+    <string name="call_filter_favorites">Favorites Only</string>
+    <string name="call_filter_favorites_desc">Only ring for contacts marked as starred favorites</string>
+    <string name="select_call_screening_instructions">Select CalmaPhone in the \'Caller ID &amp; spam app\' section</string>
+    <string name="call_filter_status_active_dialer_title">Active (Default Phone App)</string>
+    <string name="call_filter_status_active_dialer_desc">Calls are screened directly by Calma\'s phone app.</string>
+    <string name="call_filter_status_active_screening_title">Active (Call Screening)</string>
+    <string name="call_filter_status_active_screening_desc">Calls are screened by Calma using the system call screening service without replacing your phone app.</string>
+    <string name="call_filter_displaced_apps_note">Replaces call screening from: %1$s</string>
+    <string name="call_filter_status_inactive_title">Filter Inactive</string>
+    <string name="call_filter_inactive_needs_screening_role">CalmaPhone cannot block calls because it is not the default phone app and lacks the Call Screening role. Calls will not be filtered.</string>
+    <string name="call_filter_inactive_needs_dialer_role">On this Android version, filtering calls requires CalmaPhone to be the default phone app.</string>
+    <string name="call_filter_action_enable_screening">Enable Call Screening</string>
+    <string name="call_filter_action_set_default_dialer">Set Default Phone App</string>
+
+    <!-- Sensors Submenu -->
+    <string name="sensors_wave_desc">Turn screen on by waving hand over proximity sensor</string>
+    <string name="sensors_lift_desc">Turn screen on automatically when picking up the phone</string>
+    <string name="sensors_pocket_desc">Prevent accidental wakeups when phone is in pocket or face down</string>
+
+    <!-- Security & Kiosk Submenu -->
+    <string name="device_owner_active">Device Owner Active (Complete Protection)</string>
+    <string name="security_change_pin_dialog_title">Change Admin PIN</string>
+    <string name="security_new_pin_prompt">Enter new 4-digit PIN</string>
+    <string name="security_pin_changed">PIN updated successfully</string>
+    <string name="security_uninstall_app">Uninstall CalmaPhone</string>
+    <string name="security_uninstall_confirm_title">Uninstall Application?</string>
+    <string name="security_uninstall_confirm_msg">Enter admin PIN or master PIN to uninstall.</string>
+
+    <!-- Updates Submenu -->
+    <string name="updates_error">Could not check updates. Check internet connection.</string>
+
+    <!-- Permissions Screen & Warnings -->
+    <string name="status_active">ACTIVE</string>
+
+    <string name="permission_phone_calls">Phone &amp; Calls</string>
+    <string name="permission_phone_calls_desc">Make and receive phone calls, detect in-call status</string>
+    <string name="permission_contacts">Contacts &amp; Phonebook</string>
+    <string name="permission_sms">SMS Messages</string>
+    <string name="permission_camera">Camera &amp; Photos</string>
+    <string name="permission_audio">Microphone &amp; Audio</string>
+    <string name="permission_notifications">Notifications</string>
+    <string name="permission_dnd">Do Not Disturb Access</string>
+    <string name="permission_device_admin_desc">Allows locking screen and turning screen off cleanly</string>
+
+    <string name="silence_risk_urgent">PHONE IS MUTED AND CANNOT BE UNMUTED AUTOMATICALLY. Grant Do Not Disturb access immediately.</string>
+    <string name="silence_risk_system_dnd">PHONE IS MUTED BY ANDROID SETTINGS. Do Not Disturb was turned on from system settings; Calma cannot turn it off. Turn off Do Not Disturb in sound settings.</string>
+    <string name="silence_risk_preventive">Risk of permanent silence: Grant Do Not Disturb access to allow automatic volume recovery.</string>
+    <string name="action_open_dnd_settings">Open DND Settings</string>
+
+    <!-- Setup Wizard & First Config -->
+    <string name="wizard_start_button">Start Configuration</string>
+
+    <!-- Foreground Notifications & Channels -->
+    <string name="notif_channel_active_call">Incoming calls</string>
+    <string name="notif_channel_active_call_desc">Shows full-screen active call screen</string>
+    <string name="notif_call_in_progress">Call in progress</string>
+    <string name="notif_tap_to_return_call">Tap to return to call</string>
+    <string name="notif_call_incoming">Incoming call</string>
+    <string name="notif_channel_ongoing_call">Call in progress</string>
+    <string name="notif_channel_ongoing_call_desc">A quiet reminder of the call in progress, to return to it</string>
+
+    <!-- Sensor Test -->
+    <!-- Localized strings batch -->
+    <string name="admin_alert_not_home_title">This phone does not start with CalmaPhone</string>
+    <string name="admin_alert_not_home_desc">Another launcher is default: pressing Home will exit to Android.</string>
+    <string name="admin_alert_not_home_action">SET CALMA LAUNCHER AS DEFAULT HOME</string>
+    <string name="admin_alert_screen_off_disabled_title">Uninstall protection is off</string>
+    <string name="admin_alert_screen_off_disabled_desc">CalmaPhone is not a device administrator, so it can be uninstalled in one step. It has not been turned on yet, or it was turned off when someone started an uninstall.</string>
+    <string name="admin_alert_screen_off_disabled_action">TURN ON PROTECTION</string>
+    <string name="admin_alert_settings_reset_title">Settings were reset to factory values</string>
+    <string name="admin_alert_settings_reset_desc">The settings file on this phone was damaged and has been replaced with the factory settings. Review the PIN, the Home apps and the sound levels.</string>
+    <string name="admin_alert_settings_storage_title">Settings could not be saved</string>
+    <string name="admin_alert_settings_storage_desc">The phone could not read or save its settings, usually because its storage is full. Free up space and check that your latest changes were kept.</string>
+    <string name="admin_alert_pinning_not_engaged_title">Screen pinning inactive</string>
+    <string name="admin_alert_pinning_not_engaged_desc">Screen pinning is configured but not currently active. The senior may have dismissed the system confirmation, or pinning was lost after opening system settings.</string>
+    <string name="admin_alert_pinning_not_engaged_action">RE-ARM SCREEN PINNING NOW</string>
+    <string name="sound_temp_silence_active">Silence active: automatic restore in %1$d min</string>
+    <string name="sound_fixed_levels_title">Fixed Volume Levels</string>
+    <string name="sound_ringtone_title">Ringtone</string>
+    <string name="sound_notif_sound_title">Notification Sound</string>
+    <string name="sound_vibrate_calls_title">Vibrate for Calls and Messages</string>
+    <string name="sound_vibrate_calls_desc">Vibrate in addition to playing sound (default YES)</string>
+    <string name="sound_read_sms_title">Read Messages Aloud</string>
+    <string name="sound_read_sms_desc">Automatically speak incoming SMS aloud (default NO)</string>
+    <string name="sound_button_clicks_title">Button click sounds</string>
+    <string name="sound_button_clicks_desc">Play a sound when buttons and tiles are pressed</string>
+    <string name="sound_auto_handsfree_detail">Automatically activate speaker when answering or starting calls (for hearing impaired)</string>
+    <string name="sound_user_handsfree_title">Allow User to Toggle Speaker</string>
+    <string name="sound_user_handsfree_desc">If OFF (recommended), hides speaker button during calls for maximum simplicity</string>
+    <string name="sound_select_ringtone_title">Select Ringtone</string>
+    <string name="sound_select_notif_tone_title">Select Notification Tone</string>
+    <string name="sound_no_ringtones_found">No ringtones found in system.</string>
+    <string name="display_columns_row_title">Buttons per Row on Home</string>
+    <string name="display_columns_row_desc">With 2, buttons are larger; with 3, more apps fit on screen. Height is distributed automatically.</string>
+    <string name="display_per_row">per row</string>
+    <string name="display_brightness_title">Screen Brightness</string>
+    <string name="display_brightness_auto_desc">Managed by system based on ambient light</string>
+    <string name="display_brightness_manual_desc">Applies while CalmaPhone is on screen.</string>
+    <string name="display_24h_title">24-Hour Clock Format</string>
+    <string name="contacts_allow_add_title">Add Contacts in Phone</string>
+    <string name="contacts_allow_add_detail">Allows senior or caregiver to add numbers from phone app (default NO)</string>
+    <string name="sensors_lift_title">Lift to Wake</string>
+    <string name="sensors_wave_title">Wave to Wake</string>
+    <string name="sensors_pocket_title">Pocket Protection</string>
+    <string name="security_lock_type_title">Lock type</string>
+    <string name="security_lock_option_padlock">Calma padlock</string>
+    <string name="security_lock_option_padlock_desc">Big padlock screen with clock, battery and notifications. It replaces Android\'s lock screen.</string>
+    <string name="security_lock_option_android">Android lock</string>
+    <string name="security_lock_option_android_desc">The phone\'s own lock screen, with the PIN, pattern or fingerprint set in Android.</string>
+    <string name="security_lock_two_locks_warning">This phone also has an Android lock, so the user will see the padlock and then Android\'s lock. Set Android\'s lock to None to keep only the padlock.</string>
+    <string name="security_lock_none_warning">Android\'s lock is set to None, so this phone has no lock at all. Set a PIN, pattern or fingerprint in Android.</string>
+    <string name="security_lock_managed_by_android">The lock is managed by Android</string>
+    <string name="security_lock_managed_by_android_desc">CalmaPhone uses the phone\'s own lock screen. Change the PIN, pattern or fingerprint in Android\'s security settings.</string>
+    <string name="security_notification_filter_entry_desc">Choose which apps may show notifications</string>
+    <string name="security_change_admin_pin_action">CHANGE ADMIN PIN</string>
+    <string name="security_user_desktop_title">User Home Screen</string>
+    <string name="security_external_apps_title">External Apps on Home Screen</string>
+    <string name="security_external_apps_disabled_by_pinning">Not available while screen pinning is active (turn pinning off in Security to allow other apps).</string>
+    <string name="apps_selection_needs_external_apps">Turn on "Other apps" above first. Until you do, the apps you tick here will not appear on the Home screen or in the app list.</string>
+    <string name="apps_selection_blocked_by_pinning">Screen pinning is on, which turns off "Other apps". Turn pinning off in Security to put other apps on the Home screen.</string>
+    <string name="security_external_apps_allowed">User can launch allowed external apps (WhatsApp, clock...).</string>
+    <string name="security_external_apps_disallowed">User can only access CalmaPhone screens.</string>
+    <string name="security_screen_pinning_title">Screen Pinning</string>
+    <string name="security_screen_pinning_blocked_by">Turn these off first to use screen pinning: %1$s.</string>
+    <string name="pinning_conflict_external_apps">other apps</string>
+    <string name="pinning_conflict_calma_wa">Calma WA (WhatsApp)</string>
+    <string name="pinning_conflict_calma_map">Calma Map</string>
+    <string name="pinning_conflict_user_identity">Calma ID (map button)</string>
+    <string name="security_screen_pinning_desc">Blocks notification shade and launcher exit. Android prompts for confirmation.</string>
+    <string name="security_all_apps_button">ALL APPS</string>
+    <string name="security_android_settings_button">ANDROID SETTINGS</string>
+    <string name="security_power_control_title">Phone Power Controls</string>
+    <string name="security_reboot_action">REBOOT</string>
+    <string name="security_power_off_action">POWER OFF</string>
+    <string name="security_factory_reset_title">Factory Reset Device</string>
+    <string name="security_factory_reset_owner_desc">The phone is protected under Device Owner mode. To unenroll device and fully uninstall app, factory reset is required.</string>
+    <string name="security_factory_reset_action">FACTORY RESET</string>
+    <string name="security_adb_options_title">Developer Options (ADB)</string>
+    <string name="security_adb_options_desc">If you enabled Device Owner via ADB console (debug environment), you can attempt revocation without formatting.</string>
+    <string name="security_remove_device_owner_adb">REMOVE DEVICE OWNER MODE (ADB)</string>
+    <string name="security_choose_other_home">CHOOSE ANOTHER HOME SCREEN</string>
+    <string name="security_reboot_dialog_title">Reboot device?</string>
+    <string name="security_reboot_dialog_msg">System will reboot immediately.</string>
+    <string name="security_reboot_now">REBOOT NOW</string>
+    <string name="security_reboot_failed_title">Could not reboot</string>
+    <string name="security_reboot_failed_msg">The device could not be rebooted. Make sure there is no ongoing call and try again.</string>
+    <string name="security_power_off_dialog_title">Power off device?</string>
+    <string name="security_power_off_dialog_msg">Power menu will be enabled so you can shut down the device.</string>
+    <string name="security_power_off_instructions_title">Power button enabled</string>
+    <string name="security_power_off_instructions_msg">Hold the physical power button on the phone now to shut down. Protection will reactivate automatically in 30 seconds.</string>
+    <string name="security_power_off_failed_title">Could not enable power menu</string>
+    <string name="security_power_off_failed_msg">Failed to enable the power button. Please try again.</string>
+    <string name="security_factory_reset_prompt">This action will erase all data to unenroll CalmaPhone. Enter Admin PIN to continue.</string>
+    <string name="security_final_warning_title">FINAL WARNING</string>
+    <string name="security_factory_reset_warning">The phone will be completely wiped and restored to factory defaults. All photos, contacts and data will be erased. Are you sure?</string>
+    <string name="security_yes_reset_all">YES, RESET EVERYTHING</string>
+    <string name="security_deactivate_device_owner_title">Deactivate Device Owner Mode</string>
+    <string name="security_deactivate_device_owner_msg">Will attempt to revoke Device Owner privileges and restore system launcher. Enter Admin PIN.</string>
+    <string name="security_deactivate_action">DEACTIVATE</string>
+    <string name="security_uninstall_admin_warning">Device Administrator will be deactivated to proceed with uninstall.</string>
+    <string name="updates_origin_qr">Source: QR Provisioning - updateable via this channel</string>
+    <string name="updates_origin_adb">Source: manual activation (ADB). If installed from Play Store, signature will differ.</string>
+    <string name="updates_do_required">Silent update installation requires Device Owner mode.</string>
+    <string name="updates_retry_button">RETRY DOWNLOAD AND INSTALLATION</string>
+    <string name="updates_download_now">DOWNLOAD AND INSTALL NOW</string>
+    <string name="updates_mode_do">Mode: Device Owner (silent install)</string>
+    <string name="updates_mode_standard">Mode: Standard (requires confirmation)</string>
+    <string name="updates_server_checking">CHECKING SERVER...</string>
+    <string name="updates_check_now">CHECK FOR UPDATES</string>
+    <string name="updates_new_version_banner">New version v%1$s (code %2$d)!</string>
+    <string name="updates_whats_new">What\'s new:
+%1$s</string>
+    <string name="updates_system_up_to_date">The system is up to date with the latest version (v%1$s).</string>
+    <string name="action_save">SAVE</string>
+    <string name="action_cancel">CANCEL</string>
+    <string name="action_continue">CONTINUE</string>
+    <string name="action_configure">CONFIGURE</string>
+    <string name="gallery_empty_desc">No photos saved yet.
+You can take photos with the Camera button.</string>
+    <string name="gallery_partial_access_notice">Only some photos are shown. Ask your family for help to see them all.</string>
+    <string name="gallery_choose_more_photos">Choose more photos</string>
+    <string name="gallery_zoom_hint">Pinch with 2 fingers or double tap to zoom</string>
+    <string name="sensors_test_title">Sensor Diagnostics</string>
+    <string name="sensors_last_wake_trigger">LAST WAKE TRIGGER</string>
+    <string name="sensors_trigger_count">%1$d triggers</string>
+    <string name="sensors_proximity_title">Proximity Sensor</string>
+    <string name="sensors_light_title">Light Sensor</string>
+    <string name="sensors_tuning_title">Tolerance Fine Tuning</string>
+    <string name="sensors_save_calibration">SAVE CALIBRATION</string>
+    <string name="sensors_test_instruction">Lock phone with side button and wave hand to test</string>
+    <string name="action_default">DEFAULT</string>
+    <string name="sensors_test_lock_action">TEST LOCK AND WAKE NOW</string>
+    <string name="wizard_continue_anyway">CONTINUE ANYWAY</string>
+    <string name="wizard_incomplete_title">Setup Incomplete</string>
+    <string name="wizard_step_pin_title">Administrator PIN</string>
+    <string name="wizard_step_pin_desc">The PIN to access Admin Settings is:\n\n%1$s\n\nWrite it down. You can change it later in Settings → Security &amp; System.</string>
+    <string name="admin_access_hint">To come back to these settings, press and hold the gear at the top of the Home screen until it opens.</string>
+    <string name="wizard_step_home_impact">Without this, pressing the Home button or gestures will take the senior back to the standard Android desktop.</string>
+    <string name="sim_disable_pin_title">Disable SIM PIN</string>
+    <string name="sim_disable_pin_desc">Prevents the phone from being unreachable without signal after restarting or battery loss. We recommend disabling the SIM card PIN.</string>
+    <string name="sim_disable_pin_action">OPEN SIM LOCK SETTINGS</string>
+    <string name="permission_quality_title">Incomplete permissions detected</string>
+    <string name="permission_quality_subtitle">A permission only works if granted permanently.</string>
+    <string name="permission_quality_one_time">• Granted \'Only this time\' and expired: %1$s. Re-grant using \'While using the app\'.</string>
+    <string name="permission_quality_partial_photos">• Photos: \'Select photos\' was chosen. \'Allow all\' is required.</string>
+    <string name="permission_review_in_settings">REVIEW PERMISSIONS IN SETTINGS</string>
+    <string name="provisioning_terms_title">Provisioning Terms</string>
+    <string name="provisioning_terms_desc">This device will be configured in Managed Protected Mode (Device Owner) with:</string>
+    <string name="provisioning_feature_1">Prevents accidental changes to volume, settings or app removal.</string>
+    <string name="provisioning_feature_2">Screens with giant buttons, contact photos, and simplified calling for seniors.</string>
+    <string name="provisioning_feature_3">Allows designated family members and caregivers to safely assist and update device.</string>
+    <string name="provisioning_accept_continue">ACCEPT AND CONTINUE</string>
+    <string name="compliance_title">Device Provisioning</string>
+    <string name="compliance_desc">Configuring device automatically and safely for senior users.</string>
+    <string name="compliance_protection_active">System protection active</string>
+    <string name="compliance_finishing">Finishing setup...</string>
+    <string name="compliance_retry">RETRY</string>
+    <string name="compliance_failed">Policy application failed</string>
+    <string name="compliance_step_failed">Configuration error</string>
+    <string name="provisioning_cancel_title">Cancel setup?</string>
+    <string name="provisioning_cancel_warning">If you cancel Android Enterprise setup now, the device will stop and will require a factory reset to be configured again.</string>
+    <string name="provisioning_confirm_cancel">CANCEL AND EXIT</string>
+    <string name="provisioning_continue_setup">CONTINUE SETUP</string>
+    <string name="provisioning_incompatible_mode_title">Incompatible Mode</string>
+    <string name="provisioning_incompatible_mode_desc">This launcher requires a fully managed device (Device Owner) and cannot be provisioned as a work profile.</string>
+
+    <!-- Calma WA (Internal Sub-App) -->
+    <string name="calma_wa_title">Calma WA</string>
+    <string name="calma_wa_subtitle">Simplified WhatsApp for Seniors</string>
+    <string name="calma_wa_btn_open_whatsapp">Open WhatsApp</string>
+    <string name="calma_wa_btn_chat">Open Chat</string>
+    <string name="calma_wa_btn_record_audio">Voice Message</string>
+    <string name="calma_wa_btn_videocall">Video Call</string>
+    <string name="calma_wa_btn_voicecall">Voice Call</string>
+    <string name="calma_wa_btn_stop">Stop</string>
+    <string name="calma_wa_recording">Recording...</string>
+    <string name="calma_wa_recorded">Recorded</string>
+    <string name="calma_wa_audio_too_short">Audio too short (minimum 0.5 seconds)</string>
+    <string name="calma_wa_audio_not_found">Audio file not found</string>
+    <string name="calma_wa_not_installed">WhatsApp is not installed on this device</string>
+    <string name="calma_wa_call_error">Could not start WhatsApp call</string>
+    <string name="calma_wa_auto_hung_up">Call ended automatically</string>
+    <string name="calma_wa_btn_send">Send</string>
+    <string name="calma_wa_contact_not_found">Contact not found</string>
+    <string name="calma_wa_permission_mic_required">Microphone permission is required to record audio</string>
+    <string name="calma_wa_connecting_call">Connecting WhatsApp call…</string>
+    <string name="calma_wa_connecting_videocall">Connecting WhatsApp video call…</string>
+    <string name="no_whatsapp_contacts">No WhatsApp contacts found</string>
+    <string name="calma_wa_no_favorites">No favorite WhatsApp contacts found</string>
+    <string name="lock_screen_unlock_action">Unlock</string>
+    <string name="lock_screen_padlock_label">Padlock. Press and hold to unlock the phone.</string>
+    <string name="lock_screen_unlocked">Unlocked</string>
+    <string name="lock_screen_hold_progress">Holding: %1$d percent</string>
+    <string name="home_tile_phone">Phone</string>
+    <string name="home_tile_whatsapp">WhatsApp</string>
+    <string name="home_tile_messages">Messages</string>
+    <string name="home_tile_camera">Camera</string>
+    <string name="home_tile_gallery">Photos</string>
+    <string name="home_tile_contacts">Contacts</string>
+    <string name="home_tile_identity">My details</string>
+    <string name="home_tile_map">Map</string>
+    <string name="home_tile_apps">Apps</string>
+    <string name="home_tile_needs_repair">%1$s is not working: ask for help</string>
+    <string name="home_alert_silenced_title">Phone is silenced</string>
+    <string name="home_alert_silenced_subtitle">Tap to turn the ringer back on</string>
+    <string name="home_alert_airplane_title">Airplane mode is on</string>
+    <string name="home_alert_airplane_subtitle">Nobody can call you. Ask for help to turn it off</string>
+    <string name="home_alert_no_sim_title">No SIM card</string>
+    <string name="home_alert_no_sim_subtitle">Calls and messages will not arrive. Ask for help</string>
+    <string name="home_alert_no_coverage_title">No coverage</string>
+    <string name="home_alert_no_coverage_subtitle">Calls cannot get through from here</string>
+    <string name="home_alert_safe_mode_title">Safe mode</string>
+    <string name="home_alert_safe_mode_subtitle">Call support</string>
+    <string name="home_alert_role_home_title">Main screen changed</string>
+    <string name="home_alert_role_home_subtitle">Ask your family to restore Calma as home</string>
+    <string name="home_alert_role_dialer_title">Phone app changed</string>
+    <string name="home_alert_role_dialer_subtitle">Ask your family to restore Calma phone</string>
+    <string name="home_alert_listener_disconnected_title">Notifications paused</string>
+    <string name="home_alert_listener_disconnected_subtitle">Ask your family to check notification access</string>
+    <string name="home_tile_sos">SOS</string>
+    <string name="sos_hold_hint">Keep pressing for two seconds to call for help</string>
+    <string name="sos_hold_hint_contact">Keep pressing for two seconds to call %1$s</string>
+    <string name="sos_call_contact">HOLD TO CALL %1$s</string>
+    <string name="sos_call_general">HOLD TO CALL FOR HELP</string>
+    <string name="home_silence_restore_title">Turn the sound back on?</string>
+    <string name="home_silence_restore_message">The phone is silenced (%1$d min left). Calls and messages will not be heard until the sound comes back.</string>
+    <string name="home_silence_restore_confirm">TURN SOUND ON</string>
+    <string name="home_silence_title">Silence the phone</string>
+    <string name="home_silence_message">Choose how long the phone should stay silent. The sound comes back on its own afterwards.</string>
+    <string name="home_silence_minutes">%1$d MINUTES</string>
+    <string name="home_silence_remaining">SILENCED · %1$d min</string>
+    <string name="home_silence_one_hour">1 HOUR</string>
+    <string name="home_silence_two_hours">2 HOURS</string>
+    <string name="common_cancel">CANCEL</string>
+    <string name="contact_favourite">Favourite</string>
+    <string name="contact_call_action">Call %1$s</string>
+    <string name="photo_enlarged">Enlarged photo</string>
+    <string name="permission_unavailable_badge">NOT AVAILABLE</string>
+    <string name="permission_unavailable_low_ram">This phone is an Android (Go edition) device, which does not support notification access. Calma WA works, but it cannot hang up WhatsApp calls on its own or count unread messages.</string>
+    <string name="admin_notification_filter_title">Notification filter</string>
+    <string name="admin_notification_filter_desc">Only the apps you choose may show notifications. Everything else is removed as it arrives.</string>
+    <string name="admin_notification_filter_limitation">Some notifications cannot be removed: Android does not let an app remove another app\'s ongoing notifications, such as music playing or navigation in progress.</string>
+    <string name="admin_notification_filter_list_header">Apps allowed to notify</string>
+    <string name="admin_notification_filter_no_access_title">Notification access needed</string>
+    <string name="admin_notification_filter_no_access_desc">The filter cannot remove anything until CalmaPhone is allowed to read notifications. Grant the access in Android settings.</string>
+    <string name="admin_notification_filter_no_access_button">Grant access</string>
+    <string name="admin_notification_filter_whatsapp_note">WhatsApp can always notify while Calma WA is on, so it is not listed here.</string>
+    <string name="cd_notification_bell">Notification bell</string>
+    <string name="cd_error">Error</string>
+    <string name="cd_app_logo">CalmaPhone logo</string>
+    <string name="cd_photo">Photo</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_keypad_delete">Delete digit</string>
+    <string name="cd_keypad_call">Call</string>
+    <string name="cd_wifi_connected">Wi-Fi connected</string>
+    <string name="cd_wifi_off">Wi-Fi off</string>
+    <string name="cd_wifi">Wi-Fi</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_clear">Clear</string>
+    <string name="cd_back">Back</string>
+    <string name="device_admin_activate_prompt">Turn on CalmaPhone in Device administrators</string>
+
+    <!-- Feature catalogue text (D-04): named from features_config.json. -->
+    <string name="cat_perm_perm_call_phone_title">Phone calls</string>
+    <string name="cat_perm_perm_call_phone_description">Lets the phone place a call with a single tap from the contact list.</string>
+    <string name="cat_perm_perm_read_contacts_title">Read contacts</string>
+    <string name="cat_perm_perm_read_contacts_description">Shows the contact list with large photos and high-contrast names.</string>
+    <string name="cat_perm_perm_write_contacts_title">Save contacts</string>
+    <string name="cat_perm_perm_write_contacts_description">Lets the contact list add and edit contacts.</string>
+    <string name="cat_perm_perm_read_call_log_title">Call history</string>
+    <string name="cat_perm_perm_read_call_log_description">Shows incoming calls and warns about missed ones.</string>
+    <string name="cat_perm_perm_read_phone_state_title">Telephony state</string>
+    <string name="cat_perm_perm_read_phone_state_description">Detects whether the mobile line has coverage and whether a call is in progress.</string>
+    <string name="cat_perm_perm_answer_calls_title">Answer calls</string>
+    <string name="cat_perm_perm_answer_calls_description">Lets a call be answered with the large green button.</string>
+    <string name="cat_perm_perm_default_dialer_title">Default phone app</string>
+    <string name="cat_perm_perm_default_dialer_description">Lets CalmaPhone replace the built-in call screen with its own simplified one.</string>
+    <string name="cat_perm_perm_call_screening_title">Call screening (anti-scam)</string>
+    <string name="cat_perm_perm_call_screening_description">Filters and blocks unwanted calls before ringing without changing your default phone app.</string>
+    <string name="cat_perm_perm_dnd_access_title">Do Not Disturb access</string>
+    <string name="cat_perm_perm_dnd_access_description">Lets the phone restore its volume and ringtone if it is silenced by mistake.</string>
+    <string name="cat_perm_perm_system_overlay_title">Display over other apps</string>
+    <string name="cat_perm_perm_system_overlay_description">Shows urgent warnings full screen, and makes the notification shade harder to open from inside the app.</string>
+    <string name="cat_perm_perm_camera_title">Camera</string>
+    <string name="cat_perm_perm_camera_description">Lets the phone take photos. When asked, choose ‘While using the app’ rather than ‘Only this time’.</string>
+    <string name="cat_perm_perm_record_audio_title">Microphone</string>
+    <string name="cat_perm_perm_record_audio_description">Lets the senior record voice messages for WhatsApp. When asked, choose ‘While using the app’ rather than ‘Only this time’.</string>
+    <string name="cat_perm_perm_sms_receive_title">Receive SMS</string>
+    <string name="cat_perm_perm_sms_receive_description">Shows incoming text messages with immediate, oversized alerts.</string>
+    <string name="cat_perm_perm_sms_read_title">Read SMS</string>
+    <string name="cat_perm_perm_sms_read_description">Opens the message inbox.</string>
+    <string name="cat_perm_perm_post_notifications_title">Notifications</string>
+    <string name="cat_perm_perm_post_notifications_description">Essential for the call screen to appear when the phone is locked or in a pocket.</string>
+    <string name="cat_perm_perm_full_screen_intent_title">Full-screen alerts</string>
+    <string name="cat_perm_perm_full_screen_intent_description">Lets an incoming call fill the screen and wake the phone.</string>
+    <string name="cat_perm_perm_write_storage_title">Save photos</string>
+    <string name="cat_perm_perm_write_storage_description">On Android 9 and earlier, without this the camera fires but the photo is not saved.</string>
+    <string name="cat_perm_perm_media_images_title">Photo access</string>
+    <string name="cat_perm_perm_media_images_description">Access to the photos on the phone. When asked, choose ‘Allow all’ rather than selecting individual photos.</string>
+    <string name="cat_perm_perm_device_admin_title">Device administrator</string>
+    <string name="cat_perm_perm_device_admin_description">Lets the app turn the screen off in software and set locking policies.</string>
+    <string name="cat_perm_perm_oem_autostart_title">Autostart (manufacturer)</string>
+    <string name="cat_perm_perm_oem_autostart_description">Stops the manufacturer\'s own software from shutting CalmaPhone down in the background.</string>
+    <string name="cat_perm_perm_notification_listener_title">Notification access (Calma WA)</string>
+    <string name="cat_perm_perm_notification_listener_description">Detects WhatsApp calls in progress so they can be hung up automatically, and counts unread messages.</string>
+    <string name="cat_perm_perm_battery_optimization_title">Battery optimisation</string>
+    <string name="cat_perm_perm_battery_optimization_description">Lets the app keep running instead of being stopped by the power manager.</string>
+    <string name="cat_perm_perm_xiaomi_background_start_title">Pop-up windows in the background</string>
+    <string name="cat_perm_perm_xiaomi_background_start_description">Without this Xiaomi permission the incoming-call screen cannot appear, and the phone rings with a black screen.</string>
+    <string name="cat_perm_perm_xiaomi_lockscreen_title">Show on the lock screen</string>
+    <string name="cat_perm_perm_xiaomi_lockscreen_description">Lets the high-contrast lock screen appear when the phone is woken.</string>
+    <string name="cat_feat_feature_sound_control_title">Sound control</string>
+    <string name="cat_feat_feature_sound_control_description">Prevents the phone being silenced by mistake and keeps the ringer audible.</string>
+    <string name="cat_feat_feature_custom_phone_title">Phone app</string>
+    <string name="cat_feat_feature_custom_phone_description">Contact list with photos, and a keypad for dialling.</string>
+    <string name="cat_feat_feature_incall_dialer_title">Call screen (InCall)</string>
+    <string name="cat_feat_feature_incall_dialer_description">A clear screen for answering, talking and hanging up.</string>
+    <string name="cat_feat_feature_custom_sms_title">Messages app</string>
+    <string name="cat_feat_feature_custom_sms_description">Messages in large text.</string>
+    <string name="cat_feat_feature_custom_camera_title">Camera</string>
+    <string name="cat_feat_feature_custom_camera_description">A clear viewfinder and one simple shutter button.</string>
+    <string name="cat_feat_feature_custom_gallery_title">Photos</string>
+    <string name="cat_feat_feature_custom_gallery_description">An album of large photos with a simplified full-screen viewer.</string>
+    <string name="cat_feat_feature_custom_contacts_title">Contacts</string>
+    <string name="cat_feat_feature_custom_contacts_description">Contact list with an enlarged detail card, direct calling and WhatsApp options in one place.</string>
+    <string name="cat_feat_feature_user_identity_title">User identity (Calma ID)</string>
+    <string name="cat_feat_feature_user_identity_description">Shows who the user is: name, home address and contact numbers, in case they get lost.</string>
+    <string name="cat_feat_feature_calma_map_title">Calma Map</string>
+    <string name="cat_feat_feature_calma_map_description">A simplified app with ‘Where am I’ and ‘How do I get home’ buttons, using the configured address.</string>
+    <string name="cat_feat_feature_pinned_mode_title">Screen pinning</string>
+    <string name="cat_feat_feature_pinned_mode_description">Confines the phone to this app, with no way out.</string>
+    <string name="cat_feat_feature_calma_wa_title">Calma WA</string>
+    <string name="cat_feat_feature_calma_wa_description">A simplified WhatsApp with contacts, video calls, voice notes and automatic hang-up.</string>
+    <string name="cat_feat_feature_lock_screen_title">Lock screen</string>
+    <string name="cat_feat_feature_lock_screen_description">Calma padlock with the time, date, battery and alerts, instead of Android\'s lock. Switch it off to use Android\'s own lock (PIN, pattern or fingerprint).</string>
+
+    <!-- D-04: extracted from the senior-facing screens. -->
+    <plurals name="feed_unread_messages">
+        <item quantity="one">1 new message</item>
+        <item quantity="other">%1$d new messages</item>
+    </plurals>
+    <plurals name="feed_unread_whatsapp">
+        <item quantity="one">1 WhatsApp message</item>
+        <item quantity="other">%1$d WhatsApp messages</item>
+    </plurals>
+    <plurals name="feed_missed_calls">
+        <item quantity="one">1 missed call</item>
+        <item quantity="other">%1$d missed calls</item>
+    </plurals>
+    <string name="cd_sound_silenced">Sound silenced</string>
+    <string name="cd_silence_sound">Silence sound</string>
+    <string name="error_opening_app">Error opening %1$s</string>
+    <string name="error_starting_sos">Could not start the SOS call</string>
+    <string name="relationship_child">Son/Daughter</string>
+    <string name="relationship_caregiver">Caregiver</string>
+    <string name="relationship_partner">Partner</string>
+    <string name="relationship_family">Family</string>
+    <string name="relationship_doctor">Doctor</string>
+    <string name="relationship_neighbour">Neighbour</string>
+    <string name="sensor_test_device_owner_only">The wake sensor is only available in Device Owner mode. In standard mode the sensors stay off.</string>
+    <string name="photo_capture_failed">The photo could not be saved. Check the storage space and try again.</string>
+    <string name="feed_wa_call_title">WhatsApp call in progress</string>
+    <string name="feed_wa_call_confirm_title">Hang up the WhatsApp call?</string>
+    <string name="feed_wa_call_confirm_message">The call will end for you and for the other person.</string>
+    <string name="feed_wa_call_subtitle">Tap to end the call</string>
+    <string name="feed_battery_low_title">Battery low (%1$d%%)</string>
+    <string name="feed_battery_low_subtitle">Plug the charger into the phone</string>
+    <string name="battery_percentage">%1$d%%</string>
+    <string name="contacts_available_count">%1$d contacts available</string>
+    <string name="contacts_add_action">ADD</string>
+    <string name="contacts_call_phone_action">CALL BY PHONE</string>
+    <string name="contacts_whatsapp_video_action">WHATSAPP VIDEO CALL</string>
+    <string name="contacts_whatsapp_message_action">WHATSAPP MESSAGE</string>
+    <string name="contact_mark_favourite">Mark as favourite</string>
+    <string name="identity_subtitle">Contact and emergency details</string>
+    <string name="identity_my_name_label">MY NAME IS</string>
+    <string name="identity_my_address_label">MY ADDRESS / HOME</string>
+    <string name="identity_call_in_need_label">IF HELP IS NEEDED, CALL:</string>
+    <string name="identity_no_contacts">No contact numbers have been set up yet.\nAsk your family to add them.</string>
+    <string name="identity_config_explanation">These details are shown on the user card and are used by Calma Map for ‘How do I get home’. They are kept even when the app is switched off.</string>
+    <string name="map_subtitle">Location and guided navigation</string>
+    <string name="map_where_am_i">WHERE AM I?</string>
+    <string name="map_where_am_i_subtitle">See my position on the map</string>
+    <string name="map_how_to_get_home">HOW DO I GET HOME</string>
+    <string name="map_how_to_get_home_subtitle">Guided route to my home</string>
+    <string name="map_address_not_set">Address not set up</string>
+    <string name="map_address_not_set_explanation">To guide you home, your family needs to add your address in the CalmaPhone settings. Ask them for help.</string>
+    <string name="map_config_destination_header">Destination set for ‘How do I get home’:</string>
+    <string name="map_config_no_home_address">No address yet. Type it in the home address field above and save.</string>
+    <string name="calmawa_config_videocalls_title">WhatsApp video calls</string>
+    <string name="calmawa_config_videocalls_desc">Shows the direct video call button (enabled by default)</string>
+    <string name="calmawa_config_audiocalls_title">WhatsApp voice calls</string>
+    <string name="calmawa_config_audiocalls_desc">Shows the voice call button (disabled by default)</string>
+    <string name="calmawa_config_autohangup_header">Handling and automatic hang-up:</string>
+    <string name="calmawa_config_autohangup_explanation">If a WhatsApp call is still running when the senior comes back to CalmaPhone, it is hung up after two seconds so it does not stay open by mistake. A call that is still ringing is never touched.</string>
+    <string name="record_audio_tap_to_start">Tap to start recording the voice message</string>
+    <string name="keypad_call_action">CALL</string>
+
+    <!-- D-04: extracted from the per-app configuration dialogs. -->
+    <string name="common_close">CLOSE</string>
+    <string name="common_cancel_action">CANCEL</string>
+    <string name="common_save">SAVE</string>
+    <string name="common_add">ADD</string>
+    <string name="common_understood">GOT IT</string>
+    <string name="common_ok">OK</string>
+    <string name="field_phone">Phone</string>
+    <string name="phone_config_favourites_only">Show favourites only</string>
+    <string name="phone_config_favourites_only_desc">Shows only starred contacts in the quick list.</string>
+    <string name="phone_config_keypad">Dial with the keypad</string>
+    <string name="phone_config_keypad_desc">Shows the number keypad for dialling any number.</string>
+    <string name="identity_config_full_name">User\'s full name</string>
+    <string name="identity_config_home_address">Home address (street, number, town)</string>
+    <string name="identity_config_new_contact_title">New emergency contact</string>
+    <string name="identity_config_contact_name_hint">Name (e.g. Carmen)</string>
+    <string name="identity_config_relationship_hint">Relationship (e.g. daughter, neighbour)</string>
+    <string name="identity_view_home_on_map">SEE HOME ON THE MAP</string>
+<!-- Extracted from the Compose layer (hardcoded-string audit) -->
+    <string name="map_no_maps_app">No maps app found</string>
+    <string name="map_navigation_failed">Could not start navigation</string>
+    <string name="apps_external_title">Other apps</string>
+    <string name="apps_favourite_hint">Adds a direct button on the Home screen. Room for %1$s.</string>
+    <string name="apps_selection_summary">Selected: %1$s    ·    On Home: %2$s of %3$s</string>
+    <string name="apps_loading_installed">Loading installed apps…</string>
+    <string name="contacts_device_book_title">Device address book</string>
+    <string name="contacts_open_book_failed">Could not open the address book</string>
+    <string name="contacts_manage_action">MANAGE CONTACTS</string>
+    <string name="contacts_add_emergency_action">ADD EMERGENCY CONTACT</string>
+    <string name="contacts_emergency_header">EMERGENCY CONTACTS (%1$s)</string>
+    <string name="contacts_emergency_explainer">SOS calls the first contact in this list. The list also appears in the \'My details\' app, under \'In case of need, call:\', with the full number for quick help.</string>
+    <string name="contacts_emergency_empty">No emergency contacts set. Tap \'Add emergency contact\' to pick one from the address book.</string>
+    <string name="contacts_deleted">Contact deleted</string>
+    <string name="contacts_pick_from_book_title">Pick from the address book</string>
+    <string name="contacts_search_hint">Search by name or number…</string>
+    <string name="contacts_add_to_emergency_title">Add to emergency contacts</string>
+    <string name="contacts_contact_label">Contact: %1$s</string>
+    <string name="contacts_phone_label">Phone: %1$s</string>
+    <string name="contacts_relationship_label">Relationship (optional):</string>
+    <string name="contacts_relationship_hint">e.g. Son, Carer…</string>
+    <string name="contacts_emergency_added">Emergency contact added: %1$s</string>
+    <string name="emergency_submenu_title">Emergency</string>
+    <string name="emergency_sos_toggle_title">SOS button</string>
+    <string name="emergency_sos_toggle_desc">Shows the SOS button on the Home screen. Holding it for two seconds calls the first emergency contact.</string>
+    <string name="emergency_sos_calls">Calls %1$s</string>
+    <string name="emergency_sos_needs_contact">Needs an emergency contact. Add one below.</string>
+    <string name="emergency_contact_sos_badge">SOS CALLS THIS ONE</string>
+    <string name="emergency_add_manually">ADD MANUALLY</string>
+    <string name="emergency_identity_saved">Details saved</string>
+    <string name="display_auto_brightness_title">Automatic brightness</string>
+    <string name="display_brightness_level_value">Level: %1$s %%</string>
+    <string name="display_dark_theme_title">Dark theme</string>
+    <string name="phone_submenu_title">Phone and contacts</string>
+    <string name="messaging_submenu_title">Messages and WhatsApp</string>
+    <string name="camera_photos_submenu_title">Camera and photos</string>
+    <string name="integrated_phone_title">Phone app</string>
+    <string name="integrated_phone_desc">Address book with photos, a large speed-dial keypad and call history.</string>
+    <string name="integrated_incall_title">Call screen (InCall)</string>
+    <string name="integrated_incall_desc">In-call screen with giant buttons, automatic speakerphone and call filtering.</string>
+    <string name="integrated_sms_title">SMS messages app</string>
+    <string name="integrated_sms_desc">Messages in large type, with quick replies.</string>
+    <string name="integrated_camera_title">Camera</string>
+    <string name="integrated_camera_desc">Sharp full-screen viewfinder and a simplified shutter button.</string>
+    <string name="integrated_gallery_title">Photo gallery</string>
+    <string name="integrated_gallery_desc">A separate photos app on the Home menu. Turned off, the gallery lives inside the camera.</string>
+    <string name="integrated_contacts_title">Contacts app</string>
+    <string name="integrated_contacts_desc">Senior contact list with direct phone calls and full-screen WhatsApp options.</string>
+    <string name="integrated_calmawa_title">Calma WA (WhatsApp)</string>
+    <string name="integrated_calmawa_desc">Simplified WhatsApp with large contacts, direct video calls, voice notes and automatic hang-up.</string>
+    <string name="integrated_identity_title">User identity (Calma ID)</string>
+    <string name="integrated_identity_desc">Shows name, home address and family emergency numbers. The same details drive Calma Map navigation.</string>
+    <string name="integrated_map_title">Calma Map</string>
+    <string name="integrated_map_desc">Help app with two buttons: \'Where am I?\' and \'How do I get home?\' (guided to the registered address).</string>
+    <string name="security_current_or_master_pin">Current or master PIN</string>
+    <string name="security_new_pin_field">New PIN (4 to 6 digits)</string>
+    <string name="security_factory_reset_dialog_title">Factory reset</string>
+    <string name="security_pin_incorrect">Incorrect PIN</string>
+    <string name="security_device_owner_cleared">Device Owner mode turned off</string>
+    <string name="security_open_settings_failed">Could not open Security settings</string>
+    <string name="security_manage_android_lock">MANAGE THE ANDROID LOCK</string>
+    <string name="sensors_battery_title">Battery optimisation (Device Owner)</string>
+    <string name="sensors_battery_desc">Gesture wake sensors stay off while the phone is idle, to protect battery life; they are meant for Device Owner installations.</string>
+    <string name="sensors_test_action">TEST THE SENSORS</string>
+    <string name="sound_volume_control_title">Control the phone\'s volume</string>
+    <string name="sound_volume_control_desc">Forces and holds the configured volume levels so the phone cannot be silenced by accident (needs Do Not Disturb access).</string>
+    <string name="sound_temp_silence_card_title">Temporary silence button</string>
+    <string name="sound_restore_now_action">RESTORE SOUND NOW</string>
+    <string name="sound_ringtones_title">Ringtones and vibration</string>
+    <string name="sound_change_action">CHANGE</string>
+    <string name="sound_calls_handsfree_title">Calls and speakerphone</string>
+    <string name="sound_calls_handsfree_desc">Works with our own call screen, or with the manufacturer\'s native dialer.</string>
+    <string name="sound_auto_handsfree_title">Automatic speakerphone</string>
+    <string name="sound_select_action">SELECT</string>
+    <string name="updates_installed_version">Installed version: v%1$s (build %2$s)</string>
+    <string name="permissions_management_title">Permissions Management</string>
+    <string name="permissions_device_owner_active">Device Owner Active</string>
+    <string name="permissions_device_owner_desc">System runtime permissions are auto-granted by Android enterprise policies.</string>
+    <string name="sensortest_distance">Distance: %1$s cm (max: %2$s cm)</string>
+    <string name="sensortest_accelerometer">Accelerometer (G-force)</string>
+    <string name="sensortest_accel_x">X (lateral): %1$s</string>
+    <string name="sensortest_accel_y">Y (vertical): %1$s</string>
+    <string name="sensortest_accel_z">Z (depth): %1$s</string>
+    <string name="sensortest_accel_magnitude">Magnitude: %1$s m/s²</string>
+    <string name="sensortest_wave_min">Min wave: %1$s ms</string>
+    <string name="sensortest_wave_max">Max wave: %1$s ms</string>
+    <string name="sensortest_lift_y_min">Min vertical tilt (Y): %1$s m/s²</string>
+    <string name="sensortest_motion_sensitivity">Motion sensitivity: %1$s</string>
+    <string name="sensortest_cooldown">Cooldown: %1$s ms</string>
+    <string name="sensortest_near">NEAR</string>
+    <string name="sensortest_far">FAR</string>
+    <string name="sensortest_last_wave">Last wave: %1$d ms</string>
+    <string name="sensortest_last_wave_none">None</string>
+    <string name="sensortest_orient_vertical">Vertical</string>
+    <string name="sensortest_orient_flat">Flat on desk</string>
+    <string name="sensortest_orient_face_down">Face down</string>
+    <string name="sensortest_orient_in_hand">In hand / angled</string>
+    <string name="sensortest_light_darkness">Darkness</string>
+    <string name="sensortest_light_indoor">Indoor light</string>
+    <string name="sensortest_light_bright">Bright light</string>
+    <string name="activation_activate_title">Turn on %1$s</string>
+    <string name="activation_pinning_conflict">Conflict: pinned mode can only be turned on when no other apps are on the Home screen. Turn those off first.</string>
+    <string name="activation_permissions_intro">For this feature to work, Android requires the following permissions:</string>
+    <string name="permreq_title">Permissions needed for %1$s</string>
+    <string name="permreq_intro">This feature needs you to turn on the following system access:</string>
+    <string name="permreq_none_matching">No pending permissions match that filter</string>
+    <string name="permreq_tap_to_grant_hint">Tap to grant</string>
+    <string name="gated_permissions_missing_title">Permissions not granted</string>
+    <string name="gated_permissions_missing_desc">This app needs system permissions that are not granted, or that have been revoked.</string>
+    <string name="gated_request_permissions_action">REQUEST PERMISSIONS</string>
+    <string name="gated_disable_action">TURN OFF</string>
+    <string name="gated_disable_confirm_title">Turn off %1$s?</string>
+    <string name="gated_disable_confirm_phone">The Phone button disappears from the senior\'s Home screen. Incoming calls still ring.</string>
+    <string name="gated_disable_confirm_incall">Calma stops making sure that calls open on its large call screen. If the phone hands calls to another app, the senior gets the standard screen with small buttons, and the Home screen no longer warns about it.</string>
+    <string name="oem_setting_title">%1$s setting</string>
+    <string name="oem_autostart_title">Autostart and background permission</string>
+    <string name="oem_autostart_desc">So the phone cannot close the launcher or an emergency call when the screen locks, follow these steps on the next screen:</string>
+    <string name="oem_open_system_settings">OPEN SYSTEM SETTINGS</string>
+    <string name="oem_do_it_later">DO THIS LATER</string>
+    <string name="oem_confirm_title">Did you manage to turn the permission on?</string>
+    <string name="oem_confirm_desc">Confirm whether you turned on the autostart switch in the %1$s settings.</string>
+    <string name="oem_confirm_yes">YES, IT IS ON</string>
+    <string name="oem_retry">TRY AGAIN</string>
+    <string name="oem_cancel_for_now">CANCEL FOR NOW</string>
+    <string name="activation_unavailable_external_apps">Not available: other apps are on the Home screen. Turn them off to use this mode.</string>
+    <string name="activation_required_permissions">Permissions required to turn this on:</string>
+    <string name="activation_enabled_tap_to_disable">FEATURE ON (TAP TO TURN OFF)</string>
+    <string name="activation_grant_all">GRANT EVERY PERMISSION</string>
+    <string name="activation_all_granted">Every permission granted</string>
+    <string name="activation_required_permissions_title">Permissions required</string>
+    <string name="activation_pending_count">%1$s PENDING</string>
+    <string name="activation_all_granted_badge">ALL GRANTED</string>
+    <string name="activation_success_title">Feature activated</string>
+    <string name="activation_success_desc">You can now use %1$s.</string>
+    <string name="time_just_now">Just now</string>
+    <string name="activation_pinning_blocked_by_apps">Other apps are on the Home screen. Turn them off in settings to use pinned screen mode.</string>
+    <string name="activation_permission_denied_hint">The system denied the permission. Tap \'Settings\' to enable it.</string>
+    <string name="activation_permission_choice_hint">Choose \'While using the app\' or \'Allow all\'</string>
+    <string name="activation_granted_badge">GRANTED</string>
+    <string name="activation_partial_camera_access">Partial access was granted. To turn the camera on, tap \'GRANT\' and choose \'Allow all\'.</string>
+    <string name="wizard_home_step_title">Main step: Home screen</string>
+    <string name="wizard_home_step_desc">Essential, so the Home button always comes back to this screen.</string>
+    <string name="wizard_set_as_default">SET AS DEFAULT</string>
+    <string name="wizard_continue_to_home">CONTINUE TO HOME</string>
+    <string name="wizard_set_now">SET NOW</string>
+    <string name="requirement_core_permissions">Core phone permissions</string>
+    <string name="requirement_default_dialer">Default phone app</string>
+    <string name="requirement_default_home">Default home app</string>
+    <string name="requirement_dnd_access">Do Not Disturb access</string>
+    <string name="requirement_overlay">Display over other apps</string>
+    <string name="requirement_device_admin">Device administrator</string>
+    <string name="wizard_pending_requirements_desc">Pending setup: %1$s</string>
+
+    <!-- Strings from audit refactor-handoff -->
+    <string name="identity_no_name_set">No name configured</string>
+    <string name="identity_no_address_set">Address not configured</string>
+    <string name="identity_default_relationship">Family</string>
+    <string name="identity_error_fill_name_and_phone">Fill in name and phone number</string>
+    <string name="wizard_apps_subtitle">Configure each application to fit the senior\'s needs.</string>
+    <string name="action_grant">GRANT</string>
+    <string name="action_granted">GRANTED</string>
+    <string name="wizard_feature_active">ACTIVE</string>
+    <string name="wizard_feature_blocked">BLOCKED</string>
+    <string name="wizard_feature_missing_perms">MISSING PERMISSIONS</string>
+    <string name="wizard_feature_inactive">INACTIVE</string>
+    <string name="wizard_review_and_grant">REVIEW AND GRANT PERMISSIONS</string>
+    <string name="wizard_activate_feature">ACTIVATE FEATURE</string>
+    <string name="settings">Settings</string>
+    <string name="settings_contacts_mgmt_desc">To add contacts, edit names, photos or numbers, and manage system favorites, access the phone’s native contacts app.</string>
+    <string name="settings_contacts_not_found">No contacts found</string>
+    <string name="settings_contacts_no_results">No results for query</string>
+    <string name="settings_display_dark_theme_active">Active: dark background and white text</string>
+    <string name="settings_display_light_theme_active">Active: light background and black text</string>
+    <string name="settings_display_24h_active">Active: 14:30 (24h)</string>
+    <string name="settings_display_12h_active">Active: 2:30 PM (12h)</string>
+    <string name="settings_sound_temp_silence_degraded">Missing Do Not Disturb permission. Tap to grant.</string>
+    <string name="settings_sound_temp_silence_on">Enabled on Home screen</string>
+    <string name="settings_sound_temp_silence_off">Disabled (requires Do Not Disturb)</string>
+    <string name="settings_updates_installing_silent">Installing silent update...</string>
+    <string name="settings_updates_downloading_apk">Downloading APK package...</string>
+    <string name="settings_feature_perms_missing">Permissions missing. Tap to grant them</string>
+    <string name="settings_feature_active">Active</string>
+    <string name="settings_feature_disabled_needs_perms">Disabled (requires permissions)</string>
+    <string name="settings_feature_disabled_perms_ready">Disabled (permissions ready)</string>
+    <string name="settings_default_ringtone">Default</string>
+    <string name="security_open_play">OPEN GOOGLE PLAY</string>
+    <string name="security_uninstall">UNINSTALL</string>
+    <string name="permissions_attention_title">Action Required (Missing Permissions)</string>
+    <string name="permissions_attention_desc">These features are enabled but cannot operate because required system permissions are missing. Tap each to grant permissions or disable it.</string>
+    <string name="permissions_active_features_title">Active Features</string>
+    <string name="permissions_disabled_features_title">Disabled Features</string>
+    <string name="permissions_all_ok_title">All Permissions Up to Date</string>
+    <string name="permissions_all_ok_desc">All enabled features have the necessary permissions granted to operate.</string>
+    <string name="permissions_screen_desc">List of system features requiring permissions. Enabled features lacking permissions cannot operate until granted.</string>
+    <string name="permissions_feature_working_normally">Working normally</string>
+    <string name="permissions_feature_disabled">Feature disabled</string>
+    <string name="permissions_tap_to_grant">Grant</string>
+
+    <!-- Setup Wizard Presets -->
+    <string name="preset_selection_title">Initial Setup</string>
+    <string name="preset_selection_desc">Choose a predefined profile to get started quickly. You can adjust any setting later.</string>
+    <string name="preset_simple_title">Simple Phone</string>
+    <string name="preset_simple_subtitle">Calls only and maximum protection</string>
+    <string name="preset_simple_desc">Only calls, contacts and pinned screen mode, with sound protection on. No external apps. The notification filter stays off until a caregiver switches it on.</string>
+    <string name="preset_simple_tag_calls">Calls only</string>
+    <string name="preset_simple_tag_contacts">Contacts</string>
+    <string name="preset_simple_tag_pinned">Pinned Mode</string>
+    <string name="preset_simple_tag_no_ext">No external apps</string>
+    <string name="preset_simple_tag_sound_safe">Sound protected</string>
+
+    <string name="preset_medium_title">Medium Phone</string>
+    <string name="preset_medium_subtitle">Calls, photos, WhatsApp and maps</string>
+    <string name="preset_medium_desc">Ideal balance: calls, photos (camera and gallery), WhatsApp, maps and external apps allowed.</string>
+    <string name="preset_medium_tag_calls">Calls</string>
+    <string name="preset_medium_tag_photos">Photos &amp; Gallery</string>
+    <string name="preset_medium_tag_wa">WhatsApp</string>
+    <string name="preset_medium_tag_maps">Maps</string>
+    <string name="preset_medium_tag_ext">External apps</string>
+
+    <string name="preset_custom_title">Custom</string>
+    <string name="preset_custom_subtitle">Tailored configuration</string>
+    <string name="preset_custom_desc">Manually select any application, permission and feature to fit your exact needs.</string>
+    <string name="preset_custom_tag_all">Full control</string>
+    <string name="preset_custom_tag_manual">Manual</string>
+
+    <string name="scroll_more_below">Scroll down for more</string>
+
+    <!-- Premium, trial and activation (M-06) -->
+    <string name="home_tile_premium_locked">%1$s: premium feature not activated</string>
+
+    <string name="premium_notice_title">Premium features</string>
+    <string name="premium_notice_body">CalmaPhone includes Premium features, such as Calma WA (simplified WhatsApp). They are free for %1$d days after setup. After that they keep working in a simpler form until Premium is activated.</string>
+    <string name="premium_notice_how">Premium can be activated at any time from the caregiver settings.</string>
+    <string name="premium_notice_continue">Continue</string>
+
+    <string name="admin_submenu_premium">Premium</string>
+    <string name="premium_status_checking">Checking…</string>
+    <string name="premium_status_trial_not_started">Trial not started yet</string>
+    <string name="premium_status_trial">Trial: %1$d days left</string>
+    <string name="premium_status_expired">Trial ended: premium features limited</string>
+
+    <!-- Expiry warnings and notice (MZ-03, T-190) -->
+    <string name="trial_warning_channel_name">Trial &amp; Subscription Alerts</string>
+    <string name="trial_warning_channel_desc">Caregiver alerts when the free trial or subscription is expiring</string>
+    <string name="trial_warning_title">Free Trial Expiry</string>
+    <string name="trial_warning_desc_30">The free trial ends in %1$d days. Premium features will transition to basic mode unless renewed.</string>
+    <string name="trial_warning_desc_7">Urgent: Only %1$d days left in your free trial.</string>
+    <string name="trial_warning_desc_1">Last day of free trial! Tomorrow premium features will transition to basic mode.</string>
+    <string name="trial_warning_desc_expired">The free trial has ended. Premium features are limited.</string>
+    <string name="trial_what_changes_button">What changes when trial ends?</string>
+    <string name="trial_what_changes_title">What changes when trial ends</string>
+    <string name="trial_what_changes_body">Essential features remain 100%% free forever: phone calls, SOS button, favorite contacts, and simple launcher. Premium enhancements (like simplified WhatsApp voice messaging) will transition to opening standard apps directly.</string>
+    <string name="premium_status_premium_play">Premium active (Google Play)</string>
+    <string name="premium_status_premium_code">Premium active (activation code)</string>
+    <string name="premium_status_premium_code_until">Premium active until %1$s (activation code)</string>
+    <string name="premium_includes_heading">What Premium includes</string>
+    <string name="premium_includes_empty">No premium features are declared in this version.</string>
+
+    <string name="premium_buy_heading">Buy with Google Play</string>
+    <string name="premium_buy_desc">Uses the Google account signed in on this phone. Pay with a card or with Google Play gift card balance.</string>
+    <string name="premium_buy_button">%1$s · %2$s</string>
+    <string name="premium_play_loading">Contacting Google Play…</string>
+    <string name="premium_play_unavailable">Google Play is not available on this phone: no Google account or no Play Store.</string>
+    <string name="premium_play_unreachable">Could not reach Google Play. Check the internet connection and try again later.</string>
+    <string name="premium_play_no_products">Nothing is on sale yet.</string>
+    <string name="premium_restore_button">Restore purchase</string>
+    <string name="premium_restore_done">Premium restored from Google Play</string>
+    <string name="premium_restore_nothing">No Premium purchase found for the Google account on this phone</string>
+    <string name="premium_other_phone_code_hint">If this phone cannot use Google Play, support can issue an activation code for this phone\'s ID.</string>
+    <string name="premium_purchase_failed">Could not open the purchase: %1$s</string>
+
+    <string name="premium_code_heading">Activation code</string>
+    <string name="premium_code_desc">Received an activation code from support? Enter it here.</string>
+    <string name="premium_device_id_label">This phone\'s ID: %1$s</string>
+    <string name="premium_device_id_copy">Copy ID</string>
+    <string name="premium_device_id_copied">ID copied</string>
+    <string name="premium_code_hint">Paste the code here</string>
+    <string name="premium_code_apply">Activate</string>
+    <string name="premium_code_ok">Premium activated</string>
+    <string name="premium_code_invalid">The code is not valid</string>
+    <string name="premium_code_wrong_device">This code was issued for another phone</string>
+    <string name="premium_code_expired">This code has expired</string>
+    <string name="premium_code_revoked">This code has been cancelled by support</string>
+    <string name="premium_code_not_supported">This version cannot accept activation codes</string>
+    <string name="premium_code_remove">Remove code</string>
+
+    <string name="premium_other_phone_heading">Buying from another phone</string>
+    <string name="premium_other_phone_desc">A Google Play purchase belongs to the Google account that made it: sign in to Google Play on this phone with that account and tap Restore purchase.</string>
+
+    <string name="oem_xiaomi_bg_start_step1">Open the special permissions of \'%1$s\' (Other permissions).</string>
+    <string name="oem_xiaomi_bg_start_step2">Turn on \'Open new windows while running in the background\' (on older versions, \'Display pop-up windows while running in the background\'). It is not the plain \'Display pop-up windows\' entry.</string>
+    <string name="oem_xiaomi_bg_start_step3">Also turn on \'Show on lock screen\' if it is there.</string>
+    <string name="oem_xiaomi_bg_start_note">Without this switch an incoming call rings with a black screen and the senior cannot answer it.</string>
+    <string name="oem_xiaomi_lock_step1">Find the special permissions of \'%1$s\'.</string>
+    <string name="oem_xiaomi_lock_step2">Turn on \'Show on lock screen\'.</string>
+    <string name="oem_xiaomi_lock_step3">Also allow \'Open new windows while running in the background\'.</string>
+    <string name="oem_xiaomi_lock_note">Lets the simplified lock screen appear when the power button is pressed.</string>
+    <string name="oem_xiaomi_autostart_step1">Find \'%1$s\' in the list of apps.</string>
+    <string name="oem_xiaomi_autostart_step2">Turn on the \'Autostart\' switch.</string>
+    <string name="oem_xiaomi_autostart_step3">In \'Battery saver\', choose \'No restrictions\' if it is offered.</string>
+    <string name="oem_xiaomi_autostart_note">On Xiaomi this stops the system from closing the launcher, and emergency calls, when the screen turns off.</string>
+    <string name="oem_samsung_step1">Go to \'Background usage limits\'.</string>
+    <string name="oem_samsung_step2">Make sure \'%1$s\' is NOT in \'Deep sleeping apps\'.</string>
+    <string name="oem_samsung_step3">Add \'%1$s\' to \'Never sleeping apps\'.</string>
+    <string name="oem_samsung_note">Stops Samsung from putting the launcher to sleep after a few days.</string>
+    <string name="oem_huawei_step1">Find \'%1$s\' and turn off \'Manage automatically\'.</string>
+    <string name="oem_huawei_step2">Turn on by hand: \'Auto-launch\', \'Secondary launch\' and \'Run in background\'.</string>
+    <string name="oem_huawei_note">Keeps the ringtone and incoming calls working.</string>
+    <string name="oem_oppo_step1">Find \'%1$s\' in \'Auto launch\'.</string>
+    <string name="oem_oppo_step2">Turn the switch on to allow auto launch and running in the background.</string>
+    <string name="oem_oppo_note">Lets the launcher respond at once when Home is pressed.</string>
+    <string name="oem_vivo_step1">Go to \'Background app start management\'.</string>
+    <string name="oem_vivo_step2">Turn the switch on for \'%1$s\'.</string>
+    <string name="oem_vivo_note">Keeps the launcher\'s services for the senior running.</string>
+    <string name="oem_generic_step1">Find \'%1$s\' in the settings that are about to open.</string>
+    <string name="oem_generic_step2">Allow it to run in the background and to start automatically, without battery restrictions.</string>
+    <string name="oem_generic_note">Makes sure the phone always responds at once.</string>
+    <string name="permission_missing_ask_family">This needs a permission that only your family can turn on. Ask them for help.</string>
+    <string name="calma_wa_discard_title">Delete this voice message?</string>
+    <string name="calma_wa_discard_message">It has not been sent yet. If you delete it, you will have to record it again.</string>
+    <string name="calma_wa_discard_confirm">DELETE</string>
+    <string name="calma_wa_discard_keep">KEEP IT</string>
+
+    <!-- Admin Last Problems / Diagnostics (T-131) -->
+    <string name="admin_last_problems_title">Support diagnostics</string>
+    <string name="admin_last_problems_desc">Last recorded crashes and abnormal system exits</string>
+    <string name="admin_last_problems_none">No crashes or abnormal exits have been recorded.</string>
+    <string name="admin_version_badge_open_diagnostics">Long press to open the support diagnostics</string>
+    <string name="admin_last_problems_dialog_title">Issue Details</string>
+    <string name="admin_last_problems_copy">Copy details</string>
+    <string name="admin_last_problems_copied">Details copied to clipboard</string>
+    <string name="admin_last_problems_version">Version code: %1$d</string>
+    <string name="diag_reason_crash">App crash</string>
+    <string name="diag_reason_crash_native">App crash (native code)</string>
+    <string name="diag_reason_anr">The app stopped responding</string>
+    <string name="diag_reason_low_memory">Closed by Android for lack of memory</string>
+    <string name="diag_reason_signaled">Closed by the system</string>
+    <string name="diag_reason_init_failure">The app could not start</string>
+    <string name="diag_reason_excessive_resources">Closed for using too many resources</string>
+    <string name="diag_reason_dependency_died">Closed because a service it relies on stopped</string>
+    <string name="diag_reason_other">Closed for another reason</string>
+    <string name="diag_reason_unknown">Closed (reason %1$d)</string>
+    <string name="admin_last_problems_close">Close</string>
+
+    <!-- Calma WA Health and Degraded State (T-182) -->
+    <string name="calma_wa_degraded_title">WhatsApp integration degraded</string>
+    <string name="calma_wa_degraded_not_installed">WhatsApp is not installed on this device. Install WhatsApp to restore the senior calling experience.</string>
+    <string name="calma_wa_degraded_mimes_missing">WhatsApp update changed call integration. Calma is safely falling back to direct WhatsApp shortcut so calls never fail.</string>
+    <string name="calma_wa_degraded_listener_disconnected">Notification listener is disconnected. WhatsApp calls and messages cannot be tracked until access is restored.</string>
+    <string name="calma_wa_degraded_action_install">Install WhatsApp</string>
+    <string name="calma_wa_degraded_action_fix_listener">Fix notification access</string>
+
+    <!-- T-165: DO policy hardening, setup incomplete warning, maintenance mode, wipe recovery -->
+    <string name="admin_alert_setup_incomplete_title">System setup incomplete</string>
+    <string name="admin_alert_setup_incomplete_desc">Initial device setup (OOBE) has been running for over 10 minutes. Kiosk containment is deferred to avoid blocking provisioning.</string>
+    <string name="security_maintenance_mode_title">Maintenance Mode</string>
+    <string name="security_maintenance_mode_desc">Temporarily lift kiosk containment for technician access. Kiosk automatically re-arms after 5 minutes.</string>
+    <string name="security_maintenance_mode_active">Maintenance mode active (auto-restores in %1$d:%2$02d)</string>
+    <string name="security_maintenance_mode_enter">ENTER MAINTENANCE MODE</string>
+    <string name="security_maintenance_mode_exit">EXIT MAINTENANCE MODE</string>
+    <string name="security_wipe_failed">Failed to reset device. Factory reset restriction has been restored.</string>
+
+    <!-- Doctor-window call filter bypass, Anti-scam shield, Selective auto-answer -->
+    <string name="call_filter_bypass_title">Expecting a call (Doctor / Delivery)</string>
+    <string name="call_filter_bypass_desc">Temporarily allows all incoming calls for 3 hours without turning off your call filter permanently.</string>
+    <string name="call_filter_bypass_enable_3h">Allow all calls for 3 hours</string>
+    <string name="call_filter_bypass_active_status">All calls temporarily allowed (%1$d min left)</string>
+    <string name="call_filter_bypass_cancel">Restore call filter now</string>
+
+    <string name="anti_scam_card_title">Anti-scam shield</string>
+    <string name="anti_scam_card_desc">Protects against phone and banking impersonation scams.</string>
+    <string name="anti_scam_warning_toggle_title">Unknown-caller alert and banking guard</string>
+    <string name="anti_scam_warning_toggle_desc">Shows a warning banner for external numbers and blocks opening banking apps during an active call.</string>
+    <string name="anti_scam_secret_word_title">Family secret word (optional)</string>
+    <string name="anti_scam_secret_word_desc">Shown during calls from unknown numbers so relatives can verify their identity.</string>
+    <string name="anti_scam_secret_word_placeholder">e.g. Sunflowers</string>
+    <string name="anti_scam_secret_word_save">Save word</string>
+    <string name="anti_scam_sms_toggle_title">Filter suspicious SMS links</string>
+    <string name="anti_scam_sms_toggle_desc">Suppresses alerts for SMS from unknown senders containing web links.</string>
+    <string name="anti_scam_guarded_apps_button">Extra apps blocked during calls (%1$d)</string>
+    <string name="anti_scam_guarded_apps_dialog_title">Apps blocked during calls</string>
+    <string name="anti_scam_guarded_apps_dialog_desc">Major banking apps are already protected automatically. Select any additional apps to lock while on a call.</string>
+
+    <string name="call_unknown_warning_title">External number — not in contacts</string>
+    <string name="call_unknown_warning_body">Never share bank details, codes or passwords over the phone.</string>
+    <string name="call_unknown_secret_word">Family secret word: «%1$s»</string>
+    <string name="call_auto_answer_countdown">Trusted contact — answering on speakerphone in %1$d s</string>
+    <string name="call_guard_blocked_title">Protected during phone call</string>
+    <string name="call_guard_blocked_body">For your safety, %1$s cannot be opened while on a phone call. Hang up first if you really need to use it.</string>
+
+    <string name="auto_answer_card_title">Selective auto-answer</string>
+    <string name="auto_answer_card_desc">Rings for 4 seconds with an on-screen notice, then answers on speakerphone only for trusted contacts.</string>
+    <string name="auto_answer_toggle_title">Enable selective auto-answer</string>
+    <string name="auto_answer_toggle_desc">Useful for family check-ins or emergencies. Off by default.</string>
+    <string name="auto_answer_pick_contacts">Choose trusted contacts (%1$d)</string>
+    <string name="auto_answer_dialog_title">Trusted contacts for auto-answer</string>
+    <string name="auto_answer_no_contacts">No contacts with phone numbers found on this device.</string>
+    <string name="auto_answer_none_selected">No trusted contacts selected yet.</string>
+</resources>

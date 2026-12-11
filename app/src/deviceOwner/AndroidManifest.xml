@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Kiosk (Device Owner) distribution only. Everything here is deliberately absent from the Play
+  build: Google Play forbids self-updating apps, restricts SMS permissions to default SMS handlers,
+  and the Play build has no reason to reach the network at all.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- OTA self-update: the update manifest and the APK are downloaded over HTTPS. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- System call history access (kiosk / Device Owner only; absent from Play build). -->
+    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+
+    <!-- Calma SMS app (inbox reading and instant incoming-message alerts). The telephony feature
+         is declared optional here as well as in the main manifest: lint checks each manifest file
+         on its own, and a phone without a radio must still be able to install the launcher. -->
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.READ_SMS" />
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+    <application>
+
+        <!-- SMS Receiver for Immediate Bell and Voice Alerts -->
+        <receiver
+            android:name=".features.sms.SmsBroadcastReceiver"
+            android:permission="android.permission.BROADCAST_SMS"
+            android:exported="true">
+            <intent-filter android:priority="999">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- PackageInstaller Silent Installation Status Receiver (OTA) -->
+        <receiver
+            android:name=".core.update.PackageInstallReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="org.calmaphone.app.ACTION_PACKAGE_INSTALL_STATUS" />
+            </intent-filter>
+        </receiver>
+
+        <!-- AndroidX Startup Initializer for Background OTA WorkManager -->
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            android:exported="false"
+            tools:node="merge">
+            <meta-data
+                android:name="org.calmaphone.app.core.update.OtaStartupInitializer"
+                android:value="androidx.startup" />
+        </provider>
+
+    </application>
+
+</manifest>

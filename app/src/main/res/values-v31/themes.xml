@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      C-14: from Android 12 the platform draws the splash itself and only honours windowBackground
+      when it is a single colour. It is not one here, so the system sampled an approximate dominant
+      colour from the drawable instead of showing the brand gradient. Naming the colour explicitly
+      makes the cold-boot splash exact and predictable.
+
+      windowSplashScreenAnimatedIcon is deliberately absent: the v31 splash masks and clips the icon
+      to a circle with one third padding, needs a new asset, and re-adding an icon to this path is
+      precisely the change that broke startup in 1.7.0.
+    -->
+    <style name="Theme.CalmaLauncher" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#1A1C1E</item>
+        <item name="android:navigationBarColor">#1A1C1E</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_splash_start</item>
+    </style>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SMS & Messaging (Device Owner only) -->
+    <string name="no_messages">No hay mensajes</string>
+    <string name="listen_again">Volver a Escuchar</string>
+    <string name="call_contact">Llamar</string>
+    <string name="stop_speech">Parar locución</string>
+    <string name="listen_message">Escuchar mensaje</string>
+    <string name="sms_section_new">NUEVOS (%1$d)</string>
+    <string name="sms_section_inbox">ANTERIORES</string>
+    <string name="sms_sent_to">Para %1$s</string>
+    <string name="sms_suspicious_link_warning">Enlace sospechoso de un remitente desconocido. Nunca abras enlaces ni compartas códigos bancarios.</string>
+
+    <!-- OTA Update URL configuration (Device Owner only) -->
+    <string name="updates_server_url_title">URL del servidor de actualizaciones</string>
+    <string name="updates_server_url_desc">Origen del manifiesto OTA y actualizaciones</string>
+    <string name="updates_server_url_configure">CONFIGURAR URL</string>
+    <string name="updates_server_url_dialog_title">URL de actualización OTA</string>
+    <string name="updates_server_url_dialog_desc">Introduce la URL HTTPS para el manifiesto de actualizaciones:</string>
+    <string name="updates_server_url_reset_default">RESTABLECER PREDETERMINADO</string>
+    <string name="updates_server_url_error_https">La URL debe comenzar con https://</string>
+
+    <!-- Background OTA updates settings (Device Owner only) -->
+    <string name="updates_auto_check_title">Actualizaciones automáticas en segundo plano</string>
+    <string name="updates_auto_check_desc">Comprobar e instalar actualizaciones periódicamente en segundo plano mientras carga y está en reposo.</string>
+    <string name="updates_require_unmetered_title">Solo Wi-Fi</string>
+    <string name="updates_require_unmetered_desc">Descargar actualizaciones únicamente a través de redes Wi-Fi sin límite de datos.</string>
+    <string name="updates_require_charging_title">Solo mientras carga</string>
+    <string name="updates_require_charging_desc">Esperar a que el teléfono esté conectado a la corriente para comprobar e instalar actualizaciones.</string>
+</resources>

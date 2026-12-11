@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CalmaPhone — Un teléfono Android completo, claro y libre (GPL-3.0)</title>
+  <meta name="description" content="CalmaPhone es software libre GPL-3.0 que convierte cualquier móvil Android en un teléfono completo, seguro y con diseño adulto. Pruébalo sin borrar nada o actívalo en modo Device Owner por QR o USB.">
+  <meta property="og:title" content="CalmaPhone — Un teléfono Android completo, claro y libre">
+  <meta property="og:description" content="Suite telefónica accesible de código abierto sin infantilizar. Tema claro y oscuro, escudo anti-estafa e instalación con o sin Device Owner.">
+  <meta property="og:image" content="https://mapons.github.io/calmaPhone/assets/og-banner.webp">
+  <link rel="icon" type="image/png" href="assets/icon-512.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./">
+        <img src="assets/icon-512.png" alt="CalmaPhone">
+        <span>CalmaPhone</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#video" data-i18n="nav_video">Vídeo</a>
+        <a href="#pantallas" data-i18n="nav_screens">Pantallas</a>
+        <a href="#instalar" data-i18n="nav_install">Cómo instalar</a>
+        <a href="#seguridad" data-i18n="nav_safety">Seguridad</a>
+        <a href="provision/" data-i18n="nav_hub">Instalador Web</a>
+        <a href="https://github.com/mapons/calmaPhone" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Idioma">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="ca" aria-pressed="false">CA</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================================ HERO ================================ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="hero_eyebrow">Software libre GPL-3.0 · Diseño adulto, sin ofuscación</span>
+          </span>
+          <h1 data-i18n="hero_title">Sencillez de verdad, sin tratar a nadie como un niño.</h1>
+          <p class="lead" data-i18n="hero_lead">
+            CalmaPhone convierte cualquier móvil Android en un entorno telefónico completo (Teléfono, WhatsApp simplificado, Fotos, Cámara, Mapa e Identidad) con diseño adulto, botones táctiles y dos formas de usarlo: pruébalo en 1 minuto sin borrar nada o blinda el móvil como Device Owner.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#instalar" data-i18n="cta_install">Instalar o probar ahora</a>
+            <a class="btn btn-outline-light" href="#video" data-i18n="cta_video">Ver vídeo (47 s)</a>
+            <a class="btn btn-outline-light" href="https://github.com/mapons/calmaPhone" target="_blank" rel="noopener" data-i18n="cta_github">Código fuente</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong id="hero-version">v—</strong>
+              <span data-i18n="m_release">Canal de versión</span>
+            </div>
+            <div class="metric">
+              <strong data-i18n="m_modes_v">3 modos</strong>
+              <span data-i18n="m_modes_l">Normal · Device Owner · Migración</span>
+            </div>
+            <div class="metric">
+              <strong data-i18n="m_privacy_v">0 % rastreo</strong>
+              <span data-i18n="m_privacy_l">Edición estándar sin permiso de Internet</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="device-frame">
+            <img id="hero-preview" src="assets/screenshots/es/light/01_home.webp" alt="CalmaPhone pantalla principal">
+          </div>
+          <div class="pill-toggle on-dark" role="group" aria-label="Tema de vista previa">
+            <button type="button" data-theme="light" aria-pressed="true" data-i18n="theme_light">Tema claro</button>
+            <button type="button" data-theme="dark" aria-pressed="false" data-i18n="theme_dark">Tema oscuro</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================ 3 MODOS DE INSTALACIÓN ================================ -->
+    <section class="band" id="instalar">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="inst_kicker">Elige cómo empezar</span>
+          <h2 data-i18n="inst_title">Tres modos de instalación según tu necesidad</h2>
+          <p data-i18n="inst_desc">
+            A diferencia de soluciones que obligan a formatear un móvil antes siquiera de probarlo, CalmaPhone puede instalarse en 1 minuto como app normal y escalarse después a Device Owner conservando todos tus ajustes.
+          </p>
+        </div>
+
+        <div id="release-strip" class="callout" style="margin-bottom:24px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between">
+          <span id="release-strip-text" data-i18n="rel_loading">Comprobando última versión publicada en <code>updates/version.json</code>…</span>
+          <span class="badge emerald" style="margin:0" id="release-strip-badge">org.calmaphone.app</span>
+        </div>
+
+        <div class="grid-3">
+          <!-- MODO 1: SIN DEVICE OWNER -->
+          <article class="card mode-card featured">
+            <div>
+              <span class="mode-step-num">1</span>
+              <span class="badge emerald" style="margin-left:8px" data-i18n="m1_badge">Recomendado para probar</span>
+              <h3 data-i18n="m1_title">Instalar sin Device Owner</h3>
+              <p data-i18n="m1_desc">
+                Ideal para probar CalmaPhone hoy mismo en cualquier móvil Android sin borrar datos ni quitar la cuenta de Google. 100 % reversible al instante.
+              </p>
+              <ul class="mode-list">
+                <li data-i18n="m1_li1"><strong>Descarga directa del APK:</strong> instala desde el propio móvil y concede permisos con el asistente guiado.</li>
+                <li data-i18n="m1_li2"><strong>O por USB (WebUSB):</strong> Chrome/Edge instala el APK y configura permisos y roles en 1 clic sin borrar cuentas.</li>
+                <li data-i18n="m1_li3">Sin permiso <code>INTERNET</code> ni <code>READ_CALL_LOG</code> (historial local privado).</li>
+              </ul>
+            </div>
+            <div class="mode-actions">
+              <a class="btn btn-emerald" id="btn-dl-standard" href="provision/#standard" data-i18n="m1_btn_apk">Descargar APK estándar</a>
+              <a class="btn btn-secondary" href="provision/#standard" data-i18n="m1_btn_usb">Instalar por USB ADB (sin borrar)</a>
+              <p class="mode-note" data-i18n="m1_play_note">Próximamente también disponible en Google Play.</p>
+            </div>
+          </article>
+
+          <!-- MODO 2: CON DEVICE OWNER -->
+          <article class="card mode-card">
+            <div>
+              <span class="mode-step-num">2</span>
+              <span class="badge" style="margin-left:8px" data-i18n="m2_badge">Máxima protección</span>
+              <h3 data-i18n="m2_title">Instalar como Device Owner</h3>
+              <p data-i18n="m2_desc">
+                Para un teléfono dedicado y blindado frente a desconfiguraciones accidentales (modo avión, idioma, desinstalaciones o botones de volumen).
+              </p>
+              <ul class="mode-list">
+                <li data-i18n="m2_li1"><strong>Por código QR (móvil recién formateado):</strong> 6 toques en la pantalla de bienvenida, sin cable ni PC.</li>
+                <li data-i18n="m2_li2"><strong>Por cable USB (WebUSB):</strong> diagnóstico de cuentas, verificación SHA-256 y <code>dpm set-device-owner</code> automático.</li>
+                <li data-i18n="m2_li3">Incluye SMS anti-smishing y actualizaciones OTA nocturnas firmadas con ECDSA.</li>
+              </ul>
+            </div>
+            <div class="mode-actions">
+              <a class="btn btn-navy" href="provision/#qr" data-i18n="m2_btn_qr">Generar código QR (OOBE)</a>
+              <a class="btn btn-secondary" href="provision/#do-usb" data-i18n="m2_btn_usb">Instalar Device Owner por USB</a>
+            </div>
+          </article>
+
+          <!-- MODO 3: CONVERTIR NORMAL -> DEVICE OWNER -->
+          <article class="card mode-card">
+            <div>
+              <span class="mode-step-num">3</span>
+              <span class="badge" style="margin-left:8px" data-i18n="m3_badge">Conserva tus ajustes</span>
+              <h3 data-i18n="m3_title">Convertir instalación normal en Device Owner</h3>
+              <p data-i18n="m3_desc">
+                ¿Ya probaste el Modo 1 y quieres pasar a Control Total sin empezar de cero? Actualiza el mismo teléfono por USB manteniendo PIN y configuración.
+              </p>
+              <ul class="mode-list">
+                <li data-i18n="m3_li1">Mismo paquete (<code>org.calmaphone.app</code>) y misma firma: los ajustes locales se conservan.</li>
+                <li data-i18n="m3_li2">El asistente WebUSB te indica exactamente qué cuentas retirar temporalmente.</li>
+                <li data-i18n="m3_li3">Tras activar Device Owner, vuelve a añadir Google/WhatsApp desde <em>Modo Mantenimiento</em>.</li>
+              </ul>
+            </div>
+            <div class="mode-actions">
+              <a class="btn btn-secondary" href="provision/#upgrade" data-i18n="m3_btn">Abrir asistente de migración USB</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================ VÍDEO PROMOCIONAL ================================ -->
+    <section class="band band-alt" id="video">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="vid_kicker">En movimiento</span>
+          <h2 data-i18n="vid_title">Mira CalmaPhone funcionando en un móvil real</h2>
+          <p data-i18n="vid_desc">47 segundos sin adornos: llamadas, contestar con un toque, Calma WA, fotos e identidad de emergencia.</p>
+        </div>
+
+        <div class="video-split">
+          <div class="device-frame">
+            <video id="promo-video" controls playsinline preload="metadata" poster="assets/screenshots/es/light/01_home.webp">
+              <source id="promo-source" src="assets/video/promo_es.mp4" type="video/mp4">
+            </video>
+          </div>
+
+          <div class="chapter-list">
+            <div class="chapter-item">
+              <span class="chapter-icon">01</span>
+              <div>
+                <h3 data-i18n="ch1_t">Llamar y contestar sin deslizar</h3>
+                <p data-i18n="ch1_d">Agenda con letras grandes, foto del contacto y pantalla de llamada entrante completa con un botón gigante para contestar. Los botones laterales nunca silencian el timbre.</p>
+              </div>
+            </div>
+            <div class="chapter-item">
+              <span class="chapter-icon">02</span>
+              <div>
+                <h3 data-i18n="ch2_t">Calma WA: WhatsApp sin menús confusos</h3>
+                <p data-i18n="ch2_d">Un botón directo para videollamada, llamada de voz o nota de audio con cada familiar, más resumen claro de mensajes pendientes en la pantalla principal.</p>
+              </div>
+            </div>
+            <div class="chapter-item">
+              <span class="chapter-icon">03</span>
+              <div>
+                <h3 data-i18n="ch3_t">Fotos, Cámara, Calma ID y Calma Mapa</h3>
+                <p data-i18n="ch3_d">Toda la suite comparte exactamente el mismo diseño táctil y relieve coherente: hacer una foto, ver a la familia o volver a casa en un toque.</p>
+              </div>
+            </div>
+            <div class="chapter-item">
+              <span class="chapter-icon">04</span>
+              <div>
+                <h3 data-i18n="ch4_t">Diseño adulto, nunca infantil</h3>
+                <p data-i18n="ch4_d">Tipografía sobria, contraste AAA en tema claro (por defecto) y tema oscuro OLED, y respuesta háptica firme. Sencillez diseñada con respeto.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================ GALERÍA DE PANTALLAS ================================ -->
+    <section class="band" id="pantallas">
+      <div class="container">
+        <div class="gallery-head">
+          <div class="section-head" style="margin-bottom:0">
+            <span class="section-kicker" data-i18n="gal_kicker">Capturas reales</span>
+            <h2 data-i18n="sec_gallery_title">Tema claro por defecto y tema oscuro OLED</h2>
+            <p data-i18n="sec_gallery_desc">Alterna entre ambos temas y toca cualquier pantalla para verla en detalle.</p>
+          </div>
+          <div class="pill-toggle" role="group" aria-label="Tema de la galería">
+            <button type="button" data-theme="light" aria-pressed="true" data-i18n="theme_light">Tema claro</button>
+            <button type="button" data-theme="dark" aria-pressed="false" data-i18n="theme_dark">Tema oscuro</button>
+          </div>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================================ SEGURIDAD Y PROTECCIÓN ================================ -->
+    <section class="band band-alt" id="seguridad">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="safe_kicker">Protección práctica</span>
+          <h2 data-i18n="sec_safe_title">Escudo frente a estafas, silencio accidental y desconfiguración</h2>
+          <p data-i18n="sec_safe_desc">Todas las salvaguardas viven en el propio teléfono, detrás del PIN familiar y con código abierto auditable.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <span class="badge">Anti-vishing &amp; Anti-smishing</span>
+            <h3 data-i18n="s1_title">Escudo anti-estafa en llamadas y apps</h3>
+            <p data-i18n="s1_desc">Banner claro de advertencia ante números desconocidos, palabra clave familiar opcional, bloqueo automático de apps bancarias durante llamadas activas y filtro de enlaces SMS sospechosos en Device Owner.</p>
+          </article>
+          <article class="card">
+            <span class="badge">3 horas</span>
+            <h3 data-i18n="s2_title">Ventana «Espero una llamada»</h3>
+            <p data-i18n="s2_desc">Mantén el filtro de solo contactos todo el año y abre en un toque una ventana de 3 horas para recibir llamadas del médico o mensajería, que se cierra sola al caducar.</p>
+          </article>
+          <article class="card">
+            <span class="badge" data-i18n="s3_badge">Opcional · Desactivado por defecto</span>
+            <h3 data-i18n="s3_title">Autodescolgado selectivo configurable</h3>
+            <p data-i18n="s3_desc">Solo si la familia lo activa para contactos de confianza concretos: el móvil suena 4 segundos con aviso en pantalla y contesta automáticamente en manos libres.</p>
+          </article>
+          <article class="card">
+            <span class="badge">GPL-3.0 · ECDSA P-256</span>
+            <h3 data-i18n="s4_title">Transparencia total y OTA firmada</h3>
+            <p data-i18n="s4_desc">Compilaciones sin ofuscación y sin librerías propietarias de pago. Los teléfonos Device Owner comprueban actualizaciones nocturnas firmadas con ECDSA desde <code>/updates/latest.manifest</code> con horario aleatorio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada">
+    <button type="button" class="lightbox-btn lightbox-close" id="lightbox-close" aria-label="Cerrar">&times;</button>
+    <button type="button" class="lightbox-btn" id="lightbox-prev" aria-label="Anterior">&#8249;</button>
+    <img id="lightbox-img" src="" alt="">
+    <button type="button" class="lightbox-btn" id="lightbox-next" aria-label="Siguiente">&#8250;</button>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>CalmaPhone (<code>org.calmaphone.app</code>) · Software libre <a href="https://github.com/mapons/calmaPhone/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a></span>
+      <span>
+        <a href="provision/" data-i18n="nav_hub">Instalador Web</a> ·
+        <a href="updates/version.json">version.json</a> ·
+        <a href="https://github.com/mapons/calmaPhone" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="privacy-policy.html" data-i18n="nav_privacy">Privacidad</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    const SHOTS = [
+      { id: "01_home", es: "Pantalla principal", ca: "Pantalla principal", en: "Home screen" },
+      { id: "02_phone", es: "Calma Teléfono", ca: "Calma Telèfon", en: "Calma Phone" },
+      { id: "03_incoming_call", es: "Llamada entrante", ca: "Trucada entrant", en: "Incoming call" },
+      { id: "04_calma_wa", es: "Calma WA", ca: "Calma WA", en: "Calma WA" },
+      { id: "05_photos", es: "Calma Fotos", ca: "Calma Fotos", en: "Calma Photos" },
+      { id: "06_camera", es: "Calma Cámara", ca: "Calma Càmera", en: "Calma Camera" },
+      { id: "07_identity", es: "Calma ID y Mapa", ca: "Calma ID i Mapa", en: "Calma ID & Map" },
+      { id: "08_family", es: "Configuración inicial", ca: "Configuració inicial", en: "Initial setup" }
+    ];
+
+    const COPY = {
+      es: {
+        nav_video: "Vídeo", nav_screens: "Pantallas", nav_install: "Cómo instalar",
+        nav_safety: "Seguridad", nav_hub: "Instalador Web", nav_privacy: "Privacidad",
+        hero_eyebrow: "Software libre GPL-3.0 · Diseño adulto, sin ofuscación",
+        hero_title: "Sencillez de verdad, sin tratar a nadie como un niño.",
+        hero_lead: "CalmaPhone convierte cualquier móvil Android en un entorno telefónico completo (Teléfono, WhatsApp simplificado, Fotos, Cámara, Mapa e Identidad) con diseño adulto, botones táctiles y dos formas de usarlo: pruébalo en 1 minuto sin borrar nada o blinda el móvil como Device Owner.",
+        cta_install: "Instalar o probar ahora", cta_video: "Ver vídeo (47 s)", cta_github: "Código fuente",
+        m_release: "Última versión", m_modes_v: "3 modos", m_modes_l: "Normal · Device Owner · Migración",
+        m_privacy_v: "0 % rastreo", m_privacy_l: "Edición estándar sin permiso de Internet",
+        theme_light: "Tema claro", theme_dark: "Tema oscuro",
+        inst_kicker: "Elige cómo empezar",
+        inst_title: "Tres modos de instalación según tu necesidad",
+        inst_desc: "A diferencia de soluciones que obligan a formatear un móvil antes siquiera de probarlo, CalmaPhone puede instalarse en 1 minuto como app normal y escalarse después a Device Owner conservando todos tus ajustes.",
+        rel_loading: "Comprobando última versión publicada…",
+        m1_badge: "Recomendado para probar", m1_title: "Instalar sin Device Owner",
+        m1_desc: "Ideal para probar CalmaPhone hoy mismo en cualquier móvil Android sin borrar datos ni quitar la cuenta de Google. 100 % reversible al instante.",
+        m1_li1: "Descarga directa del APK: instala desde el propio móvil y concede permisos con el asistente guiado.",
+        m1_li2: "O por USB (WebUSB): Chrome/Edge instala el APK y configura permisos y roles en 1 clic sin borrar cuentas.",
+        m1_li3: "Sin permiso INTERNET ni READ_CALL_LOG (historial local privado).",
+        m1_btn_apk: "Descargar APK estándar", m1_btn_usb: "Instalar por USB ADB (sin borrar)",
+        m1_play_note: "Próximamente también disponible en Google Play.",
+        m2_badge: "Máxima protección", m2_title: "Instalar como Device Owner",
+        m2_desc: "Para un teléfono dedicado y blindado frente a desconfiguraciones accidentales (modo avión, idioma, desinstalaciones o botones de volumen).",
+        m2_li1: "Por código QR (móvil recién formateado): 6 toques en la pantalla de bienvenida, sin cable ni PC.",
+        m2_li2: "Por cable USB (WebUSB): diagnóstico de cuentas, verificación SHA-256 y dpm set-device-owner automático.",
+        m2_li3: "Incluye SMS anti-smishing y actualizaciones OTA nocturnas firmadas con ECDSA.",
+        m2_btn_qr: "Generar código QR (OOBE)", m2_btn_usb: "Instalar Device Owner por USB",
+        m3_badge: "Conserva tus ajustes", m3_title: "Convertir instalación normal en Device Owner",
+        m3_desc: "¿Ya probaste el Modo 1 y quieres pasar a Control Total sin empezar de cero? Actualiza el mismo teléfono por USB manteniendo PIN y configuración.",
+        m3_li1: "Mismo paquete (org.calmaphone.app) y misma firma: los ajustes locales se conservan.",
+        m3_li2: "El asistente WebUSB te indica exactamente qué cuentas retirar temporalmente.",
+        m3_li3: "Tras activar Device Owner, vuelve a añadir Google/WhatsApp desde Modo Mantenimiento.",
+        m3_btn: "Abrir asistente de migración USB",
+        vid_kicker: "En movimiento", vid_title: "Mira CalmaPhone funcionando en un móvil real",
+        vid_desc: "47 segundos sin adornos: llamadas, contestar con un toque, Calma WA, fotos e identidad de emergencia.",
+        ch1_t: "Llamar y contestar sin deslizar",
+        ch1_d: "Agenda con letras grandes, foto del contacto y pantalla de llamada entrante completa con un botón gigante para contestar. Los botones laterales nunca silencian el timbre.",
+        ch2_t: "Calma WA: WhatsApp sin menús confusos",
+        ch2_d: "Un botón directo para videollamada, llamada de voz o nota de audio con cada familiar, más resumen claro de mensajes pendientes en la pantalla principal.",
+        ch3_t: "Fotos, Cámara, Calma ID y Calma Mapa",
+        ch3_d: "Toda la suite comparte exactamente el mismo diseño táctil y relieve coherente: hacer una foto, ver a la familia o volver a casa en un toque.",
+        ch4_t: "Diseño adulto, nunca infantil",
+        ch4_d: "Tipografía sobria, contraste AAA en tema claro (por defecto) y tema oscuro OLED, y respuesta háptica firme. Sencillez diseñada con respeto.",
+        gal_kicker: "Capturas reales", sec_gallery_title: "Tema claro por defecto y tema oscuro OLED",
+        sec_gallery_desc: "Alterna entre ambos temas y toca cualquier pantalla para verla en detalle.",
+        safe_kicker: "Protección práctica", sec_safe_title: "Escudo frente a estafas, silencio accidental y desconfiguración",
+        sec_safe_desc: "Todas las salvaguardas viven en el propio teléfono, detrás del PIN familiar y con código abierto auditable.",
+        s1_title: "Escudo anti-estafa en llamadas y apps",
+        s1_desc: "Banner claro de advertencia ante números desconocidos, palabra clave familiar opcional, bloqueo automático de apps bancarias durante llamadas activas y filtro de enlaces SMS sospechosos en Device Owner.",
+        s2_title: "Ventana «Espero una llamada»",
+        s2_desc: "Mantén el filtro de solo contactos todo el año y abre en un toque una ventana de 3 horas para recibir llamadas del médico o mensajería, que se cierra sola al caducar.",
+        s3_badge: "Opcional · Desactivado por defecto", s3_title: "Autodescolgado selectivo configurable",
+        s3_desc: "Solo si la familia lo activa para contactos de confianza concretos: el móvil suena 4 segundos con aviso en pantalla y contesta automáticamente en manos libres.",
+        s4_title: "Transparencia total y OTA firmada",
+        s4_desc: "Compilaciones sin ofuscación y sin librerías propietarias de pago. Los teléfonos Device Owner comprueban actualizaciones nocturnas firmadas con ECDSA desde /updates/latest.manifest con horario aleatorio."
+      },
+      ca: {
+        nav_video: "Vídeo", nav_screens: "Pantalles", nav_install: "Com instal·lar",
+        nav_safety: "Seguretat", nav_hub: "Instal·lador Web", nav_privacy: "Privadesa",
+        hero_eyebrow: "Programari lliure GPL-3.0 · Disseny adult, sense ofuscació",
+        hero_title: "Senzillesa de debò, sense tractar ningú com un nen.",
+        hero_lead: "CalmaPhone converteix qualsevol mòbil Android en un entorn telefònic complet (Telèfon, WhatsApp simplificat, Fotos, Càmera, Mapa i Identitat) amb disseny adult i dues maneres d'usar-lo: prova'l en 1 minut sense esborrar res o blinda el mòbil com a Device Owner.",
+        cta_install: "Instal·lar o provar ara", cta_video: "Veure vídeo (47 s)", cta_github: "Codi font",
+        m_release: "Darrera versió", m_modes_v: "3 modes", m_modes_l: "Normal · Device Owner · Migració",
+        m_privacy_v: "0 % rastreig", m_privacy_l: "Edició estàndard sense permís d'Internet",
+        theme_light: "Tema clar", theme_dark: "Tema fosc",
+        inst_kicker: "Tria com començar",
+        inst_title: "Tres modes d'instal·lació segons la teva necessitat",
+        inst_desc: "A diferència d'altres solucions que obliguen a formatar un mòbil abans de provar-lo, CalmaPhone es pot instal·lar en 1 minut com a app normal i passar després a Device Owner conservant els ajustos.",
+        rel_loading: "Comprovant la darrera versió publicada…",
+        m1_badge: "Recomanat per provar", m1_title: "Instal·lar sense Device Owner",
+        m1_desc: "Ideal per provar CalmaPhone avui mateix en qualsevol Android sense esborrar dades ni treure el compte de Google. 100 % reversible.",
+        m1_li1: "Descàrrega directa de l'APK: instal·la des del mateix mòbil i concedeix permisos amb l'assistent guiat.",
+        m1_li2: "O per USB (WebUSB): Chrome/Edge instal·la l'APK i configura permisos i rols en 1 clic sense esborrar comptes.",
+        m1_li3: "Sense permís INTERNET ni READ_CALL_LOG (historial local privat).",
+        m1_btn_apk: "Descarregar APK estàndard", m1_btn_usb: "Instal·lar per USB ADB (sense esborrar)",
+        m1_play_note: "Properament també disponible a Google Play.",
+        m2_badge: "Màxima protecció", m2_title: "Instal·lar com a Device Owner",
+        m2_desc: "Per a un telèfon dedicat i blindat contra desconfiguracions accidentals (mode avió, idioma, desinstal·lacions o botons de volum).",
+        m2_li1: "Per codi QR (mòbil restablert de fàbrica): 6 tocs a la pantalla de benvinguda, sense cable ni PC.",
+        m2_li2: "Per cable USB (WebUSB): diagnòstic de comptes, verificació SHA-256 i dpm set-device-owner automàtic.",
+        m2_li3: "Inclou SMS anti-smishing i actualitzacions OTA nocturnes signades amb ECDSA.",
+        m2_btn_qr: "Generar codi QR (OOBE)", m2_btn_usb: "Instal·lar Device Owner per USB",
+        m3_badge: "Conserva els ajustos", m3_title: "Convertir instal·lació normal en Device Owner",
+        m3_desc: "Ja has provat el Mode 1 i vols passar a Control Total sense començar de zero? Actualitza el mateix telèfon per USB mantenint PIN i configuració.",
+        m3_li1: "Mateix paquet (org.calmaphone.app) i mateixa signatura: els ajustos locals es conserven.",
+        m3_li2: "L'assistent WebUSB t'indica exactament quins comptes retirar temporalment.",
+        m3_li3: "Un cop activat Device Owner, torna a afegir Google/WhatsApp des del Mode Manteniment.",
+        m3_btn: "Obrir assistent de migració USB",
+        vid_kicker: "En moviment", vid_title: "Mira CalmaPhone funcionant en un mòbil real",
+        vid_desc: "47 segons reals: trucades, respondre amb un toc, Calma WA, fotos i identitat d'emergència.",
+        ch1_t: "Trucar i respondre sense lliscar",
+        ch1_d: "Agenda amb lletra gran, foto del contacte i pantalla completa de trucada entrant amb un botó gegant. Els botons laterals mai silencien el timbre.",
+        ch2_t: "Calma WA: WhatsApp sense menús confusos",
+        ch2_d: "Un botó directe per a videotrucada, trucada de veu o nota d'àudio amb cada familiar, més resum clar dels missatges pendents.",
+        ch3_t: "Fotos, Càmera, Calma ID i Calma Mapa",
+        ch3_d: "Tota la suite comparteix el mateix disseny tàctil i relleu coherent: fer una foto, veure la família o tornar a casa amb un toc.",
+        ch4_t: "Disseny adult, mai infantil",
+        ch4_d: "Tipografia sòbria, contrast AAA en tema clar (per defecte) i tema fosc OLED, i resposta hàptica ferma.",
+        gal_kicker: "Captures reals", sec_gallery_title: "Tema clar per defecte i tema fosc OLED",
+        sec_gallery_desc: "Alterna entre ambdós temes i toca qualsevol pantalla per veure-la en detall.",
+        safe_kicker: "Protecció pràctica", sec_safe_title: "Escut contra estafes, silenci accidental i desconfiguració",
+        sec_safe_desc: "Totes les salvaguardes viuen al mateix telèfon, darrere el PIN familiar i amb codi obert auditable.",
+        s1_title: "Escut antiestafa en trucades i apps",
+        s1_desc: "Avís clar davant números desconeguts, paraula clau familiar opcional, bloqueig automàtic d'apps bancàries durant trucades actives i filtre SMS en Device Owner.",
+        s2_title: "Finestra «Espero una trucada»",
+        s2_desc: "Mantén el filtre de només contactes tot l'any i obre amb un toc una finestra de 3 hores per rebre trucades del metge o missatgeria.",
+        s3_badge: "Opcional · Desactivat per defecte", s3_title: "Autodespenjat selectiu configurable",
+        s3_desc: "Només si la família l'activa per a contactes de confiança concrets: el mòbil sona 4 segons amb avís en pantalla i despenja en mans lliures.",
+        s4_title: "Transparència total i OTA signada",
+        s4_desc: "Compilacions sense ofuscació ni llibreries propietàries. Els telèfons Device Owner comproven actualitzacions nocturnes signades amb ECDSA amb horari aleatori."
+      },
+      en: {
+        nav_video: "Video", nav_screens: "Screens", nav_install: "Install",
+        nav_safety: "Safety", nav_hub: "Web Installer", nav_privacy: "Privacy",
+        hero_eyebrow: "GPL-3.0 Open Source · Dignified adult design, zero obfuscation",
+        hero_title: "True simplicity, without treating anyone like a child.",
+        hero_lead: "CalmaPhone turns any Android phone into a complete phone environment (Phone, simplified WhatsApp, Photos, Camera, Map and ID) with calm adult ergonomics — try it in 1 minute without wiping anything, or lock it down as Device Owner.",
+        cta_install: "Install or try now", cta_video: "Watch video (47 s)", cta_github: "Source code",
+        m_release: "Latest release", m_modes_v: "3 modes", m_modes_l: "Standard · Device Owner · Upgrade",
+        m_privacy_v: "0% tracking", m_privacy_l: "Standard edition declares no Internet permission",
+        theme_light: "Light theme", theme_dark: "Dark theme",
+        inst_kicker: "Choose how to start",
+        inst_title: "Three installation modes to fit your setup",
+        inst_desc: "Unlike kiosk launchers that force a factory wipe just to try them, CalmaPhone installs in 1 minute as a normal app and upgrades seamlessly to Device Owner later while keeping your settings.",
+        rel_loading: "Checking latest published release…",
+        m1_badge: "Best way to try", m1_title: "Install without Device Owner",
+        m1_desc: "Try CalmaPhone today on any existing Android phone without wiping data or removing Google accounts. Uninstall anytime.",
+        m1_li1: "Direct APK download: install right on the phone and grant permissions via the built-in guided wizard.",
+        m1_li2: "Or over USB (WebUSB): Chrome/Edge installs the APK and grants permissions/roles in 1 click with zero wipe.",
+        m1_li3: "Zero INTERNET and zero READ_CALL_LOG permissions (private on-device call history).",
+        m1_btn_apk: "Download Standard APK", m1_btn_usb: "Install via USB ADB (no wipe)",
+        m1_play_note: "Google Play release planned as well.",
+        m2_badge: "Maximum lock-down", m2_title: "Install as Device Owner",
+        m2_desc: "For a dedicated senior phone hardened against accidental misconfiguration (airplane mode, language changes, uninstalls, muted ringer).",
+        m2_li1: "Factory QR code (OOBE): tap the welcome screen 6 times — no cable, no computer.",
+        m2_li2: "USB cable (WebUSB): live account preflight, SHA-256 check, and automatic dpm set-device-owner.",
+        m2_li3: "Includes anti-smishing SMS filter and ECDSA-signed nightly OTA updates.",
+        m2_btn_qr: "Generate QR code (OOBE)", m2_btn_usb: "Install Device Owner via USB",
+        m3_badge: "Keeps your settings", m3_title: "Upgrade standard install to Device Owner",
+        m3_desc: "Already tested Mode 1 and ready for full lock-down? Upgrade the same phone over USB without losing contacts, PIN, or preferences.",
+        m3_li1: "Same package ID (org.calmaphone.app) and same signature: existing settings stay intact.",
+        m3_li2: "The WebUSB wizard lists the exact accounts to remove temporarily.",
+        m3_li3: "After activating Device Owner, add Google/WhatsApp back via Maintenance Mode (5 min).",
+        m3_btn: "Open USB upgrade wizard",
+        vid_kicker: "In action", vid_title: "See CalmaPhone running on a real phone",
+        vid_desc: "47 seconds of real interaction: calling, one-tap answering, Calma WA, photos, and emergency ID.",
+        ch1_t: "Call and answer with one tap",
+        ch1_d: "Large-print contacts with photos and a full-screen incoming call view with no swiping. Side volume buttons never silence incoming calls.",
+        ch2_t: "Calma WA: WhatsApp without menu clutter",
+        ch2_d: "One dedicated button for video calls, voice calls, or voice notes per contact, plus clear unread banners on Home.",
+        ch3_t: "Photos, Camera, Calma ID & Calma Map",
+        ch3_d: "Every app shares the exact same tactile elevation and calm layout: snapping a photo, browsing family pictures, or heading home.",
+        ch4_t: "Adult design, never childish",
+        ch4_d: "Clean typography, AAA contrast in Light (default) and Dark OLED themes, and firm haptic feedback.",
+        gal_kicker: "Real screenshots", sec_gallery_title: "Light theme by default & OLED Dark theme",
+        sec_gallery_desc: "Switch themes live and click any screen to inspect full size.",
+        safe_kicker: "Practical safeguards", sec_safe_title: "Protection against scams, silent phones, and misconfiguration",
+        sec_safe_desc: "Every safeguard runs locally on the phone behind the family PIN, with 100% unobfuscated open-source code.",
+        s1_title: "Anti-scam shield for calls & apps",
+        s1_desc: "Clear warning banner for unknown numbers, optional family secret word, automatic banking-app lock during active calls, and SMS phishing filter on Device Owner.",
+        s2_title: "\"Expecting a call\" 3-hour window",
+        s2_desc: "Keep contacts-only filtering active all year and open a temporary 3-hour window for doctors or deliveries that auto-closes.",
+        s3_badge: "Opt-in · Off by default", s3_title: "Configurable selective auto-answer",
+        s3_desc: "Only when explicitly enabled by family for chosen trusted contacts: rings 4 seconds with on-screen notice before answering on speakerphone.",
+        s4_title: "Full transparency & signed OTA",
+        s4_desc: "Unobfuscated builds with zero proprietary billing SDKs. Device Owner phones verify ECDSA-signed nightly updates from /updates/latest.manifest with random jitter."
+      }
+    };
+
+    let currentLang = "es";
+    let currentTheme = "light"; // Default theme: light
+    let lightboxIndex = 0;
+
+    function shotUrl(shotId) {
+      return `assets/screenshots/${currentLang}/${currentTheme}/${shotId}.webp`;
+    }
+
+    function renderMedia() {
+      document.getElementById("hero-preview").src = shotUrl("01_home");
+
+      const vid = document.getElementById("promo-video");
+      const srcEl = document.getElementById("promo-source");
+      const targetVid = `assets/video/promo_${currentLang}.mp4`;
+      vid.poster = `assets/screenshots/${currentLang}/light/01_home.webp`;
+      if (srcEl.getAttribute("src") !== targetVid) {
+        srcEl.setAttribute("src", targetVid);
+        vid.load();
+      }
+
+      const grid = document.getElementById("gallery-grid");
+      grid.innerHTML = "";
+      SHOTS.forEach((shot, idx) => {
+        const url = shotUrl(shot.id);
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "shot-card";
+        btn.innerHTML = `<img src="${url}" alt="${shot[currentLang]}" loading="lazy"><span class="shot-caption">${shot[currentLang]}</span>`;
+        btn.addEventListener("click", () => openLightbox(idx));
+        grid.appendChild(btn);
+      });
+
+      document.querySelectorAll("[data-theme]").forEach((btn) => {
+        btn.setAttribute("aria-pressed", btn.dataset.theme === currentTheme ? "true" : "false");
+      });
+    }
+
+    function openLightbox(idx) {
+      lightboxIndex = (idx + SHOTS.length) % SHOTS.length;
+      const shot = SHOTS[lightboxIndex];
+      const img = document.getElementById("lightbox-img");
+      img.src = shotUrl(shot.id);
+      img.alt = shot[currentLang];
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function applyLang(lang) {
+      currentLang = COPY[lang] ? lang : "es";
+      const dict = COPY[currentLang];
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const k = el.getAttribute("data-i18n");
+        if (dict[k]) el.textContent = dict[k];
+      });
+      document.querySelectorAll(".lang-switch button").forEach((btn) => {
+        btn.setAttribute("aria-pressed", btn.dataset.lang === currentLang ? "true" : "false");
+      });
+      renderMedia();
+      try { localStorage.setItem("calmaphone_lang", currentLang); } catch (_) {}
+    }
+
+    async function loadVersionInfo() {
+      const strip = document.getElementById("release-strip");
+      const text = document.getElementById("release-strip-text");
+      const badge = document.getElementById("release-strip-badge");
+      const heroVer = document.getElementById("hero-version");
+      const dlStd = document.getElementById("btn-dl-standard");
+      try {
+        const resp = await fetch("updates/version.json", { cache: "no-store" });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.json();
+        const ver = data.versionName || "—";
+        const code = data.versionCode || "—";
+        heroVer.textContent = `v${ver}`;
+        badge.textContent = `v${ver} (code ${code})`;
+
+        const std = data.editions?.standard;
+        const isLive = std?.apkSha256Hex && !std.apkSha256Hex.startsWith("REPLACE_");
+        if (isLive && std.apkUrl) {
+          dlStd.href = std.apkUrl;
+          dlStd.setAttribute("download", std.apkFile || "");
+          strip.className = "callout ok";
+          const mb = std.sizeBytes ? ` · ${(std.sizeBytes / (1024 * 1024)).toFixed(1)} MB` : "";
+          text.innerHTML = `<strong>Versión firmada disponible:</strong> v${ver}${mb} — APKs Estándar y Device Owner listos para instalar (SHA-256 verificado).`;
+        } else {
+          strip.className = "callout warn";
+          text.innerHTML = `<strong>Plantilla de desarrollo:</strong> ejecuta <code>./tools/release/build_and_publish_release.sh</code> o el workflow <em>Release</em> de GitHub para compilar y publicar los APKs firmados en <code>updates/</code>.`;
+        }
+      } catch (_) {
+        heroVer.textContent = "GPL-3.0";
+        text.innerHTML = `Consulta las versiones firmadas en <a href="https://github.com/mapons/calmaPhone/releases" target="_blank" rel="noopener">GitHub Releases</a> o compila con <code>./tools/release/build_and_publish_release.sh</code>.`;
+      }
+    }
+
+    document.querySelectorAll(".lang-switch button").forEach((btn) => {
+      btn.addEventListener("click", () => applyLang(btn.dataset.lang));
+    });
+    document.querySelectorAll("[data-theme]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentTheme = btn.dataset.theme === "dark" ? "dark" : "light";
+        renderMedia();
+      });
+    });
+
+    const lb = document.getElementById("lightbox");
+    document.getElementById("lightbox-close").addEventListener("click", () => lb.classList.remove("open"));
+    document.getElementById("lightbox-prev").addEventListener("click", () => openLightbox(lightboxIndex - 1));
+    document.getElementById("lightbox-next").addEventListener("click", () => openLightbox(lightboxIndex + 1));
+    lb.addEventListener("click", (e) => { if (e.target === lb) lb.classList.remove("open"); });
+    document.addEventListener("keydown", (e) => {
+      if (!lb.classList.contains("open")) return;
+      if (e.key === "Escape") lb.classList.remove("open");
+      if (e.key === "ArrowLeft") openLightbox(lightboxIndex - 1);
+      if (e.key === "ArrowRight") openLightbox(lightboxIndex + 1);
+    });
+
+    const saved = (() => { try { return localStorage.getItem("calmaphone_lang"); } catch (_) { return null; } })();
+    const navLang = (navigator.language || "es").slice(0, 2).toLowerCase();
+    applyLang(saved || (COPY[navLang] ? navLang : "es"));
+    loadVersionInfo();
+  </script>
+</body>
+</html>

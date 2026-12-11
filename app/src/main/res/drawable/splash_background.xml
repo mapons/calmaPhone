@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Calma Launcher starting window.
+
+  Android paints this natively in WindowManager BEFORE the process starts and before Jetpack
+  Compose draws its first frame.
+
+  C-14: this used to wrap a 1080x2400 RGBA PNG. Living in drawable-nodpi, it was decoded at exactly
+  those pixel dimensions on every device regardless of density (1080*2400*4 = 9.89 MB of
+  ARGB_8888), held by the DecorView for the whole process lifetime, composited under every frame
+  beneath a fully opaque Compose Surface, and decoded again by the intro screen. The image itself
+  was only a three-stop diagonal gradient with an alpha channel it never used, so a shape renders
+  the same thing with no bitmap at all: nothing to decode, in any activity or process, and 130 KB
+  less APK.
+
+  The exact stops were sampled from the original PNG (top-left #112D44, centre #14596B,
+  bottom-right #188B6B). The centre stop matters: a plain two-stop gradient drifts by up to 20/255
+  in the blue channel through the middle of the screen.
+
+  Any change here must be tested on a real device before being distributed.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:startColor="@color/brand_splash_start"
+        android:centerColor="@color/brand_splash_center"
+        android:endColor="@color/brand_splash_end"
+        android:type="linear" />
+</shape>

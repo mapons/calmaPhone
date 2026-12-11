@@ -1,0 +1,41 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "timezone": "Europe/Madrid",
+  "schedule": [
+    "before 6am on monday"
+  ],
+  "packageRules": [
+    {
+      "description": "Group minor and patch AndroidX dependencies",
+      "matchPackagePatterns": [
+        "^androidx\\."
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "androidx"
+    },
+    {
+      "description": "Group Compose BOM and Compose libraries",
+      "matchPackagePatterns": [
+        "^androidx\\.compose"
+      ],
+      "groupName": "compose"
+    },
+    {
+      "description": "Group Kotlin and kotlinx libraries",
+      "matchPackagePatterns": [
+        "^org\\.jetbrains\\.kotlin",
+        "^org\\.jetbrains\\.kotlinx"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "kotlin"
+    },
+    {
+      "description": "Disable automated major updates (require manual architectural review)",
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    }
+  ]
+}

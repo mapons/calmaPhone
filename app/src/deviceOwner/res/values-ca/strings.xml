@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SMS & Messaging (Device Owner only) -->
+    <string name="no_messages">No hi ha missatges</string>
+    <string name="listen_again">Tornar a Escoltar</string>
+    <string name="call_contact">Trucar</string>
+    <string name="stop_speech">Aturar la veu</string>
+    <string name="listen_message">Escoltar el missatge</string>
+    <string name="sms_section_new">NOUS (%1$d)</string>
+    <string name="sms_section_inbox">ANTERIORS</string>
+    <string name="sms_sent_to">Per a %1$s</string>
+    <string name="sms_suspicious_link_warning">Enllaç sospitós d\'un remitent desconegut. No obris mai enllaços ni comparteixis codis bancaris.</string>
+
+    <!-- OTA Update URL configuration (Device Owner only) -->
+    <string name="updates_server_url_title">URL del servidor d\'actualitzacions</string>
+    <string name="updates_server_url_desc">Origen del manifest OTA i actualitzacions</string>
+    <string name="updates_server_url_configure">MODIFICAR URL</string>
+    <string name="updates_server_url_dialog_title">URL d\'actualització OTA</string>
+    <string name="updates_server_url_dialog_desc">Introduïu la URL HTTPS per al manifest d\'actualitzacions:</string>
+    <string name="updates_server_url_reset_default">RESTABLIR PREDETERMINAT</string>
+    <string name="updates_server_url_error_https">La URL ha de començar amb https://</string>
+
+    <!-- Background OTA updates settings (Device Owner only) -->
+    <string name="updates_auto_check_title">Actualitzacions automàtiques en segon pla</string>
+    <string name="updates_auto_check_desc">Comprovar i instal·lar actualitzacions periòdicament en segon pla mentre carrega i està en repòs.</string>
+    <string name="updates_require_unmetered_title">Només Wi-Fi</string>
+    <string name="updates_require_unmetered_desc">Baixar actualitzacions únicament a través de xarxes Wi-Fi sense límit de dades.</string>
+    <string name="updates_require_charging_title">Només mentre carrega</string>
+    <string name="updates_require_charging_desc">Esperar que el telèfon estigui connectat al corrent per comprovar i instal·lar actualitzacions.</string>
+</resources>

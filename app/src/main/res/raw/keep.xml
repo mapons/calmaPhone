@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Resource shrinker exceptions (release builds only).
+
+  assets/features_config.json names its titles and descriptions by resource NAME
+  ("titleRes": "cat_perm_..."), and FeatureCatalogParser resolves them with
+  Resources.getIdentifier(). R8's resource shrinker cannot see those references, so it stripped
+  59 of the 68 cat_* strings from the release APK; the parser then fell back to the Spanish
+  literals in the JSON, and an English or Catalan phone showed Spanish in the permissions wizard
+  and every feature card. Debug builds, tests and lint never noticed because none of them shrink.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@string/cat_*" />

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Azul marino corporativo de la pantalla de arranque (coincide con BrandSplashBlue en Color.kt) -->
+    <color name="brand_splash_blue">#112D44</color>
+    <!-- Splash gradient, sampled from the original bg_calma_intro.png (C-14). -->
+    <color name="brand_splash_start">#112D44</color>
+    <color name="brand_splash_center">#14596B</color>
+    <color name="brand_splash_end">#188B6B</color>
+</resources>

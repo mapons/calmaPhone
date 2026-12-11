@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CalmaPhone — Centro de Instalación (Normal, QR, WebUSB y Migración)</title>
+  <meta name="description" content="Instala CalmaPhone en cualquier Android: Modo 1 sin Device Owner (APK o WebUSB), Modo 2 Device Owner (QR o WebUSB), o Modo 3 convertir una instalación normal en Device Owner.">
+  <link rel="icon" type="image/png" href="../assets/icon-512.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <style>
+    .prov-wrap { max-width: 1060px; margin: 30px auto 68px; padding: 0 22px; }
+    .qr-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 24px;
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      border: 1.5px solid var(--border);
+      min-height: 360px;
+      color: #142230;
+    }
+    .qr-box canvas { max-width: 100%; height: auto; border-radius: 8px; }
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      font-weight: 750;
+      color: var(--ink);
+    }
+    .diag-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+      margin: 14px 0;
+    }
+    .diag-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 0.88rem;
+    }
+    .diag-item .k { color: var(--ink-muted); font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; }
+    .diag-item .v { font-weight: 750; word-break: break-word; margin-top: 2px; }
+    details.oem {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+    details.oem summary { cursor: pointer; font-weight: 750; }
+    details.oem p, details.oem ol { margin: 8px 0 0; font-size: 0.92rem; color: var(--ink-soft); }
+    .progress-bar {
+      width: 100%;
+      height: 10px;
+      background: var(--surface-alt);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin: 10px 0 12px;
+    }
+    .progress-bar > div {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--teal), var(--emerald));
+      transition: width 0.2s ease;
+    }
+    .sha-line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      word-break: break-all;
+      margin: 8px 0 0;
+    }
+    .step-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../">
+        <img src="../assets/icon-512.png" alt="CalmaPhone">
+        <span>CalmaPhone</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../">Inicio</a>
+        <a href="../#pantallas">Pantallas</a>
+        <a href="./" class="active">Instalador Web</a>
+        <a href="https://github.com/mapons/calmaPhone" target="_blank" rel="noopener">GitHub</a>
+        <a href="../privacy-policy.html">Privacidad</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="prov-wrap">
+    <div class="section-head" style="margin-bottom:18px">
+      <span class="section-kicker">Centro de instalación 100 % en tu navegador</span>
+      <h1 style="margin:0 0 8px; font-size:clamp(1.65rem, 3.2vw, 2.3rem); letter-spacing:-0.025em">Instalar CalmaPhone</h1>
+      <p>
+        Todo ocurre localmente entre tu navegador y el móvil. Elige si quieres <strong>probar sin borrar nada (Modo 1)</strong>,
+        instalar un teléfono blindado <strong>Device Owner (Modo 2: QR o USB)</strong>, o
+        <strong>convertir una instalación normal en Device Owner (Modo 3)</strong> conservando tus ajustes.
+      </p>
+    </div>
+
+    <div id="release-banner" class="callout" style="margin-bottom:20px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between">
+      <div>
+        <strong>Canal de versiones:</strong>
+        <span id="release-status">Cargando <code>../updates/version.json</code>…</span>
+      </div>
+      <span class="meta-pill" id="release-version-pill">v—</span>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Modos de instalación">
+      <button type="button" class="tab-btn" role="tab" id="tab-standard" aria-selected="true" aria-controls="panel-standard">
+        1. Sin Device Owner (APK / USB)
+      </button>
+      <button type="button" class="tab-btn" role="tab" id="tab-qr" aria-selected="false" aria-controls="panel-qr">
+        2A. Device Owner por QR
+      </button>
+      <button type="button" class="tab-btn" role="tab" id="tab-do-usb" aria-selected="false" aria-controls="panel-do-usb">
+        2B. Device Owner por USB
+      </button>
+      <button type="button" class="tab-btn" role="tab" id="tab-upgrade" aria-selected="false" aria-controls="panel-upgrade">
+        3. Convertir normal → Device Owner
+      </button>
+    </div>
+
+    <!-- ================================ MODO 1: SIN DEVICE OWNER ================================ -->
+    <section id="panel-standard" role="tabpanel" aria-labelledby="tab-standard">
+      <div class="grid-2" style="align-items:start">
+        <div class="card">
+          <span class="badge emerald">Opción 1A · Sin ordenador ni cables</span>
+          <h2 style="margin-top:0; font-size:1.25rem">Descargar APK Estándar en el móvil</h2>
+          <p style="margin-bottom:14px">
+            La forma más rápida de probar CalmaPhone en cualquier Android actual. <strong>No borra nada</strong>, no toca tus cuentas de Google y puedes desinstalarla en cualquier momento.
+          </p>
+          <ul class="mode-list" style="margin-bottom:18px">
+            <li>Sin permiso <code>INTERNET</code> ni <code>READ_CALL_LOG</code> (100 % offline, historial local privado).</li>
+            <li>Al abrirla, el asistente integrado te guía paso a paso para conceder permisos de Teléfono, Contactos, Cámara y Notificaciones.</li>
+            <li>Próximamente disponible también en <strong>Google Play</strong>.</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn-emerald" id="btn-download-standard" href="#">Descargar APK Estándar</a>
+            <a class="btn btn-secondary" href="https://github.com/mapons/calmaPhone/releases" target="_blank" rel="noopener">Ver en GitHub Releases</a>
+          </div>
+          <p class="sha-line" id="std-sha-info">SHA-256: pendiente de publicar release firmada.</p>
+        </div>
+
+        <div class="card">
+          <span class="badge">Opción 1B · Instalación asistida en Chrome / Edge</span>
+          <h2 style="margin-top:0; font-size:1.25rem">Instalar Modo Estándar por USB (WebUSB)</h2>
+          <p style="margin-bottom:14px">
+            Conecta el móvil por cable USB: el navegador instala <code>calmaphone-standard.apk</code> y concede automáticamente permisos y roles (Inicio, Teléfono y Filtro de llamadas) <strong>sin borrar cuentas ni activar Device Owner</strong>.
+          </p>
+
+          <details class="oem" open>
+            <summary>Activar depuración USB (1 minuto)</summary>
+            <ol>
+              <li>Ajustes → Información del teléfono → pulsa <strong>7 veces</strong> en <em>Número de compilación</em>.</li>
+              <li>Ajustes → Sistema → Opciones de desarrollador → activa <strong>Depuración por USB</strong>.</li>
+            </ol>
+          </details>
+
+          <div class="field" style="margin-top:12px">
+            <label for="std-local-apk">O usar un APK local compilado por ti (opcional)</label>
+            <input id="std-local-apk" type="file" accept=".apk">
+          </div>
+
+          <div class="cta-row">
+            <button type="button" class="btn btn-emerald" id="btn-std-connect">1. Conectar móvil USB</button>
+            <button type="button" class="btn btn-navy" id="btn-std-install" disabled>2. Instalar sin Device Owner</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================ MODO 2A: QR OOBE ================================ -->
+    <section id="panel-qr" role="tabpanel" aria-labelledby="tab-qr" hidden>
+      <div class="grid-2" style="align-items:start">
+        <div class="card">
+          <span class="badge">Modo 2A · Sin cable (móvil recién restaurado)</span>
+          <h2 style="margin-top:0; font-size:1.25rem">Generar QR Android Enterprise (OOBE)</h2>
+          <div class="callout ok" style="margin-bottom:16px; font-size:0.88rem">
+            <strong>100 % local en tu navegador:</strong> la contraseña Wi-Fi nunca se envía a ningún servidor.
+          </div>
+
+          <div class="field">
+            <label for="qr-wifi-ssid">Nombre de la red Wi-Fi (opcional, recomendado)</label>
+            <input id="qr-wifi-ssid" type="text" placeholder="Ej. MiCasa_5G" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="qr-wifi-pass">Contraseña Wi-Fi</label>
+            <input id="qr-wifi-pass" type="password" placeholder="Contraseña del router" autocomplete="off">
+          </div>
+          <div class="grid-2" style="gap:10px">
+            <div class="field">
+              <label for="qr-wifi-sec">Seguridad Wi-Fi</label>
+              <select id="qr-wifi-sec">
+                <option value="WPA" selected>WPA / WPA2 / WPA3</option>
+                <option value="WEP">WEP</option>
+                <option value="NONE">Abierta (sin clave)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="qr-locale">Idioma del teléfono</label>
+              <select id="qr-locale">
+                <option value="es_ES" selected>Español (es_ES)</option>
+                <option value="ca_ES">Català (ca_ES)</option>
+                <option value="en_US">English (en_US)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="qr-tz">Zona horaria</label>
+            <input id="qr-tz" type="text" value="Europe/Madrid">
+          </div>
+          <div class="field">
+            <label for="qr-frp">Cuenta Google de recuperación FRP (opcional)</label>
+            <input id="qr-frp" type="email" placeholder="familia@gmail.com">
+          </div>
+
+          <details class="oem">
+            <summary>Avanzado: URL y checksums del APK Device Owner</summary>
+            <div class="field" style="margin-top:10px">
+              <label for="qr-apk-url">URL HTTPS del APK Device Owner</label>
+              <input id="qr-apk-url" type="url" placeholder="https://mapons.github.io/calmaPhone/updates/calmaphone-do-1.8.0.apk">
+            </div>
+            <div class="field">
+              <label for="qr-pkg-checksum">Package Checksum (SHA-256 Base64URL)</label>
+              <input id="qr-pkg-checksum" type="text" placeholder="Generado por build_and_publish_release.sh">
+            </div>
+            <div class="field">
+              <label for="qr-sig-checksum">Signature Checksum (Certificado SHA-256 Base64URL)</label>
+              <input id="qr-sig-checksum" type="text" placeholder="Generado por build_and_publish_release.sh">
+            </div>
+          </details>
+
+          <div class="cta-row" style="margin-top:12px">
+            <button type="button" class="btn btn-emerald" id="btn-generate-qr">Generar código QR</button>
+            <button type="button" class="btn btn-secondary" id="btn-copy-json">Copiar JSON</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 style="margin-top:0; font-size:1.25rem">Escanea desde la pantalla de bienvenida</h2>
+          <div class="qr-box">
+            <canvas id="qr-canvas" width="320" height="320" aria-label="Código QR de aprovisionamiento Android"></canvas>
+            <p id="qr-hint" style="margin:0; font-size:0.9rem; color:#4a5d6e; text-align:center">
+              Pulsa <strong>Generar código QR</strong> para crear el código localmente.
+            </p>
+            <button type="button" class="btn btn-secondary" id="btn-download-qr" disabled>Descargar PNG</button>
+          </div>
+
+          <div id="qr-checksum-warning" class="callout warn" style="margin-top:14px; display:none">
+            <strong>Aviso:</strong> <code>updates/version.json</code> aún tiene valores de plantilla. Ejecuta
+            <code>./tools/release/build_and_publish_release.sh</code> con tu keystore de release para publicar el APK y sus checksums reales.
+          </div>
+
+          <ol style="font-size:0.92rem; color:var(--ink-soft); padding-left:20px; margin-top:16px">
+            <li>Restablece el teléfono de fábrica (pantalla «Hola / Bienvenido»).</li>
+            <li>Toca <strong>6 veces seguidas</strong> en el mismo espacio vacío de la pantalla de bienvenida.</li>
+            <li>Android abrirá el lector de códigos QR (si pide Wi-Fi antes, conéctalo).</li>
+            <li>Escanea este código y acepta la configuración gestionada de <strong>CalmaPhone</strong>.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================ MODO 2B: DEVICE OWNER POR USB ================================ -->
+    <section id="panel-do-usb" role="tabpanel" aria-labelledby="tab-do-usb" hidden>
+      <div class="card" style="margin-bottom:20px">
+        <span class="badge">Modo 2B · Instalación completa Device Owner por USB (Chrome / Edge)</span>
+        <h2 style="margin-top:0; font-size:1.25rem">Instalar APK Device Owner y activar Control Total</h2>
+        <p style="margin-bottom:14px">
+          Instala <code>calmaphone-do.apk</code> (con verificación SHA-256), concede todos los permisos, roles y políticas Doze, y ejecuta <code>dpm set-device-owner</code> con reintento automático para Android 14+.
+        </p>
+
+        <details class="oem" open>
+          <summary>Requisitos previos (teléfono limpio o sin cuentas activas)</summary>
+          <ol>
+            <li>Activa <strong>Depuración por USB</strong> en Opciones de desarrollador.</li>
+            <li>Asegúrate de que no haya cuentas de Google / Xiaomi / Samsung ni usuarios secundarios (Dual Apps) activos.</li>
+            <li><strong>Xiaomi / Redmi / POCO:</strong> activa también <em>Depuración USB (Ajustes de seguridad)</em> e <em>Instalar vía USB</em>.</li>
+          </ol>
+        </details>
+
+        <div class="grid-2" style="margin-top:14px; align-items:end">
+          <div class="field" style="margin-bottom:0">
+            <label for="do-local-apk">O seleccionar un APK <code>deviceOwner</code> local (opcional)</label>
+            <input id="do-local-apk" type="file" accept=".apk">
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-secondary btn-sm" id="btn-download-do" href="#">Descargar APK Device Owner</a>
+          </div>
+        </div>
+        <p class="sha-line" id="do-sha-info">SHA-256: pendiente de publicar release firmada.</p>
+
+        <div class="cta-row" style="margin-top:16px">
+          <button type="button" class="btn btn-emerald" id="btn-do-connect">1. Conectar teléfono USB</button>
+          <button type="button" class="btn btn-navy" id="btn-do-activate" disabled>2. Instalar y activar Device Owner</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================ MODO 3: CONVERTIR NORMAL -> DEVICE OWNER ================================ -->
+    <section id="panel-upgrade" role="tabpanel" aria-labelledby="tab-upgrade" hidden>
+      <div class="card" style="margin-bottom:20px">
+        <span class="badge emerald">Modo 3 · Migración sin perder contactos, PIN ni ajustes</span>
+        <h2 style="margin-top:0; font-size:1.25rem">Convertir una instalación normal en Device Owner</h2>
+        <p style="margin-bottom:14px">
+          Si ya instalaste CalmaPhone en <strong>Modo 1 (Estándar)</strong> para probarlo y ahora quieres activar el bloqueo anti-desconfiguración, SMS anti-smishing y actualizaciones OTA nocturnas sin formatear el teléfono:
+        </p>
+
+        <ol style="font-size:0.94rem; color:var(--ink-soft); padding-left:20px; margin:0 0 16px">
+          <li><strong>Conecta el móvil por USB</strong> (Chrome/Edge). El panel de abajo comprobará que <code>org.calmaphone.app</code> está instalada y listará exactamente qué cuentas (Google, WhatsApp, etc.) bloquean a Android.</li>
+          <li><strong>Retira temporalmente esas cuentas</strong> en <em>Ajustes → Cuentas</em> (no desinstales CalmaPhone ni WhatsApp) y pulsa <strong>Re-comprobar estado</strong> hasta que indique «0 cuentas bloqueantes».</li>
+          <li>Pulsa <strong>Actualizar a Device Owner</strong>: el asistente instala <code>calmaphone-do.apk</code> encima (<code>pm install -r -g</code>, conservando tu configuración gracias a la misma firma) y activa <code>dpm set-device-owner</code>.</li>
+          <li>Una vez dentro de CalmaPhone, abre <em>Ajustes → Seguridad → Modo Mantenimiento (5 min)</em> para volver a añadir tu cuenta de Google o WhatsApp.</li>
+        </ol>
+
+        <div class="field">
+          <label style="display:flex; align-items:center; gap:8px; cursor:pointer; font-weight:650">
+            <input type="checkbox" id="upgrade-install-apk" checked>
+            Actualizar encima con <code>calmaphone-do.apk</code> (necesario para activar OTA nocturna y SMS; desmarca solo si ya tienes la edición <code>deviceOwner</code>)
+          </label>
+        </div>
+        <div class="field">
+          <label for="upgrade-local-apk">O seleccionar un APK <code>deviceOwner</code> local (opcional)</label>
+          <input id="upgrade-local-apk" type="file" accept=".apk">
+        </div>
+
+        <div class="cta-row">
+          <button type="button" class="btn btn-emerald" id="btn-upg-connect">1. Conectar móvil ya configurado</button>
+          <button type="button" class="btn btn-navy" id="btn-upg-activate" disabled>2. Convertir a Device Owner</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================ CONSOLA COMPARTIDA WEBUSB ================================ -->
+    <section id="usb-console-card" class="card" style="margin-top:20px">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px">
+        <h2 style="margin:0; font-size:1.15rem">Diagnóstico y consola WebUSB en directo</h2>
+        <div class="cta-row">
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-usb-diagnose" disabled>Re-comprobar estado</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-usb-disconnect" disabled>Desconectar USB</button>
+        </div>
+      </div>
+
+      <div id="webusb-unsupported" class="callout danger" style="display:none; margin-bottom:12px">
+        <strong>Navegador no compatible con WebUSB:</strong> para los pasos por cable USB abre esta página en
+        <strong>Google Chrome</strong>, <strong>Microsoft Edge</strong> o <strong>Brave</strong> en ordenador.
+        (La descarga directa del APK en Modo 1 y el generador QR en Modo 2A funcionan en cualquier navegador.)
+      </div>
+
+      <div class="diag-grid">
+        <div class="diag-item"><div class="k">Modelo</div><div class="v" id="d-model">—</div></div>
+        <div class="diag-item"><div class="k">Android API</div><div class="v" id="d-sdk">—</div></div>
+        <div class="diag-item"><div class="k">CalmaPhone</div><div class="v" id="d-pkg">—</div></div>
+        <div class="diag-item"><div class="k">Device Owner</div><div class="v" id="d-do">—</div></div>
+        <div class="diag-item"><div class="k">Cuentas / Usuarios</div><div class="v" id="d-accounts">—</div></div>
+      </div>
+
+      <div id="usb-blockers" class="callout warn" style="display:none; margin-bottom:12px"></div>
+      <div id="usb-success" class="callout ok" style="display:none; margin-bottom:12px"></div>
+
+      <div class="progress-bar" aria-label="Progreso"><div id="usb-progress"></div></div>
+      <div class="log-console" id="usb-log" aria-live="polite">Esperando conexión WebUSB…</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>CalmaPhone (<code>org.calmaphone.app</code>) · Licencia <a href="https://github.com/mapons/calmaPhone/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a></span>
+      <span><a href="../">Inicio</a> · <a href="../updates/version.json">version.json</a> · <a href="https://github.com/mapons/calmaPhone" target="_blank" rel="noopener">GitHub</a> · <a href="../privacy-policy.html">Privacidad</a></span>
+    </div>
+  </footer>
+
+  <script type="module" src="provision.js"></script>
+</body>
+</html>

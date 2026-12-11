@@ -1,0 +1,42 @@
+CalmaPhone no és només un llançador: és un entorn telefònic complet dissenyat perquè qualsevol mòbil Android sigui fàcil, clar i agradable de fer servir per a persones grans o amb dificultats de vista o memòria.
+
+DISSENY ADULT I DIGNE, SENSE INFANTILITZAR
+Creiem que la senzillesa no està renyida amb un bon disseny. CalmaPhone fuig dels dibuixos ridículs i les pantalles infantils: ofereix una interfície sòbria, cuidada i tàctil, amb botons amplis d'alt contrast, tipografia neta i resposta física en prémer. Tracta els adults com a adults.
+
+Tu el configures una vegada, en pocs minuts. Ells només han de tocar.
+
+APLICACIONS INTEGRADES EN UN MATEIX ENTORN
+Tot el que es fa servir cada dia viu dins de CalmaPhone, amb la mateixa lògica a totes les pantalles. No cal aprendre menús nous ni perdre's entre aplicacions.
+
+• Calma Telèfon: agenda amb noms i fotos grans i un botó verd directe al costat de cada persona. Historial clar de trucades fetes i rebudes, i teclat numèric si la família l'activa.
+• Trucades a pantalla completa i protecció antifrau: la trucada entrant ocupa tota la pantalla amb un botó enorme per respondre, sense lliscar. Avís clar en pantalla quan truca un número desconegut, paraula clau familiar opcional, mans lliures automàtic i autodespenjat selectiu configurable per a contactes de confiança.
+• Calma WA: WhatsApp simplificat. Tries la persona i fas una videotrucada, una trucada de veu o envies una nota de veu amb un sol botó. Els avisos de missatges nous apareixen a l'inici.
+• Calma Fotos: les fotos de la família en gran, sense carpetes ni menús. En toques una i es veu a pantalla completa.
+• Calma Càmera: un únic botó ampli per fer la foto sense ajustos que destorbin.
+• Calma Contactes: fitxes grans amb trucada directa i accés a WhatsApp.
+• Calma ID («Les meves dades»): nom, adreça de casa i telèfons de la família, sempre a mà per si cal demanar ajuda.
+• Calma Mapa: dos botons clars, «On soc?» i «Com anar a casa».
+• Botó SOS: truca amb un toc a la persona de confiança.
+
+PENSAT PERQUÈ RES ES DESCONFIGURI
+• El timbre mai no es queda en silenci per error: si s'abaixa el volum o s'activa «No molestis» sense voler, CalmaPhone el restaura automàticament.
+• Botó de silenci temporal (de 15 minuts a 2 hores) que torna sol al so normal.
+• Filtre de trucades opcional (només contactes o preferits) amb finestra temporal «Espero una trucada» de 3 hores per a metge o missatgeria.
+• Avisos clars a l'inici: trucades perdudes, missatges de WhatsApp i bateria baixa.
+• Botons tàctils amb relleu, so i vibració en prémer. Tema clar d'alt contrast o tema fosc.
+
+PER A LA FAMÍLIA
+• Assistent de configuració amb perfils a punt: Mòbil Senzill, Mòbil Mitjà o Personalitzat.
+• Ajustos protegits amb el teu PIN: s'obren mantenint premut l'engranatge.
+• Tu decideixes quines aplicacions es veuen, quants botons hi ha per fila i qui són els contactes de confiança.
+• Mode de pantalla fixada opcional, per evitar sortides accidentals.
+• Funciona al mòbil que ja tenen: no cal comprar un telèfon nou.
+
+PRIVADESA
+Sense anuncis, sense comptes i sense accés a internet. Els contactes, les fotos i els ajustos mai no surten del telèfon. CalmaPhone no llegeix el registre general de trucades del sistema: recorda únicament les trucades fetes i rebudes des de la pròpia aplicació.
+
+CalmaPhone és gratuïta. En el futur, algunes funcions avançades podrien requerir una subscripció.
+
+Disponible en català, castellà i anglès.
+
+WhatsApp és una marca de WhatsApp LLC. CalmaPhone no està afiliada a WhatsApp ni a Meta. Calma WA necessita tenir instal·lada l'aplicació WhatsApp.

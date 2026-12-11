@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Google Play distribution only.
+
+  Nothing in the Play build talks to the network: the OTA updater lives in the deviceOwner flavor,
+  the assistant is gone, Coil only loads local content:// photos and Play Billing goes through the
+  Play Store app over IPC. The permission still reached the merged manifest through
+  com.google.android.datatransport:transport-backend-cct, the telemetry transport Play Billing
+  pulls in, so it is removed here explicitly (billing itself does not need it; only its usage
+  metrics upload, which then fails quietly). "No INTERNET permission" is the strongest privacy
+  statement the listing can make, and it is what docs/privacy-policy.md promises. A feature that
+  needs the network must move to the kiosk flavor or revisit that promise first.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <!-- Google Play's SMS/Call Log policy classifies launchers displaying call logs as an
+         ineligible use case. The Play build uses LocalCallHistoryStore fed by InCallService. -->
+    <uses-permission android:name="android.permission.READ_CALL_LOG" tools:node="remove" />
+
+</manifest>

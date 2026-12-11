@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Play build: `force-lock` only. `wipe-data` backs the factory reset that exists in Device Owner
+  mode alone, which a Play install never reaches, yet Android listed it as "Erase all data" on the
+  caregiver's "Activate device admin?" screen (A-08). The deviceOwner flavor keeps main's file.
+-->
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <force-lock />
+    </uses-policies>
+</device-admin>

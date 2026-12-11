@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Telephony and Contacts Permissions -->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.WRITE_CONTACTS" />
+    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+
+    <!-- Gallery and Images Permissions -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <!-- A-04: Android 14 "Select photos". Declaring it is what makes the platform report partial
+         access honestly instead of treating READ_MEDIA_IMAGES as simply denied; the gallery uses
+         it to offer the picker again rather than showing an empty album. -->
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+
+    <!-- Camera and Audio Permissions (Voice / Assistant / Calma WA) -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+    <!-- Connectivity state for the Home status indicators (signal, Wi-Fi). INTERNET itself is
+         declared only by the deviceOwner distribution, for its OTA updates. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <!-- Device Administration and Enterprise Kiosk Permissions -->
+    <!-- NOTE: BIND_DEVICE_ADMIN is not declared as uses-permission (system permission,
+         only applies as android:permission of DeviceAdminReceiver configured below) -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Allows opening the system uninstall screen for THIS app (ACTION_DELETE). Normal
+         level: granted on install without Google Play justification dialog. -->
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+
+    <!-- System, Notifications and Sensor Permissions -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- K-03: required by StatusBarManager.collapsePanels(), which the non-Device-Owner kiosk
+         guard calls to close the notification shade. It is a normal permission (granted at
+         install, no dialog) and was simply missing, so every call threw SecurityException and
+         was swallowed. Ineffective on Android 12+, where the API is blocked outright. -->
+    <uses-permission android:name="android.permission.EXPAND_STATUS_BAR" />
+    <!-- Full-screen call notification (appears when screen is off or app is in background) -->
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <!-- Required to determine which launcher is default without being filtered by targetSdk 30+ -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.HOME" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL" />
+            <data android:scheme="tel" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="geo" />
+        </intent>
+        <package android:name="com.google.android.apps.maps" />
+        <package android:name="com.whatsapp" />
+        <package android:name="com.whatsapp.w4b" />
+        <intent>
+            <action android:name="android.intent.action.SEND" />
+            <data android:mimeType="audio/*" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="vnd.android.cursor.item/vnd.com.whatsapp.voip.call" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="vnd.android.cursor.item/vnd.com.whatsapp.video.call" />
+        </intent>
+        <intent>
+            <action android:name="com.whatsapp.intent.action.CHATS" />
+        </intent>
+        <intent>
+            <action android:name="com.whatsapp.Conversation" />
+        </intent>
+    </queries>
+
+    <!-- T-01: predictive back, stated explicitly rather than inherited from targetSdk 36. Back is
+         routed through OnBackPressedDispatcher only; KioskBackContainment keeps it always
+         handled so the system never runs its own back-to-home on the launcher. -->
+    <application
+        android:name=".CalmaLauncherApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CalmaLauncher"
+        tools:targetApi="36">
+
+        <!-- Android 16 ignores android:screenOrientation on displays of 600dp and wider (tablets)
+             for apps targeting 36. Every screen here is laid out for a phone held upright and the
+             senior must never meet a rotated launcher, so the compatibility opt-out keeps the
+             declared portrait lock. It is honoured up to API 36 only; the durable answer is a
+             landscape/tablet layout, tracked in TODO.md. -->
+        <property
+            android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+            android:value="true" />
+
+        <!-- Flavor marker for OTA verification (T-161 / OTA-02). Prevents Play APKs from updating Device Owner installations -->
+        <meta-data
+            android:name="org.calmaphone.app.distribution"
+            android:value="${distributionFlavor}" />
+
+        <!-- Main Launcher & Dialer Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:clearTaskOnLaunch="true"
+            android:stateNotNeeded="true"
+            android:windowSoftInputMode="adjustPan"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            tools:ignore="LockedOrientationActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Intent filters required by Android to be Default Phone / Dialer App -->
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="tel" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="tel" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.CALL_BUTTON" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- Dedicated Camera Activity for Hardware Lifecycle Isolation -->
+        <activity
+            android:name=".features.camera.CameraActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            tools:ignore="LockedOrientationActivity" />
+
+        <!-- Device Admin Receiver for Device Owner / Kiosk -->
+        <receiver
+            android:name=".core.admin.LauncherDeviceAdminReceiver"
+            android:description="@string/app_name"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_DEVICE_ADMIN"
+            android:exported="true">
+            <meta-data
+                android:name="android.app.device_admin"
+                android:resource="@xml/device_admin" />
+            <intent-filter>
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+                <action android:name="android.app.action.PROFILE_PROVISIONING_COMPLETE" />
+                <action android:name="android.app.action.DEVICE_ADMIN_DISABLED" />
+                <action android:name="android.app.action.LOCK_TASK_ENTERING" />
+                <action android:name="android.app.action.LOCK_TASK_EXITING" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Phone reboot and app update: long-running service restarts -->
+        <receiver
+            android:name=".core.system.SystemEventsReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- OOBE PROVISIONING ACTIVITIES (FOR QR ENROLLMENT). Restricted to
+             BIND_DEVICE_ADMIN per Android Enterprise DPC guidance: only the system
+             ManagedProvisioning component (which holds this permission) may launch
+             them, so a third-party app cannot replay these OOBE screens post-setup
+             to flip QR_PROVISIONED or show the fake "protection active" UI. -->
+        <activity
+            android:name=".core.admin.GetProvisioningActivity"
+            android:permission="android.permission.BIND_DEVICE_ADMIN"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.CalmaLauncher"
+            tools:ignore="LockedOrientationActivity">
+            <intent-filter>
+                <action android:name="android.app.action.GET_PROVISIONING_MODE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".core.admin.PolicyComplianceActivity"
+            android:permission="android.permission.BIND_DEVICE_ADMIN"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.CalmaLauncher"
+            tools:ignore="LockedOrientationActivity">
+            <intent-filter>
+                <action android:name="android.app.action.ADMIN_POLICY_COMPLIANCE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- Call Receiver for Priority Call Screen -->
+        <receiver
+            android:name=".core.telephony.CallReceiver"
+            android:exported="true">
+            <intent-filter android:priority="999">
+                <action android:name="android.intent.action.PHONE_STATE" />
+            </intent-filter>
+        </receiver>
+
+        <!-- InCallService for Custom In-Call Screen and Management -->
+        <service
+            android:name=".core.telephony.CalmaInCallService"
+            android:permission="android.permission.BIND_INCALL_SERVICE"
+            android:exported="true">
+            <meta-data
+                android:name="android.telecom.IN_CALL_SERVICE_UI"
+                android:value="true" />
+            <meta-data
+                android:name="android.telecom.IN_CALL_SERVICE_RINGING"
+                android:value="true" />
+            <intent-filter>
+                <action android:name="android.telecom.InCallService" />
+            </intent-filter>
+        </service>
+
+        <!-- CallScreeningService for Independent Incoming Call Filtering (Android 7.0+) -->
+        <service
+            android:name=".core.telephony.CalmaCallScreeningService"
+            android:permission="android.permission.BIND_SCREENING_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.telecom.CallScreeningService" />
+            </intent-filter>
+        </service>
+
+        <!--
+          The one notification listener: caregiver filter (inherited from
+          GlobalNotificationListenerService), Calma WA unread counts and call auto-hangup.
+          A-13: GlobalNotificationListenerService used to be declared as a second listener, so
+          Android's Notification access screen showed two identical "Calma Launcher" rows, and
+          enabling the wrong one read as granted while Calma WA got nothing.
+        -->
+        <service
+            android:name=".features.calmawa.service.CalmaWaNotificationService"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!-- FileProvider for Audio Sharing & Secure OTA Update APK Installation -->
+        <provider
+            android:name="org.calmaphone.app.core.provider.CalmaFileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

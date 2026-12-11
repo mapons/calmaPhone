@@ -1,0 +1,1056 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & Core Navigation -->
+    <string name="app_name">CalmaPhone</string>
+    <string name="contacts_title">Contactes</string>
+    <string name="camera_permission_needed">La càmera necessita permís per funcionar.</string>
+    <string name="camera_permission_allow">Permetre càmera</string>
+    <string name="all_apps">Totes les Apps</string>
+    <string name="app_drawer_empty">No hi ha més aplicacions disponibles</string>
+    <string name="back_to_home">Tornar</string>
+    <string name="hold_to_open">Mantingues premut per obrir</string>
+    <string name="cancel">Cancel·lar</string>
+    <string name="dismiss">Tancar</string>
+    <string name="unknown_contact">Desconegut</string>
+    <string name="from_sender">De: %1$s</string>
+
+    <!-- Status & Connectivity -->
+    <string name="battery_charging">Carregant (%1$d%%)</string>
+
+    <!-- Home Screen Banners & Dialogs -->
+    <string name="battery_low_warning">BATERIA BAIXA (%1$d%%)</string>
+    <string name="battery_charge_prompt">SI US PLAU, POSA EL MÒBIL A CARREGAR</string>
+    <string name="sound_restored">So reactivat</string>
+    <string name="sound_restore_failed_title">El so continua apagat</string>
+    <string name="sound_silence_unavailable_title">No es pot silenciar el telèfon</string>
+    <string name="sound_silence_unavailable_message">Cal un ajust que només la teva família pot activar. Demana\'ls ajuda.</string>
+    <string name="sound_restore_failed">No s\'ha pogut recuperar el so. Demana ajuda a la teva família.</string>
+
+    <!-- Temporary Silence Dialog -->
+
+    <!-- Emergency SOS Dialog -->
+
+    <!-- Plural Banners (Missed Calls & Messages) -->
+    <plurals name="missed_calls_count">
+        <item quantity="one">1 TRUCADA PERDUDA</item>
+        <item quantity="many">%1$d TRUCADES PERDUDES</item>
+        <item quantity="other">%1$d TRUCADES PERDUDES</item>
+    </plurals>
+    <plurals name="unread_messages_count">
+        <item quantity="one">1 MISSATGE NOU</item>
+        <item quantity="many">%1$d MISSATGES NOUS</item>
+        <item quantity="other">%1$d MISSATGES NOUS</item>
+    </plurals>
+
+    <!-- Senior Lock Screen -->
+    <string name="lock_screen_drag_hint">Toca o llisca per desbloquejar</string>
+    <string name="lock_screen_hold_hint">Mantén premut per desbloquejar</string>
+
+    <!-- Phone & Dialer -->
+    <string name="tab_contacts">CONTACTES</string>
+    <string name="tab_keypad">TECLAT</string>
+    <string name="tab_history">HISTORIAL</string>
+    <string name="search_contacts_hint">Cerca un contacte...</string>
+    <string name="no_contacts_found">No s\'ha trobat cap contacte</string>
+    <string name="no_favorite_contacts">No hi ha contactes preferits</string>
+    <string name="add_contact_dialog_title">Afegir un Contacte Nou</string>
+    <string name="contact_name_label">Nom</string>
+    <string name="contact_phone_label">Telèfon</string>
+    <string name="phone">Telèfon</string>
+    <string name="contact_save">Desar el Contacte</string>
+    <string name="contact_saved_success">Contacte desat</string>
+    <string name="contact_save_error">Error en desar el contacte</string>
+    <string name="contacts_error_loading">No s\'han pogut carregar els contactes. Torna-ho a provar.</string>
+    <string name="call_action">Trucar</string>
+    <string name="no_call_history">No hi ha trucades registrades</string>
+    <string name="call_type_incoming">Entrant</string>
+    <string name="call_type_outgoing">Sortint</string>
+    <string name="call_type_missed">Perduda</string>
+    <string name="call_error_toast">No s\'ha pogut iniciar la trucada. Comprova la SIM i els permisos.</string>
+    <string name="call_error_busy">La línia està ocupada.</string>
+    <string name="call_error_rejected">La trucada ha estat rebutjada.</string>
+    <string name="call_error_restricted">Trucades restringides.</string>
+    <string name="call_error_generic">No s\'ha pogut trucar. Comprova la targeta SIM o la cobertura.</string>
+    <string name="unknown_caller">Número Desconegut</string>
+    <string name="hidden_number">Número Ocult</string>
+    <string name="dialer_hint">Marca un número</string>
+    <string name="enter_phone_number_prompt">Introdueix un número de telèfon</string>
+    <string name="external_dial_confirm_title">Vols trucar?</string>
+    <string name="external_dial_confirm_call">TRUCAR</string>
+    <string name="external_dial_blocked_title">Aquesta trucada no està permesa</string>
+    <string name="external_dial_blocked_message">Aquest telèfon no pot trucar a aquest número. Demana ajuda a la teva família.</string>
+    <string name="select_default_dialer_instructions">Selecciona CalmaPhone a la secció \'Telèfon\'</string>
+
+    <!-- Active Call Screen -->
+    <string name="call_ringing">Trucada Entrant...</string>
+    <string name="call_dialing">Trucant...</string>
+    <string name="call_ongoing">En trucada</string>
+    <string name="call_error">Error de Trucada</string>
+    <string name="call_answer">RESPONDRE</string>
+    <string name="call_hangup">PENJAR</string>
+    <string name="call_retry">TORNAR A TRUCAR</string>
+    <string name="call_keypad_show">TECLAT</string>
+    <string name="call_keypad_hide">AMAGAR EL TECLAT</string>
+    <string name="call_decline">REBUTJAR</string>
+    <string name="call_speaker_active">ALTAVEU ACTIVAT</string>
+    <string name="call_speaker_enable">ACTIVAR L\'ALTAVEU</string>
+    <string name="call_return_home">TORNAR A LA PANTALLA PRINCIPAL</string>
+
+    <!-- SMS & Messaging -->
+    <string name="close_action">Tancar</string>
+    <string name="tts_new_message_alert">Tens un missatge nou de %1$s. Diu: %2$s</string>
+
+    <!-- Camera & Gallery -->
+    <string name="camera_mode_photo">FOTO</string>
+    <string name="take_photo">Fer una Foto</string>
+    <string name="switch_camera">Girar la Càmera</string>
+    <string name="open_gallery">Galeria</string>
+    <string name="gallery_empty">No hi ha fotos desades</string>
+    <string name="photo_captured">Foto desada</string>
+
+    <!-- Admin PIN -->
+    <string name="admin_pin_title">Accés d\'Administrador</string>
+    <string name="enter_pin_prompt">Introdueix el PIN (de 4 a 6 dígits) per accedir a la configuració</string>
+    <string name="pin_error">PIN incorrecte. Torna-ho a provar.</string>
+    <string name="pin_lockout_warning">Massa intents. Espera %1$d segons.</string>
+    <string name="silent_install_failed_toast">L\'actualització ha fallat (codi %1$d%2$s). El launcher no s\'ha actualitzat.</string>
+    <string name="calmawa_record_error">No s\'ha pogut iniciar la gravació</string>
+    <string name="calmawa_share_error">No s\'ha pogut compartir l\'àudio amb WhatsApp</string>
+
+    <!-- Admin Settings Main Menu -->
+    <string name="admin_submenu_main">Ajustos d\'administrador</string>
+    <string name="admin_submenu_sound">So i timbre</string>
+    <string name="admin_submenu_display">Pantalla i format</string>
+    <string name="admin_submenu_apps">Altres aplicacions</string>
+    <string name="admin_submenu_sensors">Despertar amb sensors</string>
+    <string name="admin_submenu_security">Seguretat i sistema</string>
+    <string name="admin_submenu_updates">Actualitzacions del sistema</string>
+
+    <string name="admin_menu_sound_desc">Volum, tons, vibració i botó de silenci</string>
+    <string name="admin_menu_display_desc">Columnes, tema fosc, brillantor automàtica, format 24 h</string>
+    <string name="admin_menu_apps_desc">Altres apps instal·lades que la persona gran pot obrir i preferides a l\'inici</string>
+    <string name="admin_menu_sensors_desc">Encesa amb la mà, en aixecar-lo i protecció a la butxaca</string>
+    <string name="admin_menu_security_desc">PIN, bloqueig de pantalla, mode quiosc, filtre de notificacions, sortir a Android</string>
+    <string name="admin_menu_updates_desc">Actualitzacions automàtiques OTA, instal·lació d\'APK</string>
+    <string name="admin_menu_phone_desc">Trucades, contactes, mans lliures i filtre de trucades</string>
+    <string name="admin_menu_emergency_desc">Botó SOS, contactes d\'emergència, nom i adreça de casa</string>
+    <string name="admin_menu_messaging_desc">Calma WA i trucades de vídeo i de veu de WhatsApp</string>
+    <string name="admin_menu_camera_photos_desc">Càmera senzilla i galeria de fotos</string>
+
+    <!-- Admin Settings Thematic Sections -->
+    <string name="admin_section_senior_phone">El telèfon de la persona gran</string>
+    <string name="admin_section_look_and_sound">Com es veu i com sona</string>
+    <string name="admin_section_protection_system">Protecció i sistema</string>
+
+    <!-- Admin Health Status Banner -->
+    <string name="admin_health_status_title">Salut del dispositiu</string>
+    <string name="admin_health_status_ok">Totes les proteccions principals estan actives</string>
+    <string name="admin_health_status_warnings">%d avisos de configuració requereixen atenció</string>
+    <string name="admin_health_status_warning_singular">1 avís de configuració requereix atenció</string>
+    <string name="admin_health_status_show_details">Veure els avisos</string>
+    <string name="admin_health_status_hide_details">Amagar els avisos</string>
+
+    <string name="admin_card_permissions">Permisos del sistema</string>
+    <string name="admin_card_permissions_ok">Tots els permisos concedits</string>
+    <string name="admin_card_permissions_missing">Toca per revisar els permisos pendents</string>
+    <string name="admin_mode_enabled">Mode Administrador Habilitat</string>
+
+    <!-- Sound Submenu -->
+    <string name="sound_ring_volume">Volum del Timbre</string>
+    <string name="sound_voice_volume">Volum de la Veu en Trucada</string>
+    <string name="sound_notif_volume">Volum de les Notificacions</string>
+    <string name="sound_ringtone_calma_only">Aquest to només sona mentre CalmaPhone sigui l\'aplicació de Telèfon. Fins aleshores, les trucades fan servir el to del mateix telèfon.</string>
+
+    <!-- Display Submenu -->
+
+    <!-- Apps Submenu -->
+
+    <!-- Contacts Submenu -->
+
+    <!-- Call Filtering -->
+    <string name="call_filter_title">Filtre de Trucades Entrants</string>
+    <string name="call_filter_desc">Protegeix de trucades de desconeguts o spam bloquejant-les abans que sonin</string>
+    <string name="call_filter_all">Totes les trucades</string>
+    <string name="call_filter_all_desc">Permet rebre qualsevol trucada entrant sense restriccions</string>
+    <string name="call_filter_contacts">Només Contactes</string>
+    <string name="call_filter_contacts_desc">Només sonen les trucades de números desats a l\'agenda</string>
+    <string name="call_filter_favorites">Només Preferits</string>
+    <string name="call_filter_favorites_desc">Només sonen les trucades de contactes marcats amb una estrella</string>
+    <string name="select_call_screening_instructions">Selecciona CalmaPhone a la secció \'Identificador de trucada i brossa\'</string>
+    <string name="call_filter_status_active_dialer_title">Actiu (App de telèfon predeterminada)</string>
+    <string name="call_filter_status_active_dialer_desc">Les trucades es filtren directament mitjançant l\'app de telèfon de Calma.</string>
+    <string name="call_filter_status_active_screening_title">Actiu (Filtre del sistema)</string>
+    <string name="call_filter_status_active_screening_desc">Les trucades es filtren mitjançant el servei de filtre del sistema sense canviar l\'app de telèfon.</string>
+    <string name="call_filter_displaced_apps_note">Substitueix el filtre de trucades de: %1$s</string>
+    <string name="call_filter_status_inactive_title">Filtre Inactiu</string>
+    <string name="call_filter_inactive_needs_screening_role">CalmaPhone no pot bloquejar trucades perquè no és l\'app de telèfon predeterminada ni té el rol de filtre de trucades. Les trucades no es filtraran.</string>
+    <string name="call_filter_inactive_needs_dialer_role">En aquesta versió d\'Android, filtrar trucades requereix que CalmaPhone sigui l\'app de telèfon predeterminada.</string>
+    <string name="call_filter_action_enable_screening">Activar Filtre de Trucades</string>
+    <string name="call_filter_action_set_default_dialer">Configurar Telèfon Predeterminat</string>
+
+    <!-- Sensors Submenu -->
+    <string name="sensors_wave_desc">Encendre la pantalla passant la mà per sobre del sensor frontal</string>
+    <string name="sensors_lift_desc">Encendre la pantalla en aixecar el mòbil verticalment</string>
+    <string name="sensors_pocket_desc">Evitar encesos accidentals a la butxaca o de cara avall</string>
+
+    <!-- Security & Kiosk Submenu -->
+    <string name="device_owner_active">Mode Device Owner Actiu (Protecció Total)</string>
+    <string name="security_change_pin_dialog_title">Canviar el PIN d\'Administrador</string>
+    <string name="security_new_pin_prompt">Introdueix el PIN nou de 4 dígits</string>
+    <string name="security_pin_changed">PIN actualitzat correctament</string>
+    <string name="security_uninstall_app">Desinstal·lar CalmaPhone</string>
+    <string name="security_uninstall_confirm_title">Vols desinstal·lar l\'aplicació?</string>
+    <string name="security_uninstall_confirm_msg">Introdueix el PIN d\'administrador o el mestre per confirmar-ho.</string>
+
+    <!-- Updates Submenu -->
+    <string name="updates_error">No s\'han pogut comprovar les actualitzacions. Comprova la connexió.</string>
+
+    <!-- Permissions Screen & Warnings -->
+    <string name="status_active">ACTIU</string>
+
+    <string name="permission_phone_calls">Trucades i Telèfon</string>
+    <string name="permission_phone_calls_desc">Fer i rebre trucades, detectar l\'estat de la trucada</string>
+    <string name="permission_contacts">Agenda i Contactes</string>
+    <string name="permission_sms">Missatges SMS</string>
+    <string name="permission_camera">Càmera i Fotos</string>
+    <string name="permission_audio">Micròfon i Àudio</string>
+    <string name="permission_notifications">Notificacions</string>
+    <string name="permission_dnd">Accés a No molestis</string>
+    <string name="permission_device_admin_desc">Permet apagar i bloquejar la pantalla correctament</string>
+
+    <string name="silence_risk_urgent">EL TELÈFON ESTÀ SILENCIAT I NO POT REACTIVAR-SE SOL. Concedeix l\'accés a No molestis immediatament.</string>
+    <string name="silence_risk_system_dnd">EL TELÈFON ESTÀ SILENCIAT PER PARÀMETRES D\'ANDROID. No molestis s\'ha activat des dels paràmetres del sistema; Calma no pot desactivar-lo. Desactiva No molestis als paràmetres de so.</string>
+    <string name="silence_risk_preventive">Risc de silenci: concedeix l\'accés a No molestis per permetre la recuperació automàtica del so.</string>
+    <string name="action_open_dnd_settings">Obrir paràmetres de No molestis</string>
+
+    <!-- Setup Wizard & First Config -->
+    <string name="wizard_start_button">Començar la Configuració</string>
+
+    <!-- Foreground Notifications & Channels -->
+    <string name="notif_channel_active_call">Trucades entrants</string>
+    <string name="notif_channel_active_call_desc">Mostra la pantalla de trucada a pantalla completa</string>
+    <string name="notif_call_in_progress">Trucada en curs</string>
+    <string name="notif_tap_to_return_call">Toca per tornar a la trucada</string>
+    <string name="notif_call_incoming">Trucada entrant</string>
+    <string name="notif_channel_ongoing_call">Trucada en curs</string>
+    <string name="notif_channel_ongoing_call_desc">Avís discret de la trucada en curs, per tornar-hi</string>
+
+    <!-- Sensor Test -->
+    <!-- Localized strings batch -->
+    <string name="admin_alert_not_home_title">Aquest telèfon ja no s\'inicia amb CalmaPhone</string>
+    <string name="admin_alert_not_home_desc">Un altre launcher és el predeterminat: en prémer Inici, l\'usuari sortirà a la pantalla d\'Android.</string>
+    <string name="admin_alert_not_home_action">TORNAR A POSAR CALMA LAUNCHER COM A INICI</string>
+    <string name="admin_alert_screen_off_disabled_title">La protecció contra la desinstal·lació està desactivada</string>
+    <string name="admin_alert_screen_off_disabled_desc">CalmaPhone no és administrador del dispositiu, així que es pot desinstal·lar en un sol pas. Encara no s\'ha activat, o es va desactivar en començar una desinstal·lació.</string>
+    <string name="admin_alert_screen_off_disabled_action">ACTIVAR LA PROTECCIÓ</string>
+    <string name="admin_alert_settings_reset_title">La configuració ha tornat als valors de fàbrica</string>
+    <string name="admin_alert_settings_reset_desc">El fitxer de configuració d\'aquest telèfon estava malmès i s\'ha substituït per la configuració de fàbrica. Convé revisar el PIN, les aplicacions d\'Inici i els nivells de so.</string>
+    <string name="admin_alert_settings_storage_title">No s\'ha pogut desar la configuració</string>
+    <string name="admin_alert_settings_storage_desc">El telèfon no ha pogut llegir o desar la configuració, normalment perquè l\'emmagatzematge és ple. Cal alliberar espai i comprovar que s\'han conservat els darrers canvis.</string>
+    <string name="admin_alert_pinning_not_engaged_title">Fixació de pantalla no activa</string>
+    <string name="admin_alert_pinning_not_engaged_desc">La fixació de pantalla està configurada però no està activa. És possible que l\'usuari hagi cancel·lat la confirmació o s\'hagi desactivat en obrir la configuració del sistema.</string>
+    <string name="admin_alert_pinning_not_engaged_action">ACTIVA LA FIXACIÓ DE PANTALLA ARA</string>
+    <string name="sound_temp_silence_active">Silenci actiu: restauració automàtica en %1$d min</string>
+    <string name="sound_fixed_levels_title">Nivells de Volum Fixos</string>
+    <string name="sound_ringtone_title">Melodia de Trucada</string>
+    <string name="sound_notif_sound_title">So de les Notificacions</string>
+    <string name="sound_vibrate_calls_title">Vibrar en Trucades i Missatges</string>
+    <string name="sound_vibrate_calls_desc">Vibrar a més de reproduir el so (per defecte SÍ)</string>
+    <string name="sound_read_sms_title">Llegir els missatges en veu alta</string>
+    <string name="sound_read_sms_desc">Quan arribi un SMS, llegir-lo automàticament (per defecte NO)</string>
+    <string name="sound_button_clicks_title">Sons en prémer</string>
+    <string name="sound_button_clicks_desc">Emetre un so en tocar botons i caselles</string>
+    <string name="sound_auto_handsfree_detail">Activa automàticament l\'altaveu en despenjar o iniciar trucades (per a dificultats auditives)</string>
+    <string name="sound_user_handsfree_title">Permetre a l\'Usuari Activar l\'Altaveu</string>
+    <string name="sound_user_handsfree_desc">Si està en NO (recomanat), amaga el botó de l\'altaveu durant la trucada per a la màxima simplicitat</string>
+    <string name="sound_select_ringtone_title">Seleccionar la Melodia de Trucada</string>
+    <string name="sound_select_notif_tone_title">Seleccionar el So de les Notificacions</string>
+    <string name="sound_no_ringtones_found">No s\'han trobat melodies al sistema.</string>
+    <string name="display_columns_row_title">Botons per fila a l\'Inici</string>
+    <string name="display_columns_row_desc">Amb 2 els botons són més grans; amb 3 hi caben més apps a la vista. L\'alçada es reparteix sola entre les files.</string>
+    <string name="display_per_row">per fila</string>
+    <string name="display_brightness_title">Brillantor de la pantalla</string>
+    <string name="display_brightness_auto_desc">La gestiona el telèfon segons la llum ambiental</string>
+    <string name="display_brightness_manual_desc">S\'aplica mentre CalmaPhone sigui a la pantalla.</string>
+    <string name="display_24h_title">Format d\'Hora de 24 Hores</string>
+    <string name="contacts_allow_add_title">Afegir Contactes des del Telèfon</string>
+    <string name="contacts_allow_add_detail">Permet a la persona gran o al cuidador afegir números des de l\'app de telèfon (per defecte NO)</string>
+    <string name="sensors_lift_title">Encendre en Aixecar (Lift-to-Wake)</string>
+    <string name="sensors_wave_title">Encendre en Passar la Mà (Wave-to-Wake)</string>
+    <string name="sensors_pocket_title">Protecció a la Butxaca</string>
+    <string name="security_lock_type_title">Tipus de bloqueig</string>
+    <string name="security_lock_option_padlock">Cadenat Calma</string>
+    <string name="security_lock_option_padlock_desc">Pantalla amb un cadenat gran, rellotge, bateria i notificacions. Substitueix la pantalla de bloqueig d\'Android.</string>
+    <string name="security_lock_option_android">Bloqueig d\'Android</string>
+    <string name="security_lock_option_android_desc">La pantalla de bloqueig del mateix mòbil, amb el PIN, patró o empremta configurats a Android.</string>
+    <string name="security_lock_two_locks_warning">Aquest mòbil també té un bloqueig d\'Android, així que l\'usuari veurà el cadenat i després el bloqueig d\'Android. Posa el bloqueig d\'Android a Cap per deixar només el cadenat.</string>
+    <string name="security_lock_none_warning">El bloqueig d\'Android està a Cap, així que aquest mòbil no té cap bloqueig. Configura un PIN, patró o empremta a Android.</string>
+    <string name="security_lock_managed_by_android">El bloqueig el gestiona Android</string>
+    <string name="security_lock_managed_by_android_desc">CalmaPhone fa servir la pantalla de bloqueig del mateix mòbil. Canvia el PIN, patró o empremta als ajustos de seguretat d\'Android.</string>
+    <string name="security_notification_filter_entry_desc">Tria quines apps poden mostrar notificacions</string>
+    <string name="security_change_admin_pin_action">CANVIAR EL PIN D\'ADMINISTRADOR</string>
+    <string name="security_user_desktop_title">Escriptori de l\'Usuari</string>
+    <string name="security_external_apps_title">Apps externes a l\'escriptori</string>
+    <string name="security_external_apps_disabled_by_pinning">No disponible amb Fixar la pantalla activat (desactiva-ho a Seguretat per permetre altres apps).</string>
+    <string name="apps_selection_needs_external_apps">Activa abans «Altres apps» a dalt. Fins aleshores, les apps que marquis aquí no sortiran a la pantalla d\'Inici ni a la llista d\'aplicacions.</string>
+    <string name="apps_selection_blocked_by_pinning">Fixar la pantalla està activat i això apaga «Altres apps». Desactiva Fixar la pantalla a Seguretat per posar altres apps a la pantalla d\'Inici.</string>
+    <string name="security_external_apps_allowed">L\'usuari pot obrir altres apps (WhatsApp, rellotge...).</string>
+    <string name="security_external_apps_disallowed">L\'usuari només pot fer servir les pantalles de CalmaPhone.</string>
+    <string name="security_screen_pinning_title">Fixar la pantalla</string>
+    <string name="security_screen_pinning_blocked_by">Desactiva abans aquestes funcions per poder fixar la pantalla: %1$s.</string>
+    <string name="pinning_conflict_external_apps">altres aplicacions</string>
+    <string name="pinning_conflict_calma_wa">Calma WA (WhatsApp)</string>
+    <string name="pinning_conflict_calma_map">Calma Mapa</string>
+    <string name="pinning_conflict_user_identity">Calma ID (botó del mapa)</string>
+    <string name="security_screen_pinning_desc">Bloqueja la barra de notificacions i la sortida del launcher. Android demana confirmació en activar-se.</string>
+    <string name="security_all_apps_button">TOTES LES APPS</string>
+    <string name="security_android_settings_button">AJUSTOS D\'ANDROID</string>
+    <string name="security_power_control_title">Control d\'Energia del Telèfon</string>
+    <string name="security_reboot_action">REINICIAR</string>
+    <string name="security_power_off_action">APAGAR</string>
+    <string name="security_factory_reset_title">Restablir el Telèfon de Fàbrica</string>
+    <string name="security_factory_reset_owner_desc">El telèfon està protegit en Mode Device Owner. Per desvincular el dispositiu i desinstal·lar l\'app completament, cal restablir-lo als ajustos de fàbrica.</string>
+    <string name="security_factory_reset_action">RESTABLIR DE FÀBRICA</string>
+    <string name="security_adb_options_title">Opcions de Desenvolupador (ADB)</string>
+    <string name="security_adb_options_desc">Si vas activar Device Owner mitjançant la consola ADB (entorn de proves/depuració), pots intentar revocar-lo sense formatar.</string>
+    <string name="security_remove_device_owner_adb">ELIMINAR EL MODE DEVICE OWNER (ADB)</string>
+    <string name="security_choose_other_home">TRIAR UNA ALTRA PANTALLA D\'INICI</string>
+    <string name="security_reboot_dialog_title">Vols reiniciar el dispositiu?</string>
+    <string name="security_reboot_dialog_msg">El sistema es reiniciarà immediatament.</string>
+    <string name="security_reboot_now">REINICIAR ARA</string>
+    <string name="security_reboot_failed_title">No s\'ha pogut reiniciar</string>
+    <string name="security_reboot_failed_msg">No s\'ha pogut reiniciar el dispositiu. Assegura\'t que no hi hagi cap trucada en curs i torna-ho a provar.</string>
+    <string name="security_power_off_dialog_title">Vols apagar el dispositiu?</string>
+    <string name="security_power_off_dialog_msg">S\'habilitarà el botó d\'encesa perquè puguis apagar el dispositiu.</string>
+    <string name="security_power_off_instructions_title">Botó d\'apagada activat</string>
+    <string name="security_power_off_instructions_msg">Mantén premut el botó físic d\'engegada del telèfon ara per apagar-lo. La protecció es reactivarà automàticament en 30 segons.</string>
+    <string name="security_power_off_failed_title">No s\'ha pogut activar el menú d\'apagada</string>
+    <string name="security_power_off_failed_msg">No s\'ha pogut habilitar el botó d\'apagada. Si us plau, torna-ho a provar.</string>
+    <string name="security_factory_reset_prompt">Aquesta acció esborrarà totes les dades del telèfon per desvincular CalmaPhone. Introdueix el PIN d\'Administrador per continuar.</string>
+    <string name="security_final_warning_title">ADVERTIMENT FINAL</string>
+    <string name="security_factory_reset_warning">El telèfon es formatarà completament i tornarà a l\'estat inicial de fàbrica. S\'esborraran totes les fotos, contactes i dades del dispositiu. N\'estàs totalment segur?</string>
+    <string name="security_yes_reset_all">SÍ, RESTABLIR-HO TOT</string>
+    <string name="security_deactivate_device_owner_title">Desactivar el Mode Device Owner</string>
+    <string name="security_deactivate_device_owner_msg">S\'intentarà revocar els privilegis de Device Owner i restaurar el launcher del sistema. Introdueix el PIN d\'Administrador.</string>
+    <string name="security_deactivate_action">DESACTIVAR</string>
+    <string name="security_uninstall_admin_warning">Es desactivarà l\'Administrador del dispositiu per procedir amb la desinstal·lació.</string>
+    <string name="updates_origin_qr">Origen: aprovisionament QR - actualitzable per aquesta via</string>
+    <string name="updates_origin_adb">Origen: activació manual (ADB). Si l\'app es va instal·lar des de Google Play, la seva signatura no coincidirà.</string>
+    <string name="updates_do_required">La instal·lació silenciosa d\'actualitzacions requereix el Mode Device Owner.</string>
+    <string name="updates_retry_button">TORNAR A PROVAR LA BAIXADA I INSTAL·LACIÓ</string>
+    <string name="updates_download_now">BAIXAR I INSTAL·LAR ARA</string>
+    <string name="updates_mode_do">Mode: Device Owner (instal·lació silenciosa)</string>
+    <string name="updates_mode_standard">Mode: Estàndard (requereix confirmació)</string>
+    <string name="updates_server_checking">COMPROVANT EL SERVIDOR...</string>
+    <string name="updates_check_now">CERCAR ACTUALITZACIONS</string>
+    <string name="updates_new_version_banner">Nova versió v%1$s (codi %2$d)!</string>
+    <string name="updates_whats_new">Novetats:
+%1$s</string>
+    <string name="updates_system_up_to_date">El sistema ja està actualitzat a la versió més recent (v%1$s).</string>
+    <string name="action_save">DESAR</string>
+    <string name="action_cancel">CANCEL·LAR</string>
+    <string name="action_continue">CONTINUAR</string>
+    <string name="action_configure">CONFIGURAR</string>
+    <string name="gallery_empty_desc">Encara no hi ha fotografies desades.
+Pots fer fotos prement el botó Càmera.</string>
+    <string name="gallery_partial_access_notice">Només es mostren algunes fotos. Demana ajuda a la teva família per veure-les totes.</string>
+    <string name="gallery_choose_more_photos">Triar més fotos</string>
+    <string name="gallery_zoom_hint">Pessiga amb 2 dits o toca dues vegades per ampliar</string>
+    <string name="sensors_test_title">Prova de Sensors</string>
+    <string name="sensors_last_wake_trigger">ÚLTIM DESPERTAR ACTIVAT</string>
+    <string name="sensors_trigger_count">%1$d activacions</string>
+    <string name="sensors_proximity_title">Sensor de Proximitat</string>
+    <string name="sensors_light_title">Sensor de Llum</string>
+    <string name="sensors_tuning_title">Ajust Fi de Toleràncies</string>
+    <string name="sensors_save_calibration">DESAR EL CALIBRATGE</string>
+    <string name="sensors_test_instruction">Bloqueja el mòbil amb el botó lateral i passa la mà per provar-ho</string>
+    <string name="action_default">PER DEFECTE</string>
+    <string name="sensors_test_lock_action">PROVAR L\'APAGADA I EL DESPERTAR ARA</string>
+    <string name="wizard_continue_anyway">SÍ, CONTINUAR DE TOTES MANERES</string>
+    <string name="wizard_incomplete_title">Configuració Incompleta</string>
+    <string name="wizard_step_pin_title">PIN d\'Administrador</string>
+    <string name="wizard_step_pin_desc">El PIN d\'accés als Ajustos d\'Administrador és:\n\n%1$s\n\nApunta\'l. El podràs canviar a Ajustos → Seguretat i Sistema.</string>
+    <string name="admin_access_hint">Per tornar a aquests ajustos, mantén premut l\'engranatge de la part superior de la pantalla d\'inici fins que s\'obrin.</string>
+    <string name="wizard_step_home_impact">Sense això, el botó d\'inici o els gestos d\'Android faran sortir la persona gran de CalmaPhone a l\'escriptori normal del mòbil.</string>
+    <string name="sim_disable_pin_title">Desactivar el PIN de la SIM</string>
+    <string name="sim_disable_pin_desc">Evita que el telèfon quedi incomunicat i sense cobertura després d\'apagar-se per la bateria o reiniciar-se. Recomanem desactivar el PIN de la targeta SIM.</string>
+    <string name="sim_disable_pin_action">OBRIR EL BLOQUEIG DE LA SIM</string>
+    <string name="permission_quality_title">Hi ha permisos concedits a mitges</string>
+    <string name="permission_quality_subtitle">Un permís només compta si es concedeix de manera definitiva.</string>
+    <string name="permission_quality_one_time">• Concedits «Només aquesta vegada» i ja caducats: %1$s. Torna a concedir-los triant «Mentre s\'utilitza l\'aplicació».</string>
+    <string name="permission_quality_partial_photos">• Fotos: es va triar «Seleccionar fotos» i l\'app només veu les marcades a mà. Cal «Permetre-ho tot».</string>
+    <string name="permission_review_in_settings">REVISAR ELS PERMISOS ALS AJUSTOS</string>
+    <string name="provisioning_terms_title">Condicions d\'Aprovisionament</string>
+    <string name="provisioning_terms_desc">Aquest telèfon es configurarà en Mode Protegit i Administrat (Device Owner) amb les característiques següents:</string>
+    <string name="provisioning_feature_1">Evita canvis accidentals en ajustos, volum o desinstal·lació d\'aplicacions essencials.</string>
+    <string name="provisioning_feature_2">Pantalles amb botons gegants, fotos dels contactes i marcatge simplificat per a persones grans.</string>
+    <string name="provisioning_feature_3">Permet als familiars i cuidadors autoritzats ajudar i actualitzar el dispositiu de manera segura.</string>
+    <string name="provisioning_accept_continue">ACCEPTAR I CONTINUAR</string>
+    <string name="compliance_title">Aprovisionament del Dispositiu</string>
+    <string name="compliance_desc">Configurant el telèfon de manera automàtica i segura per a persones grans.</string>
+    <string name="compliance_protection_active">Protecció del sistema activada</string>
+    <string name="compliance_finishing">Finalitzant la configuració...</string>
+    <string name="compliance_retry">TORNA A PROVAR</string>
+    <string name="compliance_failed">Ha fallat l\'aplicació de polítiques</string>
+    <string name="compliance_step_failed">Error de configuració</string>
+    <string name="provisioning_cancel_title">Vols cancel·lar la configuració?</string>
+    <string name="provisioning_cancel_warning">Si cancel·les la configuració d\'Android Enterprise ara, el dispositiu s\'aturarà i caldrà un restabliment de fàbrica per tornar-lo a configurar.</string>
+    <string name="provisioning_confirm_cancel">CANCEL·LAR I SORTIR</string>
+    <string name="provisioning_continue_setup">CONTINUAR LA CONFIGURACIÓ</string>
+    <string name="provisioning_incompatible_mode_title">Mode no compatible</string>
+    <string name="provisioning_incompatible_mode_desc">Aquest llançador requereix un dispositiu gestionat completament (Device Owner) i no admet perfils de treball.</string>
+
+    <!-- Calma WA (Internal Sub-App) -->
+    <string name="calma_wa_title">Calma WA</string>
+    <string name="calma_wa_subtitle">WhatsApp simplificat per a persones grans</string>
+    <string name="calma_wa_btn_open_whatsapp">Obrir WhatsApp</string>
+    <string name="calma_wa_btn_chat">Obrir el Xat</string>
+    <string name="calma_wa_btn_record_audio">Missatge de Veu</string>
+    <string name="calma_wa_btn_videocall">Videotrucada</string>
+    <string name="calma_wa_btn_voicecall">Trucada de Veu</string>
+    <string name="calma_wa_btn_stop">Aturar</string>
+    <string name="calma_wa_recording">Gravant...</string>
+    <string name="calma_wa_recorded">Gravat</string>
+    <string name="calma_wa_audio_too_short">Àudio massa curt (mínim 0.5 segons)</string>
+    <string name="calma_wa_audio_not_found">No s\'ha trobat el fitxer d\'àudio</string>
+    <string name="calma_wa_not_installed">WhatsApp no està instal·lat en aquest telèfon</string>
+    <string name="calma_wa_call_error">No s\'ha pogut iniciar la trucada de WhatsApp</string>
+    <string name="calma_wa_auto_hung_up">Trucada penjada automàticament</string>
+    <string name="calma_wa_btn_send">Enviar</string>
+    <string name="calma_wa_contact_not_found">No s\'ha trobat el contacte</string>
+    <string name="calma_wa_permission_mic_required">Cal permís de micròfon per gravar àudio</string>
+    <string name="calma_wa_connecting_call">Connectant la trucada de WhatsApp…</string>
+    <string name="calma_wa_connecting_videocall">Connectant la videotrucada de WhatsApp…</string>
+    <string name="no_whatsapp_contacts">No s\'ha trobat cap contacte de WhatsApp</string>
+    <string name="calma_wa_no_favorites">No s\'ha trobat cap contacte preferit de WhatsApp</string>
+    <string name="lock_screen_unlock_action">Desbloquejar</string>
+    <string name="lock_screen_padlock_label">Cadenat. Mantén premut per desbloquejar el telèfon.</string>
+    <string name="lock_screen_unlocked">Desbloquejat</string>
+    <string name="lock_screen_hold_progress">Mantenint: %1$d per cent</string>
+    <string name="home_tile_phone">Telèfon</string>
+    <string name="home_tile_whatsapp">WhatsApp</string>
+    <string name="home_tile_messages">Missatges</string>
+    <string name="home_tile_camera">Càmera</string>
+    <string name="home_tile_gallery">Fotos</string>
+    <string name="home_tile_contacts">Contactes</string>
+    <string name="home_tile_identity">Les meves dades</string>
+    <string name="home_tile_map">Mapa</string>
+    <string name="home_tile_apps">Apps</string>
+    <string name="home_tile_needs_repair">%1$s no funciona: demana ajuda</string>
+    <string name="home_alert_silenced_title">Telèfon silenciat</string>
+    <string name="home_alert_silenced_subtitle">Toca per tornar a activar el timbre</string>
+    <string name="home_alert_airplane_title">Mode avió activat</string>
+    <string name="home_alert_airplane_subtitle">Ningú no et pot trucar. Demana ajuda per desactivar-lo</string>
+    <string name="home_alert_no_sim_title">Sense targeta SIM</string>
+    <string name="home_alert_no_sim_subtitle">No arribaran trucades ni missatges. Demana ajuda</string>
+    <string name="home_alert_no_coverage_title">Sense cobertura</string>
+    <string name="home_alert_no_coverage_subtitle">Les trucades no poden entrar des d\'aquí</string>
+    <string name="home_alert_safe_mode_title">Mode segur</string>
+    <string name="home_alert_safe_mode_subtitle">Truqui a suport</string>
+    <string name="home_alert_role_home_title">Pantalla principal canviada</string>
+    <string name="home_alert_role_home_subtitle">Demana ajuda a la teva família per restaurar Calma</string>
+    <string name="home_alert_role_dialer_title">Aplicació de telèfon canviada</string>
+    <string name="home_alert_role_dialer_subtitle">Demana ajuda a la teva família per restaurar Calma</string>
+    <string name="home_alert_listener_disconnected_title">Avisos en pausa</string>
+    <string name="home_alert_listener_disconnected_subtitle">Demana ajuda a la teva família per activar els avisos</string>
+    <string name="home_tile_sos">SOS</string>
+    <string name="sos_hold_hint">Mantén premut dos segons per demanar ajuda</string>
+    <string name="sos_hold_hint_contact">Mantén premut dos segons per trucar a %1$s</string>
+    <string name="sos_call_contact">MANTÉN PREMUT PER TRUCAR A %1$s</string>
+    <string name="sos_call_general">MANTÉN PREMUT PER DEMANAR AJUDA</string>
+    <string name="home_silence_restore_title">Vols activar el so?</string>
+    <string name="home_silence_restore_message">El telèfon està en silenci (queden %1$d min). No sentiràs les trucades ni els missatges fins que torni el so.</string>
+    <string name="home_silence_restore_confirm">ACTIVAR EL SO</string>
+    <string name="home_silence_title">Silenciar el telèfon</string>
+    <string name="home_silence_message">Tria quant de temps vols el telèfon en silenci. El so torna sol quan s\'acaba.</string>
+    <string name="home_silence_minutes">%1$d MINUTS</string>
+    <string name="home_silence_remaining">EN SILENCI · %1$d min</string>
+    <string name="home_silence_one_hour">1 HORA</string>
+    <string name="home_silence_two_hours">2 HORES</string>
+    <string name="common_cancel">CANCEL·LAR</string>
+    <string name="contact_favourite">Preferit</string>
+    <string name="contact_call_action">Trucar a %1$s</string>
+    <string name="photo_enlarged">Foto ampliada</string>
+    <string name="permission_unavailable_badge">NO DISPONIBLE</string>
+    <string name="permission_unavailable_low_ram">Aquest mòbil és un Android (edició Go) i no admet l\'accés a les notificacions. Calma WA funciona, però no pot penjar sol les trucades de WhatsApp ni comptar els missatges sense llegir.</string>
+    <string name="admin_notification_filter_title">Filtre de notificacions</string>
+    <string name="admin_notification_filter_desc">Només les apps que triïs poden mostrar notificacions. La resta s\'eliminen en arribar.</string>
+    <string name="admin_notification_filter_limitation">Hi ha notificacions que no es poden treure: Android no permet que una app retiri les notificacions en curs d\'una altra, com la música que sona o una navegació activa.</string>
+    <string name="admin_notification_filter_list_header">Apps que poden avisar</string>
+    <string name="admin_notification_filter_no_access_title">Falta l\'accés a les notificacions</string>
+    <string name="admin_notification_filter_no_access_desc">El filtre no pot treure res fins que CalmaPhone tingui permís per llegir les notificacions. Concedeix l\'accés als ajustos d\'Android.</string>
+    <string name="admin_notification_filter_no_access_button">Concedeix l\'accés</string>
+    <string name="admin_notification_filter_whatsapp_note">WhatsApp sempre pot avisar mentre Calma WA estigui activat, per això no apareix en aquesta llista.</string>
+    <string name="cd_notification_bell">Campana de notificació</string>
+    <string name="cd_error">Error</string>
+    <string name="cd_app_logo">Logotip de CalmaPhone</string>
+    <string name="cd_photo">Foto</string>
+    <string name="cd_close">Tancar</string>
+    <string name="cd_delete">Eliminar</string>
+    <string name="cd_keypad_delete">Esborrar el dígit</string>
+    <string name="cd_keypad_call">Trucar</string>
+    <string name="cd_wifi_connected">Wi-Fi connectat</string>
+    <string name="cd_wifi_off">Wi-Fi desactivat</string>
+    <string name="cd_wifi">Wi-Fi</string>
+    <string name="cd_settings">Ajustos</string>
+    <string name="cd_clear">Esborrar</string>
+    <string name="cd_back">Enrere</string>
+    <string name="device_admin_activate_prompt">Activa CalmaPhone a Administradors del dispositiu</string>
+
+    <!-- Feature catalogue text (D-04): named from features_config.json. -->
+    <string name="cat_perm_perm_call_phone_title">Trucades Telefòniques</string>
+    <string name="cat_perm_perm_call_phone_description">Permet fer trucades directes amb un sol toc des dels contactes.</string>
+    <string name="cat_perm_perm_read_contacts_title">Llegir Contactes</string>
+    <string name="cat_perm_perm_read_contacts_description">Mostra l\'agenda amb fotos grans i noms d\'alt contrast.</string>
+    <string name="cat_perm_perm_write_contacts_title">Desar contactes</string>
+    <string name="cat_perm_perm_write_contacts_description">Permet afegir i editar contactes des de l\'agenda.</string>
+    <string name="cat_perm_perm_read_call_log_title">Historial de Trucades</string>
+    <string name="cat_perm_perm_read_call_log_description">Permet veure les trucades entrants i avisar de les trucades perdudes.</string>
+    <string name="cat_perm_perm_read_phone_state_title">Estat de la Telefonia</string>
+    <string name="cat_perm_perm_read_phone_state_description">Detecta si la línia mòbil té cobertura o si hi ha una trucada en curs.</string>
+    <string name="cat_perm_perm_answer_calls_title">Despenjar Trucades</string>
+    <string name="cat_perm_perm_answer_calls_description">Permet despenjar trucades prement el botó verd de mida gran.</string>
+    <string name="cat_perm_perm_default_dialer_title">App de Telèfon Predeterminada</string>
+    <string name="cat_perm_perm_default_dialer_description">Permet a CalmaPhone substituir la pantalla nativa de trucades per la seva pròpia pantalla simplificada.</string>
+    <string name="cat_perm_perm_call_screening_title">Filtre de trucades (anti-spam)</string>
+    <string name="cat_perm_perm_call_screening_description">Filtra i bloqueja trucades no desitjades abans de sonar sense canviar l\'app de telèfon predeterminada.</string>
+    <string name="cat_perm_perm_dnd_access_title">Accés a No molestis (DND)</string>
+    <string name="cat_perm_perm_dnd_access_description">Permet restaurar el volum i els timbres si el telèfon se silencia per error.</string>
+    <string name="cat_perm_perm_system_overlay_title">Mostrar Sobre Altres Aplicacions</string>
+    <string name="cat_perm_perm_system_overlay_description">Mostra avisos urgents a pantalla completa i dificulta obrir la cortina de notificacions des de dins de l\'app.</string>
+    <string name="cat_perm_perm_camera_title">Càmera</string>
+    <string name="cat_perm_perm_camera_description">Permet fer fotos. Quan es demani, tria \'Mentre s\'utilitza l\'aplicació\' (evita \'Només aquesta vegada\').</string>
+    <string name="cat_perm_perm_record_audio_title">Micròfon</string>
+    <string name="cat_perm_perm_record_audio_description">Permet gravar missatges de veu per a WhatsApp. Quan es demani, tria \'Mentre s\'utilitza l\'aplicació\' (evita \'Només aquesta vegada\').</string>
+    <string name="cat_perm_perm_sms_receive_title">Rebre SMS</string>
+    <string name="cat_perm_perm_sms_receive_description">Mostra els missatges SMS entrants amb avisos gegants i immediats.</string>
+    <string name="cat_perm_perm_sms_read_title">Llegir SMS</string>
+    <string name="cat_perm_perm_sms_read_description">Permet obrir la safata de missatges.</string>
+    <string name="cat_perm_perm_post_notifications_title">Notificacions</string>
+    <string name="cat_perm_perm_post_notifications_description">Imprescindible perquè la pantalla de trucada aparegui amb el mòbil bloquejat o a la butxaca.</string>
+    <string name="cat_perm_perm_full_screen_intent_title">Avisos a Pantalla Completa</string>
+    <string name="cat_perm_perm_full_screen_intent_description">Permet que la trucada entrant ocupi tota la pantalla i encengui el mòbil.</string>
+    <string name="cat_perm_perm_write_storage_title">Desar Fotos</string>
+    <string name="cat_perm_perm_write_storage_description">A Android 9 o anterior, sense aquest permís la càmera dispara però no desa la foto.</string>
+    <string name="cat_perm_perm_media_images_title">Accés a les Fotos</string>
+    <string name="cat_perm_perm_media_images_description">Accés a les fotos del telèfon. Quan es demani, selecciona \'Permetre-ho tot\' / \'Allow all\' (no una selecció parcial).</string>
+    <string name="cat_perm_perm_device_admin_title">Administrador del Dispositiu</string>
+    <string name="cat_perm_perm_device_admin_description">Permet apagar la pantalla per programari i establir polítiques de bloqueig.</string>
+    <string name="cat_perm_perm_oem_autostart_title">Inici Automàtic (Fabricant)</string>
+    <string name="cat_perm_perm_oem_autostart_description">Evita que la capa del fabricant aturi CalmaPhone en segon pla.</string>
+    <string name="cat_perm_perm_notification_listener_title">Accés a les Notificacions (Calma WA)</string>
+    <string name="cat_perm_perm_notification_listener_description">Permet detectar trucades actives de WhatsApp per penjar-les automàticament i comptar els missatges no llegits.</string>
+    <string name="cat_perm_perm_battery_optimization_title">Optimització de la Bateria</string>
+    <string name="cat_perm_perm_battery_optimization_description">Permet que l\'aplicació funcioni de manera contínua sense que el gestor d\'energia l\'aturi.</string>
+    <string name="cat_perm_perm_xiaomi_background_start_title">Finestres Emergents en Segon Pla</string>
+    <string name="cat_perm_perm_xiaomi_background_start_description">Sense aquest permís de Xiaomi, la pantalla de trucada entrant no pot aparèixer i el mòbil sona amb la pantalla en negre.</string>
+    <string name="cat_perm_perm_xiaomi_lockscreen_title">Mostrar a la Pantalla de Bloqueig</string>
+    <string name="cat_perm_perm_xiaomi_lockscreen_description">Permet mostrar la pantalla de bloqueig d\'alt contrast en encendre el telèfon.</string>
+    <string name="cat_feat_feature_sound_control_title">Control del So</string>
+    <string name="cat_feat_feature_sound_control_description">Impedeix silenciar el telèfon per error i manté el timbre audible.</string>
+    <string name="cat_feat_feature_custom_phone_title">App de Telèfon</string>
+    <string name="cat_feat_feature_custom_phone_description">Agenda de contactes amb fotos i teclat numèric per a trucades.</string>
+    <string name="cat_feat_feature_incall_dialer_title">Pantalla de Trucades (InCall)</string>
+    <string name="cat_feat_feature_incall_dialer_description">Gestor visual per despenjar, parlar i penjar les trucades entrants.</string>
+    <string name="cat_feat_feature_custom_sms_title">App de Missatges SMS</string>
+    <string name="cat_feat_feature_custom_sms_description">Missatges amb text gran.</string>
+    <string name="cat_feat_feature_custom_camera_title">Càmera de Fotos</string>
+    <string name="cat_feat_feature_custom_camera_description">Visor nítid i botó de captura simplificat.</string>
+    <string name="cat_feat_feature_custom_gallery_title">Fotos</string>
+    <string name="cat_feat_feature_custom_gallery_description">Àlbum amb fotos grans i visor simplificat a pantalla completa.</string>
+    <string name="cat_feat_feature_custom_contacts_title">Contactes</string>
+    <string name="cat_feat_feature_custom_contacts_description">Agenda de contactes amb fitxa ampliada, trucada directa i opcions de WhatsApp unificades.</string>
+    <string name="cat_feat_feature_user_identity_title">Identitat de l\'Usuari (Calma ID)</string>
+    <string name="cat_feat_feature_user_identity_description">Mostra les dades de l\'usuari: nom, adreça de casa i telèfons de contacte en cas de pèrdua.</string>
+    <string name="cat_feat_feature_calma_map_title">Calma Mapa</string>
+    <string name="cat_feat_feature_calma_map_description">App simplificada amb els botons \'On soc\' i \'Com anar a casa\' fent servir l\'adreça configurada.</string>
+    <string name="cat_feat_feature_pinned_mode_title">Mode Pantalla Fixada</string>
+    <string name="cat_feat_feature_pinned_mode_description">Confinament a l\'aplicació sense possibilitat de sortir.</string>
+    <string name="cat_feat_feature_calma_wa_title">Calma WA</string>
+    <string name="cat_feat_feature_calma_wa_description">WhatsApp simplificat amb contactes, videotrucades, àudios i penjada automàtica.</string>
+    <string name="cat_feat_feature_lock_screen_title">Pantalla de Bloqueig</string>
+    <string name="cat_feat_feature_lock_screen_description">Cadenat Calma amb l\'hora, la data, la bateria i els avisos, en lloc del bloqueig d\'Android. Desactiva\'l per fer servir el bloqueig propi d\'Android (PIN, patró o empremta).</string>
+
+    <!-- D-04: extracted from the senior-facing screens. -->
+    <plurals name="feed_unread_messages">
+        <item quantity="one">1 missatge nou</item>
+        <item quantity="many">%1$d missatges nous</item>
+        <item quantity="other">%1$d missatges nous</item>
+    </plurals>
+    <plurals name="feed_unread_whatsapp">
+        <item quantity="one">1 missatge de WhatsApp</item>
+        <item quantity="many">%1$d missatges de WhatsApp</item>
+        <item quantity="other">%1$d missatges de WhatsApp</item>
+    </plurals>
+    <plurals name="feed_missed_calls">
+        <item quantity="one">1 trucada perduda</item>
+        <item quantity="many">%1$d trucades perdudes</item>
+        <item quantity="other">%1$d trucades perdudes</item>
+    </plurals>
+    <string name="cd_sound_silenced">So silenciat</string>
+    <string name="cd_silence_sound">Silenciar el so</string>
+    <string name="error_opening_app">Error en obrir %1$s</string>
+    <string name="error_starting_sos">No s\'ha pogut iniciar la trucada SOS</string>
+    <string name="relationship_child">Fill/a</string>
+    <string name="relationship_caregiver">Cuidador/a</string>
+    <string name="relationship_partner">Parella</string>
+    <string name="relationship_family">Familiar</string>
+    <string name="relationship_doctor">Metge</string>
+    <string name="relationship_neighbour">Veí/veïna</string>
+    <string name="sensor_test_device_owner_only">El sensor de despertar només està disponible en mode Device Owner. En mode estàndard els sensors romanen apagats.</string>
+    <string name="photo_capture_failed">No s\'ha pogut desar la foto. Comprova l\'espai d\'emmagatzematge i torna-ho a provar.</string>
+    <string name="feed_wa_call_title">Trucada de WhatsApp en curs</string>
+    <string name="feed_wa_call_confirm_title">Vols penjar la trucada de WhatsApp?</string>
+    <string name="feed_wa_call_confirm_message">La trucada acabarà per a tu i per a l\'altra persona.</string>
+    <string name="feed_wa_call_subtitle">Toca per acabar la trucada</string>
+    <string name="feed_battery_low_title">Bateria baixa (%1$d%%)</string>
+    <string name="feed_battery_low_subtitle">Connecta el carregador al telèfon</string>
+    <string name="battery_percentage">%1$d%%</string>
+    <string name="contacts_available_count">%1$d contactes disponibles</string>
+    <string name="contacts_add_action">AFEGIR</string>
+    <string name="contacts_call_phone_action">TRUCAR PER TELÈFON</string>
+    <string name="contacts_whatsapp_video_action">VIDEOTRUCADA DE WHATSAPP</string>
+    <string name="contacts_whatsapp_message_action">MISSATGE DE WHATSAPP</string>
+    <string name="contact_mark_favourite">Marcar com a Preferit</string>
+    <string name="identity_subtitle">Dades de contacte i d\'emergència</string>
+    <string name="identity_my_name_label">EM DIC</string>
+    <string name="identity_my_address_label">LA MEVA ADREÇA / CASA</string>
+    <string name="identity_call_in_need_label">SI CAL, TRUCAR A:</string>
+    <string name="identity_no_contacts">Encara no hi ha telèfons de contacte.\nDemana a la teva família que els afegeixi.</string>
+    <string name="identity_config_explanation">Aquestes dades es mostraran a la fitxa d\'usuari i es faran servir a Calma Mapa per a ‘Com anar a casa’. Es desen encara que l\'app estigui desactivada.</string>
+    <string name="map_subtitle">Ubicació i navegació guiada</string>
+    <string name="map_where_am_i">ON SOC?</string>
+    <string name="map_where_am_i_subtitle">Veure la meva posició al mapa</string>
+    <string name="map_how_to_get_home">COM ANAR A CASA</string>
+    <string name="map_how_to_get_home_subtitle">Guiar-me fins a casa</string>
+    <string name="map_address_not_set">Adreça no configurada</string>
+    <string name="map_address_not_set_explanation">Per poder-te guiar a casa, la teva família ha d\'afegir la teva adreça als ajustos de CalmaPhone. Demana\'ls ajuda.</string>
+    <string name="map_config_destination_header">Destinació configurada per a ‘Com anar a casa’:</string>
+    <string name="map_config_no_home_address">Encara no hi ha cap adreça. Escriu-la al camp de l\'adreça de casa de dalt i desa.</string>
+    <string name="calmawa_config_videocalls_title">Videotrucades de WhatsApp</string>
+    <string name="calmawa_config_videocalls_desc">Mostra el botó de videotrucada directa (activat per defecte)</string>
+    <string name="calmawa_config_audiocalls_title">Trucades de veu de WhatsApp</string>
+    <string name="calmawa_config_audiocalls_desc">Mostra el botó de trucada de veu (desactivat per defecte)</string>
+    <string name="calmawa_config_autohangup_header">Gestió i penjada automàtica:</string>
+    <string name="calmawa_config_autohangup_explanation">Si una trucada de WhatsApp continua oberta quan l\'usuari torna a CalmaPhone, es penja al cap de dos segons perquè no quedi oberta per error. Una trucada que encara sona no es toca mai.</string>
+    <string name="record_audio_tap_to_start">Toca per començar a gravar el missatge de veu</string>
+    <string name="keypad_call_action">TRUCAR</string>
+
+    <!-- D-04: extracted from the per-app configuration dialogs. -->
+    <string name="common_close">TANCAR</string>
+    <string name="common_cancel_action">CANCEL·LAR</string>
+    <string name="common_save">DESAR</string>
+    <string name="common_add">AFEGIR</string>
+    <string name="common_understood">ENTESOS</string>
+    <string name="common_ok">OK</string>
+    <string name="field_phone">Telèfon</string>
+    <string name="phone_config_favourites_only">Mostrar només els preferits</string>
+    <string name="phone_config_favourites_only_desc">Mostra únicament els contactes amb estrella a la llista ràpida.</string>
+    <string name="phone_config_keypad">Marcar amb el teclat numèric</string>
+    <string name="phone_config_keypad_desc">Mostra el teclat numèric per escriure qualsevol número.</string>
+    <string name="identity_config_full_name">Nom complet de l\'usuari</string>
+    <string name="identity_config_home_address">Adreça de casa (Carrer, Número, Ciutat)</string>
+    <string name="identity_config_new_contact_title">Nou Contacte d\'Emergència</string>
+    <string name="identity_config_contact_name_hint">Nom (p. ex. Carme)</string>
+    <string name="identity_config_relationship_hint">Relació (p. ex. Filla, Veí)</string>
+    <string name="identity_view_home_on_map">VEURE CASA AL MAPA</string>
+<!-- Extracted from the Compose layer (hardcoded-string audit) -->
+    <string name="map_no_maps_app">No s\'ha trobat cap aplicació de mapes</string>
+    <string name="map_navigation_failed">No s\'ha pogut iniciar la navegació</string>
+    <string name="apps_external_title">Aplicacions Externes</string>
+    <string name="apps_favourite_hint">Afegeix un botó directe a l\'Inici. Capacitat: %1$s.</string>
+    <string name="apps_selection_summary">Seleccionades: %1$s    ·    A l\'Inici: %2$s de %3$s</string>
+    <string name="apps_loading_installed">Carregant les aplicacions instal·lades...</string>
+    <string name="contacts_device_book_title">Gestió de l\'Agenda del Dispositiu</string>
+    <string name="contacts_open_book_failed">No s\'ha pogut obrir l\'agenda de contactes</string>
+    <string name="contacts_manage_action">GESTIONAR ELS CONTACTES</string>
+    <string name="contacts_add_emergency_action">AFEGIR UN CONTACTE D\'EMERGÈNCIA</string>
+    <string name="contacts_emergency_header">CONTACTES D\'EMERGÈNCIA (%1$s)</string>
+    <string name="contacts_emergency_explainer">El botó SOS truca al primer contacte d\'aquesta llista. La llista també apareix a l\'app \'Les meves dades\', a la secció \'Si cal, trucar a:\', amb el número complet per a una ajuda ràpida.</string>
+    <string name="contacts_emergency_empty">No hi ha contactes d\'emergència configurats. Toca \'Afegir un contacte d\'emergència\' per triar-ne un de l\'agenda.</string>
+    <string name="contacts_deleted">Contacte eliminat</string>
+    <string name="contacts_pick_from_book_title">Seleccionar de l\'Agenda</string>
+    <string name="contacts_search_hint">Cerca un nom o telèfon...</string>
+    <string name="contacts_add_to_emergency_title">Afegir a Emergències</string>
+    <string name="contacts_contact_label">Contacte: %1$s</string>
+    <string name="contacts_phone_label">Telèfon: %1$s</string>
+    <string name="contacts_relationship_label">Parentiu o relació (opcional):</string>
+    <string name="contacts_relationship_hint">P. ex. Fill, Cuidador...</string>
+    <string name="contacts_emergency_added">Contacte d\'emergència afegit: %1$s</string>
+    <string name="emergency_submenu_title">Emergència</string>
+    <string name="emergency_sos_toggle_title">Botó SOS</string>
+    <string name="emergency_sos_toggle_desc">Mostra el botó SOS a la pantalla d\'inici. Si es manté premut dos segons, truca al primer contacte d\'emergència.</string>
+    <string name="emergency_sos_calls">Truca a %1$s</string>
+    <string name="emergency_sos_needs_contact">Cal un contacte d\'emergència. Afegeix-ne un més avall.</string>
+    <string name="emergency_contact_sos_badge">EL SOS TRUCA A AQUEST</string>
+    <string name="emergency_add_manually">AFEGIR A MÀ</string>
+    <string name="emergency_identity_saved">Dades desades</string>
+    <string name="display_auto_brightness_title">Brillantor automàtica</string>
+    <string name="display_brightness_level_value">Nivell: %1$s %%</string>
+    <string name="display_dark_theme_title">Tema Fosc</string>
+    <string name="phone_submenu_title">Telèfon i contactes</string>
+    <string name="messaging_submenu_title">Missatges i WhatsApp</string>
+    <string name="camera_photos_submenu_title">Càmera i fotos</string>
+    <string name="integrated_phone_title">App de Telèfon</string>
+    <string name="integrated_phone_desc">Agenda de contactes amb fotos, teclat de marcatge ràpid i historial.</string>
+    <string name="integrated_incall_title">Pantalla de Trucades (InCall)</string>
+    <string name="integrated_incall_desc">Pantalla de trucada en curs amb botons gegants, mans lliures automàtic i filtre de trucades.</string>
+    <string name="integrated_sms_title">App de Missatges SMS</string>
+    <string name="integrated_sms_desc">Missatges amb tipografia gran i resposta ràpida.</string>
+    <string name="integrated_camera_title">Càmera de Fotos</string>
+    <string name="integrated_camera_desc">Visor nítid a pantalla completa i botó simplificat per fer fotos.</string>
+    <string name="integrated_gallery_title">Galeria de Fotos</string>
+    <string name="integrated_gallery_desc">App de fotos independent al menú d\'inici. Si es desactiva, la galeria es mostra integrada a la càmera.</string>
+    <string name="integrated_contacts_title">App de Contactes</string>
+    <string name="integrated_contacts_desc">Llista de contactes per a persones grans amb accés directe a trucades telefòniques i opcions de WhatsApp a pantalla completa.</string>
+    <string name="integrated_calmawa_title">Calma WA (WhatsApp)</string>
+    <string name="integrated_calmawa_desc">WhatsApp simplificat amb contactes grans, videotrucades directes, àudios i penjada automàtica.</string>
+    <string name="integrated_identity_title">Identitat de l\'Usuari (Calma ID)</string>
+    <string name="integrated_identity_desc">Mostra el nom, el domicili i els telèfons d\'emergència dels familiars. Les seves dades també es fan servir per a la navegació de Calma Mapa.</string>
+    <string name="integrated_map_title">Calma Mapa</string>
+    <string name="integrated_map_desc">App d\'assistència amb dos botons: \'On soc?\' i \'Com anar a casa\' (guiatge fins al domicili registrat).</string>
+    <string name="security_current_or_master_pin">PIN Actual o Mestre</string>
+    <string name="security_new_pin_field">PIN nou (de 4 a 6 dígits)</string>
+    <string name="security_factory_reset_dialog_title">Restablir de Fàbrica</string>
+    <string name="security_pin_incorrect">PIN incorrecte</string>
+    <string name="security_device_owner_cleared">Mode Device Owner desactivat</string>
+    <string name="security_open_settings_failed">No s\'han pogut obrir els Ajustos de Seguretat</string>
+    <string name="security_manage_android_lock">GESTIONAR EL BLOQUEIG D\'ANDROID</string>
+    <string name="sensors_battery_title">Optimització de la Bateria (Device Owner)</string>
+    <string name="sensors_battery_desc">Els sensors de despertar amb gestos en repòs romanen apagats per defecte per maximitzar l\'autonomia de la bateria, i es reserven per a instal·lacions en mode Administrador del Dispositiu (Device Owner).</string>
+    <string name="sensors_test_action">PROVAR ELS SENSORS DE MANERA INTERACTIVA</string>
+    <string name="sound_volume_control_title">Controlar el Volum del Mòbil</string>
+    <string name="sound_volume_control_desc">Força i bloqueja els nivells de volum configurats per impedir silenciar el telèfon per error (requereix Accés a No molestis).</string>
+    <string name="sound_temp_silence_card_title">Botó de Silenci Temporal</string>
+    <string name="sound_restore_now_action">RESTAURAR EL SO ARA</string>
+    <string name="sound_ringtones_title">Melodies i Vibració</string>
+    <string name="sound_change_action">CANVIAR</string>
+    <string name="sound_calls_handsfree_title">Gestió de Trucades i Mans Lliures</string>
+    <string name="sound_calls_handsfree_desc">Funciona amb la pantalla de trucades pròpia o amb el marcador natiu del fabricant.</string>
+    <string name="sound_auto_handsfree_title">Mans Lliures Automàtic</string>
+    <string name="sound_select_action">SELECCIONAR</string>
+    <string name="updates_installed_version">Versió instal·lada: v%1$s (codi %2$s)</string>
+    <string name="permissions_management_title">Gestió de Permisos</string>
+    <string name="permissions_device_owner_active">Mode Administrador Actiu</string>
+    <string name="permissions_device_owner_desc">Els permisos del sistema es concedeixen automàticament mitjançant les polítiques d\'administració del dispositiu.</string>
+    <string name="sensortest_distance">Distància: %1$s cm (Màx: %2$s cm)</string>
+    <string name="sensortest_accelerometer">Acceleròmetre (Força G)</string>
+    <string name="sensortest_accel_x">X (Lateral): %1$s</string>
+    <string name="sensortest_accel_y">Y (Vertical): %1$s</string>
+    <string name="sensortest_accel_z">Z (Profunditat): %1$s</string>
+    <string name="sensortest_accel_magnitude">Magnitud: %1$s m/s²</string>
+    <string name="sensortest_wave_min">Gest mín: %1$s ms</string>
+    <string name="sensortest_wave_max">Gest màx: %1$s ms</string>
+    <string name="sensortest_lift_y_min">Inclinació vertical mín (Y): %1$s m/s²</string>
+    <string name="sensortest_motion_sensitivity">Sensibilitat al moviment: %1$s</string>
+    <string name="sensortest_cooldown">Temps d\'espera: %1$s ms</string>
+    <string name="sensortest_near">A PROP</string>
+    <string name="sensortest_far">LLUNY</string>
+    <string name="sensortest_last_wave">Últim gest: %1$d ms</string>
+    <string name="sensortest_last_wave_none">Cap</string>
+    <string name="sensortest_orient_vertical">Vertical</string>
+    <string name="sensortest_orient_flat">Pla sobre la taula</string>
+    <string name="sensortest_orient_face_down">De cara avall</string>
+    <string name="sensortest_orient_in_hand">A la mà / inclinat</string>
+    <string name="sensortest_light_darkness">Foscor</string>
+    <string name="sensortest_light_indoor">Llum interior</string>
+    <string name="sensortest_light_bright">Llum intensa</string>
+    <string name="activation_activate_title">Activar %1$s</string>
+    <string name="activation_pinning_conflict">Conflicte: el Mode Fixat només es pot activar si no hi ha aplicacions externes actives a l\'escriptori. Desactiva primer les apps externes.</string>
+    <string name="activation_permissions_intro">Perquè aquesta funció pugui operar, Android exigeix concedir els permisos següents:</string>
+    <string name="permreq_title">Permisos necessaris per a %1$s</string>
+    <string name="permreq_intro">Aquesta funció requereix que activis els accessos del sistema següents:</string>
+    <string name="permreq_none_matching">No hi ha permisos pendents amb aquest criteri</string>
+    <string name="permreq_tap_to_grant_hint">Toca per concedir</string>
+    <string name="gated_permissions_missing_title">Permisos no concedits</string>
+    <string name="gated_permissions_missing_desc">Aquesta aplicació requereix permisos del sistema que no estan concedits o que s\'han revocat.</string>
+    <string name="gated_request_permissions_action">SOL·LICITAR PERMISOS</string>
+    <string name="gated_disable_action">DESHABILITAR</string>
+    <string name="gated_disable_confirm_title">Vols deshabilitar %1$s?</string>
+    <string name="gated_disable_confirm_phone">El botó Telèfon desapareix de la pantalla d\'inici de la persona gran. Les trucades entrants continuen sonant.</string>
+    <string name="gated_disable_confirm_incall">Calma deixa de vigilar que les trucades s\'obrin a la seva pantalla gran. Si el mòbil passa les trucades a una altra app, la persona gran veurà la pantalla normal, de botons petits, i la pantalla d\'inici ja no n\'avisarà.</string>
+    <string name="oem_setting_title">Ajust de %1$s</string>
+    <string name="oem_autostart_title">Permís d\'inici i segon pla</string>
+    <string name="oem_autostart_desc">Per evitar que el telèfon tanqui el launcher o les trucades d\'emergència en bloquejar la pantalla, segueix aquests passos a la pantalla següent:</string>
+    <string name="oem_open_system_settings">OBRIR ELS AJUSTOS DEL SISTEMA</string>
+    <string name="oem_do_it_later">FER-HO MÉS TARD</string>
+    <string name="oem_confirm_title">Has pogut activar el permís?</string>
+    <string name="oem_confirm_desc">Confirma si has activat l\'interruptor d\'inici automàtic als ajustos de %1$s.</string>
+    <string name="oem_confirm_yes">SÍ, ESTÀ ACTIVAT</string>
+    <string name="oem_retry">TORNAR-HO A PROVAR</string>
+    <string name="oem_cancel_for_now">CANCEL·LAR DE MOMENT</string>
+    <string name="activation_unavailable_external_apps">No disponible: hi ha aplicacions externes activades a l\'escriptori. Desactiva-les per fer servir aquest mode.</string>
+    <string name="activation_required_permissions">Permisos Necessaris per Activar:</string>
+    <string name="activation_enabled_tap_to_disable">FUNCIÓ ACTIVADA (TOCA PER APAGAR)</string>
+    <string name="activation_grant_all">CONCEDIR TOTS ELS PERMISOS</string>
+    <string name="activation_all_granted">Tots els permisos concedits</string>
+    <string name="activation_required_permissions_title">Permisos Necessaris</string>
+    <string name="activation_pending_count">%1$s PENDENT(S)</string>
+    <string name="activation_all_granted_badge">TOTS CONCEDITS</string>
+    <string name="activation_success_title">Funció activada</string>
+    <string name="activation_success_desc">Ja pots fer servir %1$s.</string>
+    <string name="time_just_now">Ara</string>
+    <string name="activation_pinning_blocked_by_apps">Hi ha aplicacions externes activades a l\'escriptori. Desactiva-les als ajustos per poder activar el Mode Pantalla Fixada.</string>
+    <string name="activation_permission_denied_hint">Permís rebutjat al sistema. Toca \'Ajustos\' per habilitar-lo.</string>
+    <string name="activation_permission_choice_hint">Tria: \'Mentre s\'utilitza l\'aplicació\' o \'Permetre-ho tot\' (Allow all)</string>
+    <string name="activation_granted_badge">CONCEDIT</string>
+    <string name="activation_partial_camera_access">S\'ha concedit un accés parcial. Per activar la Càmera has de tocar \'CONCEDIR\' i seleccionar \'Permetre-ho tot\' (Allow all).</string>
+    <string name="wizard_home_step_title">Pas Principal: Pantalla d\'Inici</string>
+    <string name="wizard_home_step_desc">Imprescindible perquè el botó d\'Inici sempre torni a aquest escriptori.</string>
+    <string name="wizard_set_as_default">ESTABLIR COM A PRINCIPAL</string>
+    <string name="wizard_continue_to_home">CONTINUAR A L\'INICI</string>
+    <string name="wizard_set_now">ESTABLIR ARA</string>
+    <string name="requirement_core_permissions">Permisos bàsics del telèfon</string>
+    <string name="requirement_default_dialer">Aplicació de telèfon per defecte</string>
+    <string name="requirement_default_home">Pantalla d\'inici per defecte</string>
+    <string name="requirement_dnd_access">Accés a No Molestar</string>
+    <string name="requirement_overlay">Mostrar a sobre d\'altres aplicacions</string>
+    <string name="requirement_device_admin">Administrador del dispositiu</string>
+    <string name="wizard_pending_requirements_desc">Configuració pendent: %1$s</string>
+
+    <!-- Strings from audit refactor-handoff -->
+    <string name="identity_no_name_set">Sense nom configurat</string>
+    <string name="identity_no_address_set">Adreça no configurada</string>
+    <string name="identity_default_relationship">Familiar</string>
+    <string name="identity_error_fill_name_and_phone">Omple el nom i el telèfon</string>
+    <string name="wizard_apps_subtitle">Configura de manera modular les aplicacions que farem servir.</string>
+    <string name="action_grant">CONCEDIR</string>
+    <string name="action_granted">CONCEDIT</string>
+    <string name="wizard_feature_active">ACTIVA</string>
+    <string name="wizard_feature_blocked">BLOQUEJADA</string>
+    <string name="wizard_feature_missing_perms">FALTEN PERMISOS</string>
+    <string name="wizard_feature_inactive">INACTIVA</string>
+    <string name="wizard_review_and_grant">REVISAR I CONCEDIR PERMISOS</string>
+    <string name="wizard_activate_feature">ACTIVAR LA FUNCIÓ</string>
+    <string name="settings">Ajustos</string>
+    <string name="settings_contacts_mgmt_desc">Per afegir contactes, editar noms, fotos o números i gestionar els preferits del sistema, accedeix a l\'aplicació de contactes nativa del telèfon.</string>
+    <string name="settings_contacts_not_found">No s\'ha trobat cap contacte a l\'agenda</string>
+    <string name="settings_contacts_no_results">Cap resultat per a la cerca</string>
+    <string name="settings_display_dark_theme_active">Actiu: fons negre i lletres blanques</string>
+    <string name="settings_display_light_theme_active">Actiu: fons clar i lletres negres</string>
+    <string name="settings_display_24h_active">Actiu: 14:30 (24h)</string>
+    <string name="settings_display_12h_active">Actiu: 2:30 PM (12h)</string>
+    <string name="settings_sound_temp_silence_degraded">Falta el permís de No molestis. Toca per concedir-lo.</string>
+    <string name="settings_sound_temp_silence_on">Activat a la pantalla d\'Inici</string>
+    <string name="settings_sound_temp_silence_off">Desactivat (requereix No molestis)</string>
+    <string name="settings_updates_installing_silent">Instal·lant l\'actualització silenciosa...</string>
+    <string name="settings_updates_downloading_apk">Baixant el paquet APK...</string>
+    <string name="settings_feature_perms_missing">Falten permisos. Toca per concedir-los</string>
+    <string name="settings_feature_active">Activat</string>
+    <string name="settings_feature_disabled_needs_perms">Desactivat (requereix permisos)</string>
+    <string name="settings_feature_disabled_perms_ready">Desactivat (permisos a punt)</string>
+    <string name="settings_default_ringtone">Predeterminat</string>
+    <string name="security_open_play">OBRIR GOOGLE PLAY</string>
+    <string name="security_uninstall">DESINSTAL·LAR</string>
+    <string name="permissions_attention_title">Requereixen Atenció (Sense Permisos)</string>
+    <string name="permissions_attention_desc">Aquestes funcions estan activades però no poden operar perquè els falten permisos del sistema. Toca cadascuna per concedir-los o desactivar-la.</string>
+    <string name="permissions_active_features_title">Funcionalitats Actives</string>
+    <string name="permissions_disabled_features_title">Funcionalitats Desactivades</string>
+    <string name="permissions_all_ok_title">Tots els Permisos al Dia</string>
+    <string name="permissions_all_ok_desc">Totes les funcionalitats actives tenen els permisos necessaris per operar.</string>
+    <string name="permissions_screen_desc">Llista de funcionalitats del sistema que requereixen permisos. Les funcions activades sense permisos no poden operar fins que es concedeixin.</string>
+    <string name="permissions_feature_working_normally">Funciona amb normalitat</string>
+    <string name="permissions_feature_disabled">Funció desactivada</string>
+    <string name="permissions_tap_to_grant">Concedir</string>
+
+    <!-- Setup Wizard Presets -->
+    <string name="preset_selection_title">Configuració Inicial</string>
+    <string name="preset_selection_desc">Tria un perfil predefinit per començar ràpidament. Podràs canviar qualsevol ajust més endavant.</string>
+    <string name="preset_simple_title">Mòbil Senzill</string>
+    <string name="preset_simple_subtitle">Només trucades i màxima protecció</string>
+    <string name="preset_simple_desc">Només trucades, contactes i mode de pantalla fixada, amb la protecció del so activada. Sense aplicacions externes. El filtre de notificacions queda desactivat fins que un cuidador l\'activi.</string>
+    <string name="preset_simple_tag_calls">Només trucades</string>
+    <string name="preset_simple_tag_contacts">Contactes</string>
+    <string name="preset_simple_tag_pinned">Mode Fixat</string>
+    <string name="preset_simple_tag_no_ext">Sense apps externes</string>
+    <string name="preset_simple_tag_sound_safe">So protegit</string>
+
+    <string name="preset_medium_title">Mòbil Mitjà</string>
+    <string name="preset_medium_subtitle">Trucades, fotos, WhatsApp i mapes</string>
+    <string name="preset_medium_desc">Equilibri ideal: trucades, fotos (càmera i galeria), WhatsApp, mapes i aplicacions externes permeses.</string>
+    <string name="preset_medium_tag_calls">Trucades</string>
+    <string name="preset_medium_tag_photos">Fotos i Galeria</string>
+    <string name="preset_medium_tag_wa">WhatsApp</string>
+    <string name="preset_medium_tag_maps">Mapes</string>
+    <string name="preset_medium_tag_ext">Apps externes</string>
+
+    <string name="preset_custom_title">Personalitzat</string>
+    <string name="preset_custom_subtitle">Configuració a mida</string>
+    <string name="preset_custom_desc">Permet triar manualment qualsevol aplicació, permís i funció segons les teves necessitats exactes.</string>
+    <string name="preset_custom_tag_all">Control total</string>
+    <string name="preset_custom_tag_manual">Manual</string>
+
+    <string name="scroll_more_below">Llisca per veure\'n més</string>
+
+    <!-- Premium, prova i activació (M-06) -->
+    <string name="home_tile_premium_locked">%1$s: funció premium no activada</string>
+
+    <string name="premium_notice_title">Funcions Premium</string>
+    <string name="premium_notice_body">CalmaPhone inclou funcions Premium, com Calma WA (WhatsApp simplificat). Són gratuïtes durant %1$d dies després de la configuració. Després continuen funcionant de manera més senzilla fins que s\'activi Premium.</string>
+    <string name="premium_notice_how">Premium es pot activar en qualsevol moment des dels ajustos del cuidador.</string>
+    <string name="premium_notice_continue">Continuar</string>
+
+    <string name="admin_submenu_premium">Premium</string>
+    <string name="premium_status_checking">Comprovant…</string>
+    <string name="premium_status_trial_not_started">La prova encara no ha començat</string>
+    <string name="premium_status_trial">Prova: queden %1$d dies</string>
+    <string name="premium_status_expired">Prova acabada: funcions premium limitades</string>
+
+    <!-- Expiry warnings and notice (MZ-03, T-190) -->
+    <string name="trial_warning_channel_name">Alertes de prova i subscripció</string>
+    <string name="trial_warning_channel_desc">Avisos al cuidador quan el període de prova o la subscripció estan a punt de vèncer</string>
+    <string name="trial_warning_title">Fi del període de prova</string>
+    <string name="trial_warning_desc_30">El període de prova finalitza en %1$d dies. Les funcions premium passaran a mode bàsic si no s\'activa una subscripció.</string>
+    <string name="trial_warning_desc_7">Urgent: Queden només %1$d dies del període de prova gratuït.</string>
+    <string name="trial_warning_desc_1">Últim dia de prova gratuïta! Demà les funcions premium passaran a mode bàsic.</string>
+    <string name="trial_warning_desc_expired">El període de prova ha finalitzat. Les funcions premium estan limitades.</string>
+    <string name="trial_what_changes_button">Què canvia en finalitzar la prova?</string>
+    <string name="trial_what_changes_title">Què canvia en finalitzar la prova</string>
+    <string name="trial_what_changes_body">Les funcions essencials continuen sent 100%% gratuïtes per sempre: trucades, botó SOS, contactes preferits i el llançador simplificat. Les funcions avançades (com els missatges de veu simplificats de WhatsApp) passaran a obrir les aplicacions estàndard directament.</string>
+    <string name="premium_status_premium_play">Premium actiu (Google Play)</string>
+    <string name="premium_status_premium_code">Premium actiu (codi d\'activació)</string>
+    <string name="premium_status_premium_code_until">Premium actiu fins al %1$s (codi d\'activació)</string>
+    <string name="premium_includes_heading">Què inclou Premium</string>
+    <string name="premium_includes_empty">Aquesta versió no declara funcions premium.</string>
+
+    <string name="premium_buy_heading">Comprar amb Google Play</string>
+    <string name="premium_buy_desc">Fa servir el compte de Google d\'aquest mòbil. Es pot pagar amb targeta o amb saldo de targeta regal de Google Play.</string>
+    <string name="premium_buy_button">%1$s · %2$s</string>
+    <string name="premium_play_loading">Connectant amb Google Play…</string>
+    <string name="premium_play_unavailable">Google Play no està disponible en aquest mòbil: no hi ha compte de Google o no hi ha Play Store.</string>
+    <string name="premium_play_unreachable">No s\'ha pogut contactar amb Google Play. Comprova la connexió a internet i torna-ho a provar més tard.</string>
+    <string name="premium_play_no_products">Encara no hi ha res a la venda.</string>
+    <string name="premium_restore_button">Restaurar la compra</string>
+    <string name="premium_restore_done">Premium restaurat des de Google Play</string>
+    <string name="premium_restore_nothing">No s\'ha trobat cap compra Premium al compte de Google d\'aquest mòbil</string>
+    <string name="premium_other_phone_code_hint">Si aquest mòbil no pot fer servir Google Play, suport pot emetre un codi d\'activació per a l\'ID d\'aquest mòbil.</string>
+    <string name="premium_purchase_failed">No s\'ha pogut obrir la compra: %1$s</string>
+
+    <string name="premium_code_heading">Codi d\'activació</string>
+    <string name="premium_code_desc">Has rebut un codi d\'activació de suport? Introdueix-lo aquí.</string>
+    <string name="premium_device_id_label">ID d\'aquest mòbil: %1$s</string>
+    <string name="premium_device_id_copy">Copiar l\'ID</string>
+    <string name="premium_device_id_copied">ID copiat</string>
+    <string name="premium_code_hint">Enganxa aquí el codi</string>
+    <string name="premium_code_apply">Activar</string>
+    <string name="premium_code_ok">Premium activat</string>
+    <string name="premium_code_invalid">El codi no és vàlid</string>
+    <string name="premium_code_wrong_device">Aquest codi es va emetre per a un altre mòbil</string>
+    <string name="premium_code_expired">Aquest codi ha caducat</string>
+    <string name="premium_code_revoked">Aquest codi ha estat anul·lat pel suport</string>
+    <string name="premium_code_not_supported">Aquesta versió no admet codis d\'activació</string>
+    <string name="premium_code_remove">Treure el codi</string>
+
+    <string name="premium_other_phone_heading">Comprar des d\'un altre mòbil</string>
+    <string name="premium_other_phone_desc">Una compra de Google Play pertany al compte de Google que l\'ha fet: inicia sessió a Google Play en aquest mòbil amb aquest compte i prem Restaurar compra.</string>
+
+    <string name="oem_xiaomi_bg_start_step1">Obre els permisos especials de \'%1$s\' (Altres permisos).</string>
+    <string name="oem_xiaomi_bg_start_step2">Activa \'Obrir finestres noves mentre s\'executa en segon pla\' (en versions anteriors, \'Mostrar finestres emergents mentre s\'executa en segon pla\'). No és l\'entrada \'Mostrar finestres emergents\' a seques.</string>
+    <string name="oem_xiaomi_bg_start_step3">Activa també \'Mostrar a la pantalla de bloqueig\' si hi apareix.</string>
+    <string name="oem_xiaomi_bg_start_note">Sense aquest interruptor, una trucada entrant sona amb la pantalla negra i no es pot contestar.</string>
+    <string name="oem_xiaomi_lock_step1">Localitza els permisos especials de \'%1$s\'.</string>
+    <string name="oem_xiaomi_lock_step2">Activa el permís \'Mostrar a la pantalla de bloqueig\'.</string>
+    <string name="oem_xiaomi_lock_step3">Permet també \'Obrir finestres noves mentre s\'executa en segon pla\'.</string>
+    <string name="oem_xiaomi_lock_note">Permet que la pantalla de bloqueig simplificada aparegui en prémer el botó d\'encesa.</string>
+    <string name="oem_xiaomi_autostart_step1">Localitza \'%1$s\' a la llista d\'aplicacions.</string>
+    <string name="oem_xiaomi_autostart_step2">Activa l\'interruptor \'Inici automàtic\'.</string>
+    <string name="oem_xiaomi_autostart_step3">A \'Estalvi de bateria\', tria \'Sense restriccions\' si hi és.</string>
+    <string name="oem_xiaomi_autostart_note">A Xiaomi això evita que el sistema tanqui el launcher o les trucades d\'emergència en apagar la pantalla.</string>
+    <string name="oem_samsung_step1">Ves a \'Límits d\'ús en segon pla\'.</string>
+    <string name="oem_samsung_step2">Assegura\'t que \'%1$s\' NO sigui a \'Aplicacions en suspensió profunda\'.</string>
+    <string name="oem_samsung_step3">Afegeix \'%1$s\' a \'Aplicacions que mai se suspenen\'.</string>
+    <string name="oem_samsung_note">Evita que Samsung suspengui el launcher després d\'uns quants dies d\'ús.</string>
+    <string name="oem_huawei_step1">Cerca \'%1$s\' i desactiva \'Gestiona automàticament\'.</string>
+    <string name="oem_huawei_step2">Activa manualment: \'Inici automàtic\', \'Inici secundari\' i \'Executa en segon pla\'.</string>
+    <string name="oem_huawei_note">Garanteix que el timbre i les trucades entrants continuïn actius.</string>
+    <string name="oem_oppo_step1">Cerca \'%1$s\' a \'Inici automàtic\'.</string>
+    <string name="oem_oppo_step2">Activa l\'interruptor per permetre l\'inici automàtic i en segon pla.</string>
+    <string name="oem_oppo_note">Permet respondre a l\'instant en prémer el botó d\'Inici.</string>
+    <string name="oem_vivo_step1">Ves a \'Gestió de l\'inici d\'aplicacions en segon pla\'.</string>
+    <string name="oem_vivo_step2">Activa l\'interruptor per a \'%1$s\'.</string>
+    <string name="oem_vivo_note">Protegeix el servei d\'assistència per a gent gran.</string>
+    <string name="oem_generic_step1">Localitza \'%1$s\' als ajustos que s\'obriran.</string>
+    <string name="oem_generic_step2">Permet l\'execució en segon pla i l\'inici automàtic sense restriccions d\'energia.</string>
+    <string name="oem_generic_note">Garanteix que el telèfon respongui immediatament en tot moment.</string>
+    <string name="permission_missing_ask_family">Falta un permís que només la teva família pot activar. Demana\'ls ajuda.</string>
+    <string name="calma_wa_discard_title">Vols esborrar aquesta nota de veu?</string>
+    <string name="calma_wa_discard_message">Encara no s\'ha enviat. Si l\'esborres, l\'hauràs de tornar a gravar.</string>
+    <string name="calma_wa_discard_confirm">ESBORRAR</string>
+    <string name="calma_wa_discard_keep">CONSERVAR-LA</string>
+
+    <!-- Admin Last Problems / Diagnostics (T-131) -->
+    <string name="admin_last_problems_title">Diagnòstic per a suport</string>
+    <string name="admin_last_problems_desc">Últims tancaments inesperats i sortides anòmales del sistema</string>
+    <string name="admin_last_problems_none">No s\'ha registrat cap tancament inesperat ni sortida anòmala.</string>
+    <string name="admin_version_badge_open_diagnostics">Mantén premut per obrir el diagnòstic per a suport</string>
+    <string name="admin_last_problems_dialog_title">Detall del problema</string>
+    <string name="admin_last_problems_copy">Copiar detall</string>
+    <string name="admin_last_problems_copied">Detall copiat al porta-retalls</string>
+    <string name="admin_last_problems_version">Codi de versió: %1$d</string>
+    <string name="diag_reason_crash">Tancament inesperat de l\'app</string>
+    <string name="diag_reason_crash_native">Tancament inesperat (codi natiu)</string>
+    <string name="diag_reason_anr">L\'app va deixar de respondre</string>
+    <string name="diag_reason_low_memory">Tancada per Android per manca de memòria</string>
+    <string name="diag_reason_signaled">Tancada pel sistema</string>
+    <string name="diag_reason_init_failure">L\'app no va poder arrencar</string>
+    <string name="diag_reason_excessive_resources">Tancada per fer servir massa recursos</string>
+    <string name="diag_reason_dependency_died">Tancada perquè es va aturar un servei del qual depèn</string>
+    <string name="diag_reason_other">Tancada per un altre motiu</string>
+    <string name="diag_reason_unknown">Tancada (motiu %1$d)</string>
+    <string name="admin_last_problems_close">Tancar</string>
+
+    <!-- Calma WA Health and Degraded State (T-182) -->
+    <string name="calma_wa_degraded_title">Integració de WhatsApp degradada</string>
+    <string name="calma_wa_degraded_not_installed">WhatsApp no està instal·lat en aquest dispositiu. Instal·la WhatsApp per restaurar l\'experiència del gran.</string>
+    <string name="calma_wa_degraded_mimes_missing">L\'actualització de WhatsApp ha canviat la integració de trucades. Calma utilitza l\'accés directe de WhatsApp perquè mai fallin les trucades.</string>
+    <string name="calma_wa_degraded_listener_disconnected">El lector de notificacions està desconnectat. Les trucades i missatges de WhatsApp no es detecten fins que es restauri l\'accés.</string>
+    <string name="calma_wa_degraded_action_install">Instal·lar WhatsApp</string>
+    <string name="calma_wa_degraded_action_fix_listener">Reparar accés a notificacions</string>
+
+    <!-- T-165: DO policy hardening, setup incomplete warning, maintenance mode, wipe recovery -->
+    <string name="admin_alert_setup_incomplete_title">Configuració del sistema incompleta</string>
+    <string name="admin_alert_setup_incomplete_desc">L\'assistent inicial del sistema (OOBE) porta més de 10 minuts en curs. El mode quiosc està en espera per no bloquejar l\'aprovisionament.</string>
+    <string name="security_maintenance_mode_title">Mode de manteniment</string>
+    <string name="security_maintenance_mode_desc">Suspèn temporalment el confinament de quiosc per a tasques tècniques. Es reactiva automàticament al cap de 5 minuts.</string>
+    <string name="security_maintenance_mode_active">Mode manteniment actiu (es reactiva en %1$d:%2$02d)</string>
+    <string name="security_maintenance_mode_enter">ACTIVAR MODE MANTENIMENT</string>
+    <string name="security_maintenance_mode_exit">SORTIR DEL MODE MANTENIMENT</string>
+    <string name="security_wipe_failed">No s\'ha pogut restablir el dispositiu. S\'ha restaurat la restricció de restabliment.</string>
+
+    <!-- Doctor-window call filter bypass, Anti-scam shield, Selective auto-answer -->
+    <string name="call_filter_bypass_title">Espero una trucada (Metge / Repartiment)</string>
+    <string name="call_filter_bypass_desc">Permet temporalment totes les trucades durant 3 hores sense desactivar el filtre de manera permanent.</string>
+    <string name="call_filter_bypass_enable_3h">Permetre totes les trucades 3 hores</string>
+    <string name="call_filter_bypass_active_status">Totes les trucades permeses (%1$d min restants)</string>
+    <string name="call_filter_bypass_cancel">Restaurar el filtre ara</string>
+
+    <string name="anti_scam_card_title">Escut antiestafa</string>
+    <string name="anti_scam_card_desc">Protegeix contra estafes telefòniques i suplantacions bancàries.</string>
+    <string name="anti_scam_warning_toggle_title">Avís de número desconegut i bloqueig bancari</string>
+    <string name="anti_scam_warning_toggle_desc">Mostra un avís en trucades de números externs i impedeix obrir aplicacions bancàries durant una trucada.</string>
+    <string name="anti_scam_secret_word_title">Paraula clau familiar (opcional)</string>
+    <string name="anti_scam_secret_word_desc">Es mostra en trucades de números desconeguts perquè la família pugui confirmar la seva identitat.</string>
+    <string name="anti_scam_secret_word_placeholder">Ex. Gira-sols</string>
+    <string name="anti_scam_secret_word_save">Desar paraula</string>
+    <string name="anti_scam_sms_toggle_title">Filtrar enllaços sospitosos per SMS</string>
+    <string name="anti_scam_sms_toggle_desc">Silencia els avisos d\'SMS de remitents desconeguts que continguin enllaços web.</string>
+    <string name="anti_scam_guarded_apps_button">Apps extra bloquejades en trucada (%1$d)</string>
+    <string name="anti_scam_guarded_apps_dialog_title">Apps bloquejades durant trucades</string>
+    <string name="anti_scam_guarded_apps_dialog_desc">Les principals aplicacions bancàries ja estan protegides automàticament. Selecciona apps addicionals per bloquejar-les mentre hi hagi una trucada activa.</string>
+
+    <string name="call_unknown_warning_title">Número extern — no és als contactes</string>
+    <string name="call_unknown_warning_body">No donis mai dades bancàries, codis ni contrasenyes per telèfon.</string>
+    <string name="call_unknown_secret_word">Paraula clau familiar: «%1$s»</string>
+    <string name="call_auto_answer_countdown">Contacte de confiança — despenjant en altaveu en %1$d s</string>
+    <string name="call_guard_blocked_title">Protegida durant la trucada</string>
+    <string name="call_guard_blocked_body">Per seguretat, %1$s no es pot obrir mentre estàs en una trucada telefònica. Penja primer si realment la necessites.</string>
+
+    <string name="auto_answer_card_title">Autodespenjat selectiu</string>
+    <string name="auto_answer_card_desc">Sona durant 4 segons amb avís en pantalla i despenja en mans lliures només per als contactes triats.</string>
+    <string name="auto_answer_toggle_title">Activar autodespenjat selectiu</string>
+    <string name="auto_answer_toggle_desc">Útil per comprovar que tot va bé o en emergències. Desactivat per defecte.</string>
+    <string name="auto_answer_pick_contacts">Triar contactes de confiança (%1$d)</string>
+    <string name="auto_answer_dialog_title">Contactes de confiança per autodespenjar</string>
+    <string name="auto_answer_no_contacts">No s\'han trobat contactes amb número de telèfon en aquest dispositiu.</string>
+    <string name="auto_answer_none_selected">Encara no hi ha contactes de confiança seleccionats.</string>
+</resources>

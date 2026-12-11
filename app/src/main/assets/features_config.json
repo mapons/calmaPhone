@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "permissions": [
+    {
+      "id": "perm_call_phone",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.CALL_PHONE",
+      "minSdk": 23,
+      "ux": {
+        "title": "Llamadas Telefónicas",
+        "description": "Permite realizar llamadas directas con un solo toque desde los contactos.",
+        "icon": "Call",
+        "titleRes": "cat_perm_perm_call_phone_title",
+        "descriptionRes": "cat_perm_perm_call_phone_description"
+      }
+    },
+    {
+      "id": "perm_read_contacts",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.READ_CONTACTS",
+      "minSdk": 23,
+      "ux": {
+        "title": "Leer Contactos",
+        "description": "Muestra la agenda con fotos grandes y nombres de alto contraste.",
+        "icon": "Contacts",
+        "titleRes": "cat_perm_perm_read_contacts_title",
+        "descriptionRes": "cat_perm_perm_read_contacts_description"
+      }
+    },
+    {
+      "id": "perm_write_contacts",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.WRITE_CONTACTS",
+      "minSdk": 23,
+      "ux": {
+        "title": "Guardar Contactos",
+        "description": "Permite añadir y editar contactos desde la agenda.",
+        "icon": "Contacts",
+        "titleRes": "cat_perm_perm_write_contacts_title",
+        "descriptionRes": "cat_perm_perm_write_contacts_description"
+      }
+    },
+    {
+      "id": "perm_read_call_log",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.READ_CALL_LOG",
+      "minSdk": 23,
+      "ux": {
+        "title": "Historial de Llamadas",
+        "description": "Permite ver llamadas entrantes y alertar de llamadas perdidas.",
+        "icon": "History",
+        "titleRes": "cat_perm_perm_read_call_log_title",
+        "descriptionRes": "cat_perm_perm_read_call_log_description"
+      }
+    },
+    {
+      "id": "perm_read_phone_state",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.READ_PHONE_STATE",
+      "minSdk": 23,
+      "ux": {
+        "title": "Estado de Telefonía",
+        "description": "Detecta si la línea móvil tiene cobertura o si hay una llamada en curso.",
+        "icon": "PermPhoneMsg",
+        "titleRes": "cat_perm_perm_read_phone_state_title",
+        "descriptionRes": "cat_perm_perm_read_phone_state_description"
+      }
+    },
+    {
+      "id": "perm_answer_calls",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.ANSWER_PHONE_CALLS",
+      "minSdk": 26,
+      "ux": {
+        "title": "Descolgar Llamadas",
+        "description": "Permite descolgar llamadas pulsando el botón verde de gran tamaño.",
+        "icon": "PhoneInTalk",
+        "titleRes": "cat_perm_perm_answer_calls_title",
+        "descriptionRes": "cat_perm_perm_answer_calls_description"
+      }
+    },
+    {
+      "id": "perm_default_dialer",
+      "type": "ROLE",
+      "roleName": "android.app.role.DIALER",
+      "minSdk": 23,
+      "ux": {
+        "title": "App de Teléfono Predeterminada",
+        "description": "Permite a CalmaPhone sustituir la pantalla nativa de llamadas por la propia simplificada.",
+        "icon": "PhoneInTalk",
+        "titleRes": "cat_perm_perm_default_dialer_title",
+        "descriptionRes": "cat_perm_perm_default_dialer_description"
+      }
+    },
+    {
+      "id": "perm_call_screening",
+      "type": "ROLE",
+      "roleName": "android.app.role.CALL_SCREENING",
+      "minSdk": 29,
+      "ux": {
+        "title": "Filtro de llamadas (anti-spam)",
+        "description": "Filtra y bloquea llamadas no deseadas antes de sonar sin cambiar la app de teléfono predeterminada.",
+        "icon": "FilterAlt",
+        "titleRes": "cat_perm_perm_call_screening_title",
+        "descriptionRes": "cat_perm_perm_call_screening_description"
+      }
+    },
+    {
+      "id": "perm_dnd_access",
+      "type": "SPECIAL_ACCESS",
+      "specialType": "NOTIFICATION_POLICY",
+      "minSdk": 23,
+      "ux": {
+        "title": "Acceso a No Molestar (DND)",
+        "description": "Permite restaurar el volumen y timbres si el teléfono se silencia por error.",
+        "icon": "NotificationsActive",
+        "titleRes": "cat_perm_perm_dnd_access_title",
+        "descriptionRes": "cat_perm_perm_dnd_access_description"
+      }
+    },
+    {
+      "id": "perm_system_overlay",
+      "type": "SPECIAL_ACCESS",
+      "specialType": "SYSTEM_ALERT_WINDOW",
+      "minSdk": 23,
+      "ux": {
+        "title": "Mostrar Sobre Otras Aplicaciones",
+        "description": "Muestra avisos urgentes en pantalla completa y dificulta abrir la cortina de notificaciones desde dentro de la app.",
+        "icon": "Layers",
+        "titleRes": "cat_perm_perm_system_overlay_title",
+        "descriptionRes": "cat_perm_perm_system_overlay_description"
+      }
+    },
+    {
+      "id": "perm_camera",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.CAMERA",
+      "minSdk": 23,
+      "ux": {
+        "title": "Cámara",
+        "description": "Permite tomar fotos. Al solicitarlo, elige 'Mientras se usa la app' (evita 'Solo esta vez').",
+        "icon": "PhotoCamera",
+        "titleRes": "cat_perm_perm_camera_title",
+        "descriptionRes": "cat_perm_perm_camera_description"
+      }
+    },
+    {
+      "id": "perm_record_audio",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.RECORD_AUDIO",
+      "minSdk": 23,
+      "ux": {
+        "title": "Micrófono",
+        "description": "Permite dictar mensajes por voz. Al solicitarlo, elige 'Mientras se usa la app' (evita 'Solo esta vez').",
+        "icon": "Mic",
+        "titleRes": "cat_perm_perm_record_audio_title",
+        "descriptionRes": "cat_perm_perm_record_audio_description"
+      }
+    },
+    {
+      "id": "perm_sms_receive",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.RECEIVE_SMS",
+      "minSdk": 23,
+      "ux": {
+        "title": "Recibir SMS",
+        "description": "Muestra mensajes SMS entrantes con avisos gigantes e inmediatos.",
+        "icon": "Sms",
+        "titleRes": "cat_perm_perm_sms_receive_title",
+        "descriptionRes": "cat_perm_perm_sms_receive_description"
+      }
+    },
+    {
+      "id": "perm_sms_read",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.READ_SMS",
+      "minSdk": 23,
+      "ux": {
+        "title": "Leer SMS",
+        "description": "Permite abrir la bandeja de mensajes.",
+        "icon": "MarkChatRead",
+        "titleRes": "cat_perm_perm_sms_read_title",
+        "descriptionRes": "cat_perm_perm_sms_read_description"
+      }
+    },
+    {
+      "id": "perm_post_notifications",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.POST_NOTIFICATIONS",
+      "minSdk": 33,
+      "ux": {
+        "title": "Notificaciones",
+        "description": "Imprescindible para que la pantalla de llamada aparezca con el móvil bloqueado o en el bolsillo.",
+        "icon": "Notifications",
+        "titleRes": "cat_perm_perm_post_notifications_title",
+        "descriptionRes": "cat_perm_perm_post_notifications_description"
+      }
+    },
+    {
+      "id": "perm_full_screen_intent",
+      "type": "SPECIAL_ACCESS",
+      "specialType": "FULL_SCREEN_INTENT",
+      "minSdk": 34,
+      "ux": {
+        "title": "Avisos a Pantalla Completa",
+        "description": "Permite que la llamada entrante ocupe toda la pantalla y encienda el móvil.",
+        "icon": "Notifications",
+        "titleRes": "cat_perm_perm_full_screen_intent_title",
+        "descriptionRes": "cat_perm_perm_full_screen_intent_description"
+      }
+    },
+    {
+      "id": "perm_write_storage",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.WRITE_EXTERNAL_STORAGE",
+      "minSdk": 23,
+      "maxSdk": 28,
+      "ux": {
+        "title": "Guardar Fotos",
+        "description": "En Android 9 o anterior, sin este permiso la cámara dispara pero no guarda la foto.",
+        "icon": "Image",
+        "titleRes": "cat_perm_perm_write_storage_title",
+        "descriptionRes": "cat_perm_perm_write_storage_description"
+      }
+    },
+    {
+      "id": "perm_media_images",
+      "type": "RUNTIME",
+      "manifestPermission": "android.permission.READ_MEDIA_IMAGES",
+      "fallbackManifestPermission": "android.permission.READ_EXTERNAL_STORAGE",
+      "minSdk": 33,
+      "ux": {
+        "title": "Acceso a Fotos",
+        "description": "Acceso a fotos del teléfono. Al solicitarlo, selecciona 'Permitir todo' / 'Allow all' (no selección parcial).",
+        "icon": "Image",
+        "titleRes": "cat_perm_perm_media_images_title",
+        "descriptionRes": "cat_perm_perm_media_images_description"
+      }
+    },
+    {
+      "id": "perm_device_admin",
+      "type": "SPECIAL_ACCESS",
+      "specialType": "DEVICE_ADMIN",
+      "minSdk": 23,
+      "ux": {
+        "title": "Administrador de Dispositivo",
+        "description": "Permite apagar la pantalla por software y fijar políticas de bloqueo.",
+        "icon": "Security",
+        "titleRes": "cat_perm_perm_device_admin_title",
+        "descriptionRes": "cat_perm_perm_device_admin_description"
+      }
+    },
+    {
+      "id": "perm_oem_autostart",
+      "type": "VENDOR_OEM",
+      "vendor": "xiaomi,redmi,poco,huawei,honor,oppo,realme,oneplus,vivo,meizu,asus",
+      "minSdk": 23,
+      "ux": {
+        "title": "Inicio Automático (Fabricante)",
+        "description": "Evita que la capa del fabricante detenga CalmaPhone en segundo plano.",
+        "icon": "PowerSettingsNew",
+        "titleRes": "cat_perm_perm_oem_autostart_title",
+        "descriptionRes": "cat_perm_perm_oem_autostart_description"
+      }
+    },
+    {
+      "id": "perm_notification_listener",
+      "type": "SPECIAL_ACCESS",
+      "specialType": "NOTIFICATION_LISTENER",
+      "minSdk": 23,
+      "ux": {
+        "title": "Acceso a Notificaciones (Calma WA)",
+        "description": "Permite detectar llamadas activas de WhatsApp para colgar automáticamente y contar mensajes no leídos.",
+        "icon": "Notifications",
+        "titleRes": "cat_perm_perm_notification_listener_title",
+        "descriptionRes": "cat_perm_perm_notification_listener_description"
+      }
+    },
+    {
+      "id": "perm_battery_optimization",
+      "type": "SPECIAL_ACCESS",
+      "specialType": "BATTERY_OPTIMIZATION",
+      "minSdk": 23,
+      "ux": {
+        "title": "Optimización de Batería",
+        "description": "Permite a la aplicación funcionar de forma continua sin que el gestor de energía la detenga.",
+        "icon": "PowerSettingsNew",
+        "titleRes": "cat_perm_perm_battery_optimization_title",
+        "descriptionRes": "cat_perm_perm_battery_optimization_description"
+      }
+    },
+    {
+      "id": "perm_xiaomi_background_start",
+      "type": "VENDOR_OEM",
+      "vendor": "xiaomi,redmi,poco",
+      "minSdk": 23,
+      "ux": {
+        "title": "Ventanas Emergentes en Segundo Plano",
+        "description": "Sin este permiso de Xiaomi, la pantalla de llamada entrante no puede aparecer y el móvil suena con la pantalla en negro.",
+        "icon": "Notifications",
+        "titleRes": "cat_perm_perm_xiaomi_background_start_title",
+        "descriptionRes": "cat_perm_perm_xiaomi_background_start_description"
+      }
+    },
+    {
+      "id": "perm_xiaomi_lockscreen",
+      "type": "VENDOR_OEM",
+      "vendor": "xiaomi,redmi,poco",
+      "minSdk": 23,
+      "ux": {
+        "title": "Mostrar en Pantalla de Bloqueo",
+        "description": "Permite mostrar la pantalla de bloqueo de alto contraste al encender el teléfono.",
+        "icon": "Lock",
+        "titleRes": "cat_perm_perm_xiaomi_lockscreen_title",
+        "descriptionRes": "cat_perm_perm_xiaomi_lockscreen_description"
+      }
+    }
+  ],
+  "features": [
+    {
+      "id": "feature_sound_control",
+      "category": "OPTIONAL",
+      "enabledByDefault": true,
+      "requiredPermissions": [
+        "perm_dnd_access"
+      ],
+      "vendorOverrides": {
+        "xiaomi": [
+          "perm_oem_autostart"
+        ],
+        "redmi": [
+          "perm_oem_autostart"
+        ],
+        "poco": [
+          "perm_oem_autostart"
+        ],
+        "huawei": [
+          "perm_oem_autostart"
+        ],
+        "honor": [
+          "perm_oem_autostart"
+        ]
+      },
+      "uxMetadata": {
+        "title": "Control de Sonido",
+        "description": "Impide silenciar el teléfono por error y mantiene el timbre audible.",
+        "animationAssetId": "anim_sound_prohibited",
+        "iconName": "VolumeUp",
+        "titleRes": "cat_feat_feature_sound_control_title",
+        "descriptionRes": "cat_feat_feature_sound_control_description"
+      },
+      "constraints": []
+    },
+    {
+      "id": "feature_custom_phone",
+      "category": "CORE_OR_OPTIONAL",
+      "enabledByDefault": true,
+      "requiredPermissions": [
+        "perm_call_phone",
+        "perm_read_contacts",
+        "perm_read_call_log",
+        "perm_read_phone_state"
+      ],
+      "vendorOverrides": {
+        "xiaomi": ["perm_oem_autostart"],
+        "redmi": ["perm_oem_autostart"],
+        "poco": ["perm_oem_autostart"],
+        "huawei": ["perm_oem_autostart"],
+        "honor": ["perm_oem_autostart"],
+        "oppo": ["perm_oem_autostart"],
+        "realme": ["perm_oem_autostart"],
+        "oneplus": ["perm_oem_autostart"],
+        "vivo": ["perm_oem_autostart"],
+        "meizu": ["perm_oem_autostart"],
+        "asus": ["perm_oem_autostart"]
+      },
+      "uxMetadata": {
+        "title": "App de Teléfono",
+        "description": "Agenda de contactos con fotos y teclado numérico para llamadas.",
+        "animationAssetId": "anim_phone_call",
+        "iconName": "Call",
+        "titleRes": "cat_feat_feature_custom_phone_title",
+        "descriptionRes": "cat_feat_feature_custom_phone_description"
+      },
+      "constraints": []
+    },
+    {
+      "id": "feature_incall_dialer",
+      "category": "CORE_OR_OPTIONAL",
+      "enabledByDefault": true,
+      "requiredPermissions": [
+        "perm_default_dialer",
+        "perm_post_notifications",
+        "perm_full_screen_intent"
+      ],
+      "vendorOverrides": {
+        "xiaomi": [
+          "perm_xiaomi_background_start",
+          "perm_xiaomi_lockscreen"
+        ],
+        "redmi": [
+          "perm_xiaomi_background_start",
+          "perm_xiaomi_lockscreen"
+        ],
+        "poco": [
+          "perm_xiaomi_background_start",
+          "perm_xiaomi_lockscreen"
+        ]
+      },
+      "uxMetadata": {
+        "title": "Pantalla de Llamadas (InCall)",
+        "description": "Gestor visual para descolgar, hablar y colgar llamadas entrantes.",
+        "animationAssetId": "anim_phone_call",
+        "iconName": "Call",
+        "titleRes": "cat_feat_feature_incall_dialer_title",
+        "descriptionRes": "cat_feat_feature_incall_dialer_description"
+      },
+      "constraints": []
+    },
+    {
+      "id": "feature_custom_sms",
+      "category": "OPTIONAL",
+      "enabledByDefault": true,
+      "requiredPermissions": [
+        "perm_sms_receive",
+        "perm_sms_read",
+        "perm_read_contacts",
+        "perm_post_notifications"
+      ],
+      "vendorOverrides": {},
+      "uxMetadata": {
+        "title": "App de Mensajes SMS",
+        "description": "Mensajes con texto grande.",
+        "animationAssetId": "anim_sms_chat",
+        "iconName": "Sms",
+        "titleRes": "cat_feat_feature_custom_sms_title",
+        "descriptionRes": "cat_feat_feature_custom_sms_description"
+      },
+      "constraints": []
+    },
+    {
+      "id": "feature_custom_camera",
+      "category": "OPTIONAL",
+      "enabledByDefault": true,
+      "requiredPermissions": [
+        "perm_camera",
+        "perm_media_images",
+        "perm_write_storage"
+      ],
+      "vendorOverrides": {},
+      "uxMetadata": {
+        "title": "Cámara de Fotos",
+        "description": "Visor nítido y botón de captura simplificado.",
+        "animationAssetId": "anim_camera_shutter",
+        "iconName": "PhotoCamera",
+        "titleRes": "cat_feat_feature_custom_camera_title",
+        "descriptionRes": "cat_feat_feature_custom_camera_description"
+      },
+      "constraints": []
+    },
+    {
+      "id": "feature_custom_gallery",
+      "category": "OPTIONAL",
+      "enabledByDefault": true,
+      "requiredPermissions": [
+        "perm_media_images"
+      ],
+      "vendorOverrides": {},
+      "uxMetadata": {
+        "title": "Fotos",
+        "description": "Álbum con fotos grandes y visor simplificado a pantalla completa.",
+        "animationAssetId": "anim_camera_shutter",
+        "iconName": "Image",
+        "titleRes": "cat_feat_feature_custom_gallery_title",
+        "descriptionRes": "cat_feat_feature_custom_gallery_description"
+      },
+      "constraints": []
+    },
+    {
+      "id": "feature_custom_contacts",
+      "category": "OPTIONAL",
+      "enabledByDefault": false,
+      "requiredPermissions": [
+        "perm_read_contacts",
+        "perm_write_contacts",
+        "perm_call_phone"
+      ],
+      "vendorOverrides": {},
+      "uxMetadata": {
+        "title": "Contactos",
+        "description": "Agenda de contactos con ficha ampliada, llamada directa y opciones WhatsApp unificadas.",
+        "animationAssetId": "anim_phone_call",
+        "iconName": "Contacts",
+        "titleRes": "cat_feat_feature_custom_contacts_title",
+        "descriptionRes": "cat_feat_feature_custom_contacts_description"
+      },
+      "constraints": []
+    },
+    {
+      "id": "feature_user_identity",
+      "category": "OPTIONAL",
+      "enabledByDefault": false,
+      "requiredPermissions": [],
+      "vendorOverrides": {},
+      "uxMetadata": {
+        "title": "Identidad del Usuario (Calma ID)",
+        "description": "Muestra los datos del usuario: nombre, dirección de casa y teléfonos de contacto en caso de pérdida.",
+        "animationAssetId": "anim_pinned_shield",
+        "iconName": "Info",
+        "titleRes": "cat_feat_feature_user_identity_title",
+        "descriptionRes": "cat_feat_feature_user_identity_description"
+      },
+      "constraints": []
+    },
+    {
+      "id": "feature_calma_map",
+      "category": "OPTIONAL",
+      "enabledByDefault": false,
+      "requiredPermissions": [],
+      "vendorOverrides": {},
+      "uxMetadata": {
+        "title": "Calma Mapa",
+        "description": "App simplificada con botones 'Dónde estoy' y 'Cómo ir a casa' usando la dirección configurada.",
+        "animationAssetId": "anim_pinned_shield",
+        "iconName": "Navigation",
+        "titleRes": "cat_feat_feature_calma_map_title",
+        "descriptionRes": "cat_feat_feature_calma_map_description"
+      },
+      "constraints": []
+    },
+    {
+      "id": "feature_pinned_mode",
+      "category": "SECURITY",
+      "enabledByDefault": false,
+      "requiredPermissions": [
+        "perm_device_admin"
+      ],
+      "vendorOverrides": {},
+      "uxMetadata": {
+        "title": "Modo Pantalla Fijada",
+        "description": "Confinamiento en la aplicación sin posibilidad de salir.",
+        "animationAssetId": "anim_pinned_shield",
+        "iconName": "Lock",
+        "titleRes": "cat_feat_feature_pinned_mode_title",
+        "descriptionRes": "cat_feat_feature_pinned_mode_description"
+      },
+      "constraints": [
+        "NO_EXTERNAL_APPS_ALLOWED"
+      ]
+    },
+    {
+      "id": "feature_calma_wa",
+      "category": "OPTIONAL",
+      "tier": "PREMIUM",
+      "enabledByDefault": true,
+      "requiredPermissions": [
+        "perm_read_contacts",
+        "perm_record_audio",
+        "perm_notification_listener"
+      ],
+      "vendorOverrides": {},
+      "uxMetadata": {
+        "title": "Calma WA",
+        "description": "WhatsApp simplificado con contactos, videollamadas, audios y cuelgue automático.",
+        "animationAssetId": "anim_phone_call",
+        "iconName": "Chat",
+        "titleRes": "cat_feat_feature_calma_wa_title",
+        "descriptionRes": "cat_feat_feature_calma_wa_description"
+      },
+      "constraints": []
+    },
+    {
+      "id": "feature_lock_screen",
+      "category": "SYSTEM_SETTING",
+      "enabledByDefault": true,
+      "requiredPermissions": [
+        "perm_system_overlay"
+      ],
+      "vendorOverrides": {
+        "xiaomi": [
+          "perm_xiaomi_lockscreen"
+        ],
+        "redmi": [
+          "perm_xiaomi_lockscreen"
+        ],
+        "poco": [
+          "perm_xiaomi_lockscreen"
+        ]
+      },
+      "uxMetadata": {
+        "title": "Pantalla de Bloqueo",
+        "description": "Candado Calma con la hora, la fecha, la batería y los avisos, en lugar del bloqueo de Android. Desactívalo para usar el bloqueo propio de Android (PIN, patrón o huella).",
+        "animationAssetId": "anim_pinned_shield",
+        "iconName": "Lock",
+        "titleRes": "cat_feat_feature_lock_screen_title",
+        "descriptionRes": "cat_feat_feature_lock_screen_description"
+      },
+      "constraints": []
+    }
+  ]
+}

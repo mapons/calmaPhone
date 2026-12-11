@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <defs>
+    <!-- Background Gradient (Deep Navy to Rich Teal) -->
+    <linearGradient id="calmaBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#112D44" />
+      <stop offset="50%" stop-color="#14596B" />
+      <stop offset="100%" stop-color="#188B6B" />
+    </linearGradient>
+
+    <!-- Foreground Arc Gradient (Sky Blue to Mint Green) -->
+    <linearGradient id="calmaCArcGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Rectangle -->
+  <rect width="108" height="108" fill="url(#calmaBgGrad)" />
+
+  <!-- Circular C Arc centered precisely at (54, 54), radius 25, stroke 6.2 -->
+  <path d="M 69.05 73.96 A 25 25 0 1 1 69.05 34.04"
+        fill="none"
+        stroke="url(#calmaCArcGrad)"
+        stroke-width="6.2"
+        stroke-linecap="round" />
+
+  <!-- Three Orbital Dots on the right aperture -->
+  <circle cx="77.5" cy="41.8" r="3.5" fill="#34D399" />
+  <circle cx="81.5" cy="54.0" r="3.5" fill="#38BDF8" />
+  <circle cx="77.5" cy="66.2" r="3.5" fill="#34D399" />
+
+  <!-- Minimalist Architectural Telephone Handset (optically centered inside the C-arc) -->
+  <path d="M 41.70 43.40
+           C 41.70 41.38 42.98 40.10 44.93 40.10
+           L 47.93 40.10
+           C 49.50 40.10 50.70 41.15 51.00 42.73
+           L 51.68 46.48
+           C 51.93 47.83 51.45 49.02 50.40 49.93
+           L 48.83 51.27
+           C 48.23 51.80 48.15 52.62 48.60 53.38
+           C 49.88 55.48 53.33 58.93 55.43 60.20
+           C 56.18 60.65 57.00 60.58 57.53 59.98
+           L 58.88 58.40
+           C 59.78 57.35 60.98 56.87 62.33 57.12
+           L 66.08 57.80
+           C 67.65 58.10 68.70 59.30 68.70 60.88
+           L 68.70 63.88
+           C 68.70 65.83 67.42 67.10 65.40 67.10
+           C 57.60 67.10 51.68 64.03 48.23 60.58
+           C 44.78 57.12 41.70 51.20 41.70 43.40
+           Z"
+        fill="#FFFFFF" />
+</svg>

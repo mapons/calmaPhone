@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "product": "CalmaPhone",
+  "packageName": "org.calmaphone.app",
+  "adminReceiver": "org.calmaphone.app/.core.admin.LauncherDeviceAdminReceiver",
+  "seq": 1,
+  "versionCode": 23,
+  "versionName": "1.7.5",
+  "otaManifestUrl": "https://mapons.github.io/calmaPhone/updates/latest.manifest",
+  "signingCertSha256Hex": "REPLACE_BY_RUNNING_build_and_publish_release_sh",
+  "releaseNotes": "Run ./tools/release/build_and_publish_release.sh with your release keystore before publishing.",
+  "builtAtUtc": "2026-12-11T00:00:00Z",
+  "editions": {
+    "standard": {
+      "flavor": "play",
+      "apkFile": "calmaphone-standard-1.7.5.apk",
+      "apkUrl": "https://mapons.github.io/calmaPhone/updates/calmaphone-standard-1.7.5.apk",
+      "apkSha256Hex": "REPLACE_BY_RUNNING_build_and_publish_release_sh",
+      "sizeBytes": 0
+    },
+    "deviceOwner": {
+      "flavor": "deviceOwner",
+      "apkFile": "calmaphone-do-1.7.5.apk",
+      "apkUrl": "https://mapons.github.io/calmaPhone/updates/calmaphone-do-1.7.5.apk",
+      "apkSha256Hex": "REPLACE_BY_RUNNING_build_and_publish_release_sh",
+      "packageChecksum": "REPLACE_BY_RUNNING_build_and_publish_release_sh",
+      "signatureChecksum": "REPLACE_BY_RUNNING_build_and_publish_release_sh",
+      "sizeBytes": 0
+    }
+  }
+}

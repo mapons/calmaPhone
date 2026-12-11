@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SMS & Messaging (Device Owner only) -->
+    <string name="no_messages">No messages</string>
+    <string name="listen_again">Listen Again</string>
+    <string name="call_contact">Call</string>
+    <string name="stop_speech">Stop speech</string>
+    <string name="listen_message">Listen to message</string>
+    <string name="sms_section_new">NEW (%1$d)</string>
+    <string name="sms_section_inbox">EARLIER</string>
+    <string name="sms_sent_to">To %1$s</string>
+    <string name="sms_suspicious_link_warning">Suspicious link from an unknown sender. Never open links or share bank codes.</string>
+
+    <!-- OTA Update URL configuration (Device Owner only) -->
+    <string name="updates_server_url_title">Update Server URL</string>
+    <string name="updates_server_url_desc">Source for OTA manifest and updates</string>
+    <string name="updates_server_url_configure">CONFIGURE URL</string>
+    <string name="updates_server_url_dialog_title">OTA Update URL</string>
+    <string name="updates_server_url_dialog_desc">Enter the HTTPS URL for the update manifest:</string>
+    <string name="updates_server_url_reset_default">RESET DEFAULT</string>
+    <string name="updates_server_url_error_https">URL must start with https://</string>
+
+    <!-- Background OTA updates settings (Device Owner only) -->
+    <string name="updates_auto_check_title">Automatic Background Updates</string>
+    <string name="updates_auto_check_desc">Check and apply updates periodically in the background when charging and idle.</string>
+    <string name="updates_require_unmetered_title">Wi-Fi Only</string>
+    <string name="updates_require_unmetered_desc">Only download updates on unmetered Wi-Fi connections.</string>
+    <string name="updates_require_charging_title">Only While Charging</string>
+    <string name="updates_require_charging_desc">Wait until the phone is plugged in to check and install updates.</string>
+</resources>

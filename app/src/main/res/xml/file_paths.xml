@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  X-01: only the two directories that are actually shared, never a whole root.
+
+  This used to map external storage, the external cache, the whole cache root and the whole
+  files root with path=".". The files mapping covered filesDir, which is where DataStore keeps
+  logical_phone_prefs (the admin PIN hash and salt among them) and where the OTA staging
+  directory lives, so a single leaked or guessed URI reached the app's private settings. The two
+  external mappings and the files mapping had no consumer at all: OTA installs through
+  PackageInstaller since C-15 and never asks for a content:// URI.
+
+  Anything added here is reachable by whoever the grant is handed to. Add a specific
+  subdirectory, never a root.
+-->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Voice notes shared to WhatsApp (AudioRecorderHelper). -->
+    <cache-path name="calma_wa_audios" path="calma_wa_audios/" />
+    <!-- Destination handed to the camera when the caregiver photographs a contact. -->
+    <cache-path name="contact_photos" path="contact_photos/" />
+</paths>

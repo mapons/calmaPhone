@@ -1,0 +1,120 @@
+{
+  "_comment": "Captions for the Google Play screenshots and the feature graphic (T-224). Marketing text, not app UI, so it lives here and not in res/. Keys are the shot names in StoreListingCapture.",
+  "es": {
+    "feature_graphic": {
+      "tagline": "Tu móvil claro y tranquilo, con diseño adulto y sencillo"
+    },
+    "shots": {
+      "01_home": {
+        "title": "Un móvil fácil de verdad",
+        "subtitle": "Botones grandes, letra clara y solo lo importante"
+      },
+      "02_phone": {
+        "title": "Calma Teléfono",
+        "subtitle": "Toca a quien quieras llamar. Nada más."
+      },
+      "03_incoming_call": {
+        "title": "Contestar es un solo toque",
+        "subtitle": "La llamada ocupa toda la pantalla, sin deslizar"
+      },
+      "04_calma_wa": {
+        "title": "Calma WA",
+        "subtitle": "Videollamadas y audios de WhatsApp\ncon un solo botón"
+      },
+      "05_photos": {
+        "title": "Calma Fotos",
+        "subtitle": "Las fotos de la familia, grandes y sin menús"
+      },
+      "06_camera": {
+        "title": "Calma Cámara",
+        "subtitle": "Un botón enorme para hacer la foto"
+      },
+      "07_identity": {
+        "title": "Calma ID y Calma Mapa",
+        "subtitle": "Sus datos y el camino a casa, siempre a mano"
+      },
+      "08_family": {
+        "title": "Listo en pocos minutos",
+        "subtitle": "Elige un perfil y listo.\nLos ajustes quedan protegidos con tu PIN"
+      }
+    }
+  },
+  "ca": {
+    "feature_graphic": {
+      "tagline": "El teu mòbil clar i tranquil, amb disseny adult i senzill"
+    },
+    "shots": {
+      "01_home": {
+        "title": "Un mòbil fàcil de debò",
+        "subtitle": "Botons grans, lletra clara i només el que importa"
+      },
+      "02_phone": {
+        "title": "Calma Telèfon",
+        "subtitle": "Toca qui vulguis trucar. Res més."
+      },
+      "03_incoming_call": {
+        "title": "Respondre és un sol toc",
+        "subtitle": "La trucada ocupa tota la pantalla, sense lliscar"
+      },
+      "04_calma_wa": {
+        "title": "Calma WA",
+        "subtitle": "Videotrucades i àudios de WhatsApp\namb un sol botó"
+      },
+      "05_photos": {
+        "title": "Calma Fotos",
+        "subtitle": "Les fotos de la família, grans i sense menús"
+      },
+      "06_camera": {
+        "title": "Calma Càmera",
+        "subtitle": "Un botó enorme per fer la foto"
+      },
+      "07_identity": {
+        "title": "Calma ID i Calma Mapa",
+        "subtitle": "Les seves dades i el camí a casa, sempre a mà"
+      },
+      "08_family": {
+        "title": "A punt en pocs minuts",
+        "subtitle": "Tria un perfil i llestos.\nEls ajustos queden protegits amb el teu PIN"
+      }
+    }
+  },
+  "en": {
+    "feature_graphic": {
+      "tagline": "A calm, clear phone built with dignified adult design"
+    },
+    "shots": {
+      "01_home": {
+        "title": "A truly easy phone",
+        "subtitle": "Big buttons, clear text and only what matters"
+      },
+      "02_phone": {
+        "title": "Calma Phone",
+        "subtitle": "Tap the person you want to call. That's it."
+      },
+      "03_incoming_call": {
+        "title": "Answer with one tap",
+        "subtitle": "Calls fill the whole screen. No swiping."
+      },
+      "04_calma_wa": {
+        "title": "Calma WA",
+        "subtitle": "WhatsApp video calls and voice notes\nwith a single button"
+      },
+      "05_photos": {
+        "title": "Calma Photos",
+        "subtitle": "Family photos, big and free of menus"
+      },
+      "06_camera": {
+        "title": "Calma Camera",
+        "subtitle": "One big button to take the photo"
+      },
+      "07_identity": {
+        "title": "Calma ID and Calma Map",
+        "subtitle": "Their details and the way home, always at hand"
+      },
+      "08_family": {
+        "title": "Ready in minutes",
+        "subtitle": "Pick a profile and you're done.\nSettings stay protected by your PIN"
+      }
+    }
+  }
+}

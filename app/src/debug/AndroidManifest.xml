@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- K-08: the fake-call trigger is a debug affordance and is declared only here. It used
+             to sit in the main manifest, so a release build advertised an exported action any app
+             could fire; the runtime BuildConfig.DEBUG guard in CallReceiver stays as a second
+             line of defence. -->
+        <receiver
+            android:name=".core.telephony.CallReceiver"
+            android:exported="true">
+            <intent-filter android:priority="999">
+                <action android:name="org.calmaphone.app.ACTION_TEST_CALL" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Development & Testing: Seed Contacts with Photos and Favorites (Debug builds only) -->
+        <!-- DUMP is held by the adb shell and by no third-party app, so only adb can fire it. -->
+        <receiver
+            android:name=".core.dev.SeedContactsReceiver"
+            android:permission="android.permission.DUMP"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="org.calmaphone.app.SEED_CONTACTS" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Store capture kit (T-223): stage demo settings through SettingsStore.importFrom. -->
+        <receiver
+            android:name=".core.dev.ImportSettingsReceiver"
+            android:permission="android.permission.DUMP"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="org.calmaphone.app.IMPORT_SETTINGS" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

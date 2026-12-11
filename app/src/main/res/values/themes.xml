@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CalmaLauncher" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#1A1C1E</item>
+        <item name="android:navigationBarColor">#1A1C1E</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <!--
+          Fondo de la starting window: sin esto, Android pintaba el fondo BLANCO heredado
+          del tema Light durante todo el arranque en frío (1-3 s en móviles antiguos),
+          que es lo que se percibía como "la app tarda en mostrarse".
+        -->
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+</resources>

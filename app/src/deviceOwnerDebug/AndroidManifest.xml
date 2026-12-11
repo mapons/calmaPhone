@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Kiosk debug builds only: the SMS feature exists only in the deviceOwner flavor, and a simulated
+  message is a test affordance that must never ship in a release.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Simulated incoming SMS for device testing (simulate_sms.sh). DUMP is held by the adb
+             shell and by no third-party app, so only adb can fire it. -->
+        <receiver
+            android:name=".core.dev.SimulateSmsReceiver"
+            android:permission="android.permission.DUMP"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="org.calmaphone.app.SIMULATE_SMS" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

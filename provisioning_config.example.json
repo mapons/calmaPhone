@@ -1,0 +1,10 @@
+{
+  "wifi_ssid": "TU_WIFI_SSID",
+  "wifi_password": "TU_WIFI_PASSWORD",
+  "wifi_security": "WPA",
+  "server_port": 8000,
+  "server_ip": "",
+  "package_name": "org.calmaphone.app",
+  "admin_receiver": "org.calmaphone.app/org.calmaphone.app.core.admin.LauncherDeviceAdminReceiver",
+  "timezone": "Europe/Madrid"
+}

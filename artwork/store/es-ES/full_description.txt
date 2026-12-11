@@ -1,0 +1,42 @@
+CalmaPhone no es solo un lanzador: es un entorno telefónico completo diseñado para que cualquier móvil Android sea fácil, claro y agradable de usar para personas mayores o con dificultades de vista o memoria.
+
+DISEÑO ADULTO Y DIGNO, SIN INFANTILIZAR
+Creemos que la sencillez no está reñida con un buen diseño. CalmaPhone huye de los dibujos ridículos y las pantallas infantiles: ofrece una interfaz sobria, cuidada y táctil, con botones amplios de alto contraste, tipografía limpia y respuesta física al pulsar. Trata a los adultos como adultos.
+
+Tú lo configuras una vez, en pocos minutos. Ellos solo tienen que tocar.
+
+APLICACIONES INTEGRADAS EN UN MISMO ENTORNO
+Todo lo que se usa cada día vive dentro de CalmaPhone, con la misma lógica en cada pantalla. No hay que aprender menús nuevos ni perderse entre aplicaciones.
+
+• Calma Teléfono: agenda con nombres y fotos grandes y un botón verde directo junto a cada persona. Historial claro de llamadas realizadas y recibidas, y teclado numérico si la familia lo activa.
+• Llamadas a pantalla completa y protección antifraude: la llamada entrante ocupa toda la pantalla con un botón enorme para contestar, sin deslizar. Aviso claro en pantalla cuando llama un número desconocido, palabra clave familiar opcional, manos libres automático y autodescolgado selectivo configurable para contactos de confianza.
+• Calma WA: WhatsApp simplificado. Eliges a la persona y haces una videollamada, una llamada de voz o envías una nota de voz con un solo botón. Los avisos de nuevos mensajes aparecen en el inicio.
+• Calma Fotos: las fotos de la familia en grande, sin carpetas ni menús. Tocas una y se ve a pantalla completa.
+• Calma Cámara: un único botón amplio para hacer la foto sin ajustes que estorben.
+• Calma Contactos: fichas grandes con llamada directa y acceso a WhatsApp.
+• Calma ID («Mis datos»): nombre, dirección de casa y teléfonos de la familia, siempre a mano por si hace falta pedir ayuda.
+• Calma Mapa: dos botones claros, «¿Dónde estoy?» y «Cómo ir a casa».
+• Botón SOS: llama con un toque a la persona de confianza.
+
+PENSADO PARA QUE NADA SE DESCONFIGURE
+• El timbre nunca se queda en silencio por error: si se baja el volumen o se activa «No molestar» sin querer, CalmaPhone lo restaura automáticamente.
+• Botón de silencio temporal (de 15 minutos a 2 horas) que vuelve solo al sonido normal.
+• Filtro de llamadas opcional (solo contactos o favoritos) con ventana temporal «Espero una llamada» de 3 horas para médico o mensajería.
+• Avisos claros en el inicio: llamadas perdidas, mensajes de WhatsApp y batería baja.
+• Botones táctiles con relieve, sonido y vibración al pulsar. Tema claro de alto contraste o tema oscuro.
+
+PARA LA FAMILIA
+• Asistente de configuración con perfiles listos: Móvil Sencillo, Móvil Medio o Personalizado.
+• Ajustes protegidos con tu PIN: se abren manteniendo pulsado el engranaje.
+• Tú decides qué aplicaciones se ven, cuántos botones hay por fila y quiénes son los contactos de confianza.
+• Modo de pantalla fijada opcional, para evitar salidas accidentales.
+• Funciona en el móvil que ya tienen: no hace falta comprar un teléfono nuevo.
+
+PRIVACIDAD
+Sin anuncios, sin cuentas y sin acceso a internet. Los contactos, las fotos y los ajustes nunca salen del teléfono. CalmaPhone no lee el registro general de llamadas del sistema: recuerda únicamente las llamadas realizadas y recibidas desde la propia aplicación.
+
+CalmaPhone es gratuita. En el futuro, algunas funciones avanzadas podrían requerir una suscripción.
+
+Disponible en español, catalán e inglés.
+
+WhatsApp es una marca de WhatsApp LLC. CalmaPhone no está afiliada a WhatsApp ni a Meta. Calma WA necesita tener instalada la aplicación WhatsApp.

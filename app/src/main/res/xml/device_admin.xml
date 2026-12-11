@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Only the two policies the code exercises. `force-lock` backs ScreenLockHelper.lockScreenNow
+  (turn the screen off by software, the one reason a non-provisioned phone activates the admin),
+  and `wipe-data` backs the caregiver's factory reset in Device Owner mode. Every policy declared
+  here is listed, verbatim, on Android's "Activate device admin?" screen, so declaring ones that
+  are never used ("erase all data", "change the screen lock", "disable cameras") only frightens
+  the caregiver and invites a Play review question.
+-->
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <force-lock />
+        <wipe-data />
+    </uses-policies>
+</device-admin>

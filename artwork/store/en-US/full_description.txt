@@ -1,0 +1,42 @@
+CalmaPhone is more than a launcher: it is a complete, coherent phone environment designed to make any Android smartphone calm, clear and genuinely effortless for older adults or anyone with vision or memory difficulties.
+
+DIGNIFIED ADULT DESIGN — NEVER INFANTILIZING
+Great UX and simplicity belong together. CalmaPhone avoids childish drawings, cartoon clip-art and condescending screens: it delivers a calm, well-crafted tactile interface with generous high-contrast buttons, crisp typography and physical feedback on every tap. Built with respect for adults.
+
+You set it up once, in a few minutes. They simply tap.
+
+AN INTEGRATED SUITE OF EVERYDAY APPS
+Everything used each day lives inside CalmaPhone with the exact same clear layout on every screen. Nothing new to memorize, no confusing menus.
+
+• Calma Phone: an address book with large names, photos and a green call button beside every person. Clear call history of calls placed and received in the app, plus a number keypad when enabled by family.
+• Full-screen calls & anti-scam shield: incoming calls fill the whole screen with a single large answer button — no swiping. Clear on-screen warning for unknown numbers, optional family secret word, automatic speakerphone and configurable selective auto-answer for trusted family contacts.
+• Calma WA: WhatsApp made simple. Pick the person and start a video call, voice call or send a voice note with one tap. Unread WhatsApp alerts appear right on the home screen.
+• Calma Photos: family photos shown large, with no folders or menus. Tap one to view full screen.
+• Calma Camera: one large shutter button with no distracting settings.
+• Calma Contacts: large contact cards with direct calling and WhatsApp shortcuts.
+• Calma ID ("My details"): name, home address and family numbers, always within reach if help is needed.
+• Calma Map: two clear buttons, "Where am I?" and "How do I get home".
+• SOS button: calls the trusted person with one tap.
+
+DESIGNED SO NOTHING GETS MISCONFIGURED
+• The ringer never stays silent by mistake: if volume is lowered or Do Not Disturb is enabled accidentally, CalmaPhone restores it automatically.
+• Temporary silence button (15 minutes to 2 hours) that returns to normal sound by itself.
+• Optional call filter (contacts or favourites only) with a 3-hour "Expecting a call" window for doctors or deliveries.
+• Clear alerts on the home screen: missed calls, WhatsApp messages and low battery.
+• Raised tactile buttons with sound and vibration on every tap. High-contrast light or dark theme.
+
+FOR THE FAMILY
+• Setup wizard with ready-made profiles: Simple Phone, Medium Phone or Custom.
+• Settings protected by your PIN: open by pressing and holding the gear icon.
+• Choose which apps appear, how many buttons per row and who the trusted contacts are.
+• Optional pinned-screen mode to prevent accidental exits.
+• Works on the phone they already own — no need to buy dedicated hardware.
+
+PRIVACY
+No ads, no accounts and no internet access. Contacts, photos and settings never leave the phone. CalmaPhone does not read the system-wide call log: it only remembers calls placed and received within the app itself.
+
+CalmaPhone is free. In the future, some advanced features may require a subscription.
+
+Available in English, Spanish and Catalan.
+
+WhatsApp is a trademark of WhatsApp LLC. CalmaPhone is not affiliated with WhatsApp or Meta. Calma WA requires the WhatsApp app to be installed.

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- T-176: Promoted errors for audit-relevant checks -->
+    <issue id="UnusedResources" severity="error" />
+    <issue id="MissingTranslation" severity="error" />
+    <issue id="HardcodedText" severity="error" />
+    <issue id="ExportedReceiver" severity="error" />
+</lint>

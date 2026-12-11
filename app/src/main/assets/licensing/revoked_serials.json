@@ -1,0 +1,4 @@
+{
+  "_comment": "Serials (the 'sn' payload field) of revoked activation codes. A serial added here kills the matching code with the next app update; see core/licensing/CodeRevocationList.kt and tools/licensing/README.md.",
+  "revoked_serials": []
+}
